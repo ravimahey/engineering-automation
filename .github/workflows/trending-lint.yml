@@ -1,0 +1,62 @@
+name: Trending Python Lint Scan
+
+on:
+  schedule:
+    # Daily at 05:00 UTC, after the maintenance run at 04:00 UTC
+    - cron: '0 5 * * *'
+  workflow_dispatch:
+    inputs:
+      repo_count:
+        description: 'Number of trending Python repos to scan'
+        required: false
+        default: '5'
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trending-lint-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    name: Scan Trending Python Repos
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Set up Python
+        uses: actions/setup-python@42375524e23c412d93fb67b49958b491fce71c38 # v5.4.0
+        with:
+          python-version: '3.12'
+
+      - name: Install Ruff (pinned)
+        run: python -m pip install --quiet ruff==0.17.7
+
+      - name: Scan Trending Repos and Write Report
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO_COUNT: ${{ github.event.inputs.repo_count || '5' }}
+        run: bash scripts/scan_trending_python.sh "$REPO_COUNT" reports/linting
+
+      - name: Commit and Push Lint Report
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "Ravi Kumar"
+          git config user.email "ravi752696@gmail.com"
+          git add reports/linting
+          if git diff --cached --quiet; then
+            echo "[-] No new lint report to commit."
+            exit 0
+          fi
+          git commit -m "docs(lint): trending Python lint report $(date -u +%F) [skip ci]"
+          git pull --rebase origin main
+          git push origin HEAD:main

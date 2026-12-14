@@ -1,0 +1,3 @@
+# Repos skipped by the trending lint scan (one owner/name per line).
+# Hut-hzf/ung220z-tool: description is a device credential-extraction tool.
+Hut-hzf/ung220z-tool

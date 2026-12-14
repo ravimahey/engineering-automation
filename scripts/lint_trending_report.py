@@ -2,7 +2,7 @@
 """Turn ruff JSON output for scanned public repos into a markdown report.
 
 Usage: python scripts/lint_trending_report.py <json_dir> <report_out.md> --date YYYY-MM-DD
-Each <name>.ruff.json is produced by:  ruff check --isolated --output-format json .
+Each <key>.ruff.json and <key>.name pair is produced by lint_repo.sh.
 Scanning is static only: repos are never installed or executed.
 """
 import argparse
@@ -10,15 +10,6 @@ import collections
 import glob
 import json
 import os
-
-PRETTY = {
-    "gary23w_f-ck_data_brokers": "gary23w/f-ck_data_brokers",
-    "microsoft_FreeHand": "microsoft/FreeHand",
-    "baidu_Unlimited-SVG": "baidu/Unlimited-SVG",
-    "pierridotite_mobile-agent-testers": "pierridotite/mobile-agent-testers",
-    "iamajmeena_neonclipping": "iamajmeena/neonclipping",
-}
-
 
 def main():
     ap = argparse.ArgumentParser()
@@ -41,8 +32,10 @@ def main():
     ]
     details = []
     for path in sorted(glob.glob(os.path.join(args.json_dir, "*.ruff.json"))):
-        key = os.path.basename(path).replace(".ruff.json", "")
-        repo = PRETTY.get(key, key)
+        base = path[: -len(".ruff.json")]
+        name_file = base + ".name"
+        with open(name_file, encoding="utf-8") as fh:
+            repo = fh.read().strip()
         with open(path, encoding="utf-8", errors="replace") as fh:
             issues = json.load(fh)
         rules = collections.Counter(i["code"] for i in issues)
@@ -60,7 +53,6 @@ def main():
         lines += ["| File | Line | Rule | Message |", "| :--- | ---: | :--- | :--- |"]
         for i in issues[:200]:
             loc = i["location"]["row"]
-            fname = i["filename"].split(os.sep + "tmp" + os.sep)[-1]
             msg = i["message"].replace("|", "\\|")
             lines.append(f"| `{os.path.basename(i['filename'])}` | {loc} | `{i['code']}` | {msg} |")
         if len(issues) > 200:
