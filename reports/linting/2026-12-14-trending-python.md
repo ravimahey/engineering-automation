@@ -6,13 +6,253 @@ Static lint scan (`ruff check --isolated`, ruff 0.17.7, default rules) of public
 
 | Repo | Issues | Top rules | Files affected |
 | :--- | ---: | :--- | ---: |
+| [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | 549 | `UP031` (361), `RUF059` (34), `RUF100` (29) | 35 |
+| [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) | 28 | `I001` (26), `F401` (2) | 13 |
 | [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG) | 1 | `I001` (1) | 1 |
-| [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 133 | `I001` (31), `C408` (29), `B023` (15) | 34 |
-| [iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping) | 482 | `I001` (156), `BLE001` (71), `PLW1510` (42) | 111 |
+| [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 134 | `I001` (31), `C408` (29), `B023` (15) | 35 |
 | [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | 555 | `I001` (164), `RUF059` (126), `PLW1510` (57) | 175 |
-| [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) | 198 | `RUF100` (60), `PLW1510` (40), `FURB167` (19) | 51 |
 
 ## Details
+
+### 51bodila/all-uncensored-ai
+
+| File | Line | Rule | Message |
+| :--- | ---: | :--- | :--- |
+| `make_charts.py` | 1 | `EXE001` | Shebang is present but file is not executable |
+| `make_charts.py` | 35 | `I001` | Import block is un-sorted or un-formatted |
+| `make_charts.py` | 35 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
+| `make_charts.py` | 36 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
+| `make_charts.py` | 37 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
+| `make_charts.py` | 38 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
+| `make_charts.py` | 70 | `UP031` | Use format specifiers instead of percent format |
+| `make_charts.py` | 157 | `RUF046` | Value being cast to `int` is already an integer |
+| `make_charts.py` | 158 | `UP031` | Use format specifiers instead of percent format |
+| `make_charts.py` | 159 | `UP031` | Use format specifiers instead of percent format |
+| `make_charts.py` | 163 | `UP031` | Use format specifiers instead of percent format |
+| `make_charts.py` | 171 | `UP031` | Use format specifiers instead of percent format |
+| `make_charts.py` | 185 | `UP031` | Use format specifiers instead of percent format |
+| `make_charts.py` | 186 | `RUF046` | Value being cast to `int` is already an integer |
+| `make_charts.py` | 188 | `UP031` | Use format specifiers instead of percent format |
+| `make_charts.py` | 189 | `UP031` | Use format specifiers instead of percent format |
+| `make_charts.py` | 199 | `UP031` | Use format specifiers instead of percent format |
+| `make_charts.py` | 201 | `UP031` | Use format specifiers instead of percent format |
+| `make_charts.py` | 209 | `UP031` | Use format specifiers instead of percent format |
+| `make_charts.py` | 216 | `UP031` | Use format specifiers instead of percent format |
+| `make_charts.py` | 217 | `UP031` | Use format specifiers instead of percent format |
+| `make_charts.py` | 251 | `UP031` | Use format specifiers instead of percent format |
+| `make_charts.py` | 258 | `UP031` | Use format specifiers instead of percent format |
+| `make_charts.py` | 274 | `UP031` | Use format specifiers instead of percent format |
+| `make_charts.py` | 286 | `UP031` | Use format specifiers instead of percent format |
+| `make_charts.py` | 292 | `UP031` | Use format specifiers instead of percent format |
+| `make_charts.py` | 301 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 77 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 79 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 102 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 117 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 132 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 196 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 198 | `TRY004` | Prefer `TypeError` exception for invalid type |
+| `update_models.py` | 198 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 207 | `BLE001` | Do not catch blind exception: `Exception` |
+| `update_models.py` | 208 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 214 | `BLE001` | Do not catch blind exception: `Exception` |
+| `update_models.py` | 215 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 269 | `FURB122` | Use of `f.write` in a for loop |
+| `update_models.py` | 270 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 293 | `FURB167` | Use of regular expression alias `re.I` |
+| `update_models.py` | 309 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 316 | `UP017` | Use `datetime.UTC` alias |
+| `update_models.py` | 321 | `UP017` | Use `datetime.UTC` alias |
+| `update_models.py` | 354 | `UP017` | Use `datetime.UTC` alias |
+| `update_models.py` | 369 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 376 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 405 | `FURB167` | Use of regular expression alias `re.I` |
+| `update_models.py` | 427 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 432 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 439 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 498 | `FURB167` | Use of regular expression alias `re.I` |
+| `update_models.py` | 525 | `UP017` | Use `datetime.UTC` alias |
+| `update_models.py` | 536 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 542 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 543 | `UP032` | Use f-string instead of `format` call |
+| `update_models.py` | 554 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 588 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 619 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 646 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 699 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 722 | `UP017` | Use `datetime.UTC` alias |
+| `update_models.py` | 739 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 785 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 809 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 814 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 839 | `UP017` | Use `datetime.UTC` alias |
+| `update_models.py` | 846 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 848 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 856 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 861 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 877 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 879 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 881 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 882 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 884 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 886 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 888 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 890 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 892 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 910 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 939 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 945 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 964 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 965 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 966 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 974 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 979 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 984 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 986 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 988 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 997 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 1009 | `UP017` | Use `datetime.UTC` alias |
+| `update_models.py` | 1010 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 1027 | `UP031` | Use format specifiers instead of percent format |
+| `update_models.py` | 1030 | `UP031` | Use format specifiers instead of percent format |
+| `test_cli.py` | 17 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
+| `test_cli.py` | 37 | `UP022` | Prefer `capture_output` over sending `stdout` and `stderr` to `PIPE` |
+| `test_cli.py` | 37 | `PLW1510` | `subprocess.run` without explicit `check` argument |
+| `test_cli.py` | 39 | `UP021` | `universal_newlines` is deprecated, use `text` |
+| `test_cli.py` | 46 | `UP031` | Use format specifiers instead of percent format |
+| `test_cli.py` | 63 | `RUF059` | Unpacked variable `code` is never used |
+| `test_cli.py` | 79 | `RUF059` | Unpacked variable `code` is never used |
+| `test_cli.py` | 100 | `RUF059` | Unpacked variable `code` is never used |
+| `test_cli.py` | 196 | `RUF059` | Unpacked variable `calls` is never used |
+| `test_cli.py` | 214 | `RUF059` | Unpacked variable `calls` is never used |
+| `test_cli.py` | 215 | `RUF059` | Unpacked variable `code` is never used |
+| `test_cli.py` | 256 | `RUF012` | Mutable default value for class attribute |
+| `test_detect.py` | 1 | `I001` | Import block is un-sorted or un-formatted |
+| `test_detect.py` | 10 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
+| `test_detect.py` | 14 | `RUF012` | Mutable default value for class attribute |
+| `test_detect.py` | 242 | `RUF012` | Mutable default value for class attribute |
+| `test_detect.py` | 275 | `UP031` | Use format specifiers instead of percent format |
+| `test_features_code_remove.py` | 7 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
+| `test_features_code_remove.py` | 9 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
+| `test_features_code_remove.py` | 56 | `RUF059` | Unpacked variable `c` is never used |
+| `test_features_code_remove.py` | 62 | `RUF059` | Unpacked variable `c` is never used |
+| `test_features_code_remove.py` | 76 | `RUF059` | Unpacked variable `data` is never used |
+| `test_features_code_remove.py` | 80 | `RUF059` | Unpacked variable `data` is never used |
+| `test_features_code_remove.py` | 85 | `RUF012` | Mutable default value for class attribute |
+| `test_features_code_remove.py` | 118 | `RUF059` | Unpacked variable `out` is never used |
+| `test_features_code_remove.py` | 132 | `RUF059` | Unpacked variable `c` is never used |
+| `test_features_code_remove.py` | 147 | `RUF059` | Unpacked variable `c` is never used |
+| `test_features_code_remove.py` | 156 | `RUF059` | Unpacked variable `c` is never used |
+| `test_features_common.py` | 17 | `UP035` | `typing.Dict` is deprecated, use `dict` instead |
+| `test_features_common.py` | 24 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
+| `test_features_common.py` | 80 | `UP045` | Use `X \| None` for type annotations |
+| `test_features_common.py` | 81 | `UP045` | Use `X \| None` for type annotations |
+| `test_features_common.py` | 82 | `UP045` | Use `X \| None` for type annotations |
+| `test_features_common.py` | 85 | `UP006` | Use `dict` instead of `Dict` for type annotation |
+| `test_features_common.py` | 142 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
+| `test_features_common.py` | 143 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
+| `test_features_common.py` | 148 | `C408` | Unnecessary `dict()` call (rewrite as a literal) |
+| `test_features_common.py` | 201 | `UP031` | Use format specifiers instead of percent format |
+| `test_features_compare.py` | 8 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
+| `test_features_compare.py` | 10 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
+| `test_features_compare.py` | 101 | `RUF059` | Unpacked variable `data` is never used |
+| `test_features_compare.py` | 129 | `RUF059` | Unpacked variable `err` is never used |
+| `test_features_compare.py` | 139 | `I001` | Import block is un-sorted or un-formatted |
+| `test_features_modelfile.py` | 1 | `I001` | Import block is un-sorted or un-formatted |
+| `test_features_modelfile.py` | 8 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
+| `test_features_modelfile.py` | 10 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
+| `test_features_modelfile.py` | 19 | `UP031` | Use format specifiers instead of percent format |
+| `test_features_ollama.py` | 17 | `RUF012` | Mutable default value for class attribute |
+| `test_features_ollama.py` | 124 | `UP031` | Use format specifiers instead of percent format |
+| `test_features_ollama.py` | 243 | `RUF059` | Unpacked variable `m` is never used |
+| `test_features_ollama.py` | 308 | `RUF059` | Unpacked variable `call` is never used |
+| `test_features_phone.py` | 7 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
+| `test_features_phone.py` | 9 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
+| `test_features_phone.py` | 143 | `RUF012` | Mutable default value for class attribute |
+| `test_features_phone.py` | 168 | `RUF015` | Prefer `next(...)` over single element slice |
+| `test_features_refusal.py` | 8 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
+| `test_features_refusal.py` | 10 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
+| `test_features_refusal.py` | 102 | `RUF059` | Unpacked variable `err` is never used |
+| `test_features_update.py` | 9 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
+| `test_features_update.py` | 11 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
+| `test_features_update.py` | 46 | `RUF059` | Unpacked variable `data` is never used |
+| `test_features_update.py` | 46 | `RUF059` | Unpacked variable `items` is never used |
+| `test_features_update.py` | 126 | `RUF059` | Unpacked variable `data` is never used |
+| `test_features_update.py` | 139 | `RUF059` | Unpacked variable `out` is never used |
+| `test_features_update_models.py` | 6 | `F401` | `os` imported but unused |
+| `test_features_update_models.py` | 28 | `UP031` | Use format specifiers instead of percent format |
+| `test_features_update_models.py` | 111 | `RUF059` | Unpacked variable `dropped` is never used |
+| `test_features_update_models.py` | 111 | `RUF059` | Unpacked variable `refreshed` is never used |
+| `test_features_update_models.py` | 133 | `RUF059` | Unpacked variable `added` is never used |
+| `test_features_update_models.py` | 133 | `RUF059` | Unpacked variable `dropped` is never used |
+| `test_features_update_models.py` | 149 | `RUF059` | Unpacked variable `added` is never used |
+| `test_features_update_models.py` | 245 | `RUF059` | Unpacked variable `dropped` is never used |
+| `test_features_update_models.py` | 245 | `RUF059` | Unpacked variable `refreshed` is never used |
+| `test_fit.py` | 9 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
+| `test_fit.py` | 10 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
+| `test_fit.py` | 24 | `UP031` | Use format specifiers instead of percent format |
+| `test_grokbot.py` | 13 | `F401` | `uai.ollama` imported but unused |
+| `test_grokbot.py` | 20 | `UP031` | Use format specifiers instead of percent format |
+| `test_grokbot.py` | 80 | `RUF059` | Unpacked variable `body` is never used |
+| `test_grokbot.py` | 139 | `UP031` | Use format specifiers instead of percent format |
+| `test_kv.py` | 10 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
+| `test_kv.py` | 11 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
+| `test_models.py` | 14 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
+| `test_models.py` | 15 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
+| `test_models.py` | 25 | `RUF012` | Mutable default value for class attribute |
+| `test_models.py` | 195 | `RUF100` | Unused `noqa` directive (non-enabled: `E731`) |
+| `test_models.py` | 251 | `RUF059` | Unpacked variable `ms` is never used |
+| `test_models.py` | 258 | `RUF059` | Unpacked variable `src` is never used |
+| `test_models.py` | 444 | `I001` | Import block is un-sorted or un-formatted |
+| `test_models.py` | 456 | `I001` | Import block is un-sorted or un-formatted |
+| `uai.py` | 1 | `EXE001` | Shebang is present but file is not executable |
+| `uai.py` | 10 | `UP036` | Version block is outdated for minimum Python version |
+| `uai.py` | 11 | `UP031` | Use format specifiers instead of percent format |
+| `uai.py` | 16 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
+| `chat.py` | 23 | `UP031` | Use format specifiers instead of percent format |
+| `chat.py` | 29 | `UP031` | Use format specifiers instead of percent format |
+| `chat.py` | 31 | `UP031` | Use format specifiers instead of percent format |
+| `chat.py` | 38 | `UP031` | Use format specifiers instead of percent format |
+| `cli.py` | 83 | `UP031` | Use format specifiers instead of percent format |
+| `cli.py` | 153 | `BLE001` | Do not catch blind exception: `Exception` |
+| `cli.py` | 189 | `UP031` | Use format specifiers instead of percent format |
+| `cli.py` | 191 | `UP031` | Use format specifiers instead of percent format |
+| `cli.py` | 202 | `UP031` | Use format specifiers instead of percent format |
+
+_349 more issues not shown._
+
+### RitOnchain/awesome-claude-trading
+
+| File | Line | Rule | Message |
+| :--- | ---: | :--- | :--- |
+| `betting_against_beta.py` | 9 | `I001` | Import block is un-sorted or un-formatted |
+| `betting_against_beta.py` | 10 | `I001` | Import block is un-sorted or un-formatted |
+| `betting_against_beta.py` | 11 | `F401` | `pandas` imported but unused |
+| `crypto_trend.py` | 9 | `I001` | Import block is un-sorted or un-formatted |
+| `crypto_trend.py` | 10 | `I001` | Import block is un-sorted or un-formatted |
+| `dual_momentum.py` | 9 | `I001` | Import block is un-sorted or un-formatted |
+| `dual_momentum.py` | 10 | `I001` | Import block is un-sorted or un-formatted |
+| `gtaa_trend_filter.py` | 9 | `I001` | Import block is un-sorted or un-formatted |
+| `gtaa_trend_filter.py` | 10 | `I001` | Import block is un-sorted or un-formatted |
+| `low_volatility.py` | 9 | `I001` | Import block is un-sorted or un-formatted |
+| `low_volatility.py` | 10 | `I001` | Import block is un-sorted or un-formatted |
+| `momentum_cross_sectional.py` | 11 | `I001` | Import block is un-sorted or un-formatted |
+| `momentum_cross_sectional.py` | 12 | `I001` | Import block is un-sorted or un-formatted |
+| `overnight_vs_intraday.py` | 9 | `I001` | Import block is un-sorted or un-formatted |
+| `overnight_vs_intraday.py` | 10 | `I001` | Import block is un-sorted or un-formatted |
+| `pairs_trading.py` | 9 | `I001` | Import block is un-sorted or un-formatted |
+| `pairs_trading.py` | 10 | `I001` | Import block is un-sorted or un-formatted |
+| `risk_parity.py` | 9 | `I001` | Import block is un-sorted or un-formatted |
+| `risk_parity.py` | 10 | `I001` | Import block is un-sorted or un-formatted |
+| `short_term_reversal.py` | 9 | `I001` | Import block is un-sorted or un-formatted |
+| `short_term_reversal.py` | 10 | `I001` | Import block is un-sorted or un-formatted |
+| `short_term_reversal.py` | 10 | `F401` | `pandas` imported but unused |
+| `time_series_momentum.py` | 9 | `I001` | Import block is un-sorted or un-formatted |
+| `time_series_momentum.py` | 10 | `I001` | Import block is un-sorted or un-formatted |
+| `turn_of_month.py` | 9 | `I001` | Import block is un-sorted or un-formatted |
+| `turn_of_month.py` | 10 | `I001` | Import block is un-sorted or un-formatted |
+| `volatility_targeting.py` | 9 | `I001` | Import block is un-sorted or un-formatted |
+| `volatility_targeting.py` | 10 | `I001` | Import block is un-sorted or un-formatted |
 
 ### baidu/Unlimited-SVG
 
@@ -24,6 +264,7 @@ Static lint scan (`ruff check --isolated`, ruff 0.17.7, default rules) of public
 
 | File | Line | Rule | Message |
 | :--- | ---: | :--- | :--- |
+| `fuck_data_brokers.py` | 1 | `EXE001` | Shebang is present but file is not executable |
 | `browser.py` | 8 | `I001` | Import block is un-sorted or un-formatted |
 | `browser.py` | 115 | `C408` | Unnecessary `dict()` call (rewrite as a literal) |
 | `browser.py` | 136 | `PLW1509` | `preexec_fn` argument is unsafe when using threads |
@@ -157,213 +398,6 @@ Static lint scan (`ruff check --isolated`, ruff 0.17.7, default rules) of public
 | `test_sending.py` | 301 | `UP012` | Unnecessary call to `encode` as UTF-8 |
 | `test_sending.py` | 305 | `SIM117` | Use a single `with` statement with multiple contexts instead of nested `with` statements |
 | `test_sending.py` | 324 | `SIM117` | Use a single `with` statement with multiple contexts instead of nested `with` statements |
-
-### iamajmeena/neonclipping
-
-| File | Line | Rule | Message |
-| :--- | ---: | :--- | :--- |
-| `action.py` | 9 | `I001` | Import block is un-sorted or un-formatted |
-| `action.py` | 19 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `aiparts.py` | 185 | `BLE001` | Do not catch blind exception: `Exception` |
-| `aiparts.py` | 192 | `BLE001` | Do not catch blind exception: `Exception` |
-| `app.py` | 1 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 4 | `F401` | `sys` imported but unused |
-| `app.py` | 12 | `F401` | `yt_dlp` imported but unused |
-| `app.py` | 39 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 55 | `B008` | Do not perform function call `File` in parameter defaults; instead, perform the call within the function, or read the default from a module-level singleton variable |
-| `app.py` | 60 | `BLE001` | Do not catch blind exception: `Exception` |
-| `app.py` | 73 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 79 | `BLE001` | Do not catch blind exception: `Exception` |
-| `app.py` | 103 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 105 | `BLE001` | Do not catch blind exception: `Exception` |
-| `app.py` | 122 | `RUF059` | Unpacked variable `m` is never used |
-| `app.py` | 130 | `BLE001` | Do not catch blind exception: `Exception` |
-| `app.py` | 235 | `UP031` | Use format specifiers instead of percent format |
-| `app.py` | 246 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `app.py` | 253 | `BLE001` | Do not catch blind exception: `Exception` |
-| `app.py` | 254 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 269 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `app.py` | 295 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 318 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 322 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `app.py` | 322 | `BLE001` | Do not catch blind exception: `Exception` |
-| `app.py` | 373 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 394 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 406 | `BLE001` | Do not catch blind exception: `Exception` |
-| `app.py` | 407 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 409 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 429 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 456 | `BLE001` | Do not catch blind exception: `Exception` |
-| `app.py` | 457 | `BLE001` | Do not catch blind exception: `Exception` |
-| `app.py` | 457 | `F841` | Local variable `e` is assigned to but never used |
-| `app.py` | 472 | `BLE001` | Do not catch blind exception: `Exception` |
-| `app.py` | 500 | `BLE001` | Do not catch blind exception: `Exception` |
-| `app.py` | 549 | `UP034` | Avoid extraneous parentheses |
-| `app.py` | 561 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 586 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `app.py` | 586 | `BLE001` | Do not catch blind exception: `Exception` |
-| `app.py` | 591 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 618 | `BLE001` | Do not catch blind exception: `Exception` |
-| `app.py` | 623 | `BLE001` | Do not catch blind exception: `Exception` |
-| `app.py` | 634 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `app.py` | 634 | `BLE001` | Do not catch blind exception: `Exception` |
-| `app.py` | 636 | `UP031` | Use format specifiers instead of percent format |
-| `app.py` | 672 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 690 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 692 | `UP031` | Use format specifiers instead of percent format |
-| `app.py` | 703 | `BLE001` | Do not catch blind exception: `Exception` |
-| `app.py` | 704 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 710 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 716 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `app.py` | 734 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `app.py` | 734 | `BLE001` | Do not catch blind exception: `Exception` |
-| `app.py` | 737 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 739 | `RUF059` | Unpacked variable `hf` is never used |
-| `app.py` | 742 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `app.py` | 742 | `BLE001` | Do not catch blind exception: `Exception` |
-| `app.py` | 800 | `RUF013` | PEP 484 prohibits implicit `Optional` |
-| `app.py` | 934 | `BLE001` | Do not catch blind exception: `Exception` |
-| `app.py` | 940 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 945 | `BLE001` | Do not catch blind exception: `Exception` |
-| `app.py` | 952 | `BLE001` | Do not catch blind exception: `Exception` |
-| `app.py` | 981 | `BLE001` | Do not catch blind exception: `Exception` |
-| `app.py` | 983 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 985 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 1023 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 1026 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 1030 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 1037 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 1039 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 1039 | `F811` | Redefinition of unused `facecam_detect` from line 29: `facecam_detect` redefined here |
-| `app.py` | 1044 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 1045 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 1046 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 1047 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 1048 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 1051 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 1053 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 1056 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 1059 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 1061 | `I001` | Import block is un-sorted or un-formatted |
-| `app.py` | 1067 | `I001` | Import block is un-sorted or un-formatted |
-| `assistant.py` | 31 | `FURB167` | Use of regular expression alias `re.I` |
-| `assistant.py` | 35 | `RUF046` | Value being cast to `int` is already an integer |
-| `assistant.py` | 85 | `FURB167` | Use of regular expression alias `re.I` |
-| `automation.py` | 107 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `automation.py` | 178 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `bundles.py` | 2 | `I001` | Import block is un-sorted or un-formatted |
-| `bundles.py` | 5 | `F401` | `time` imported but unused |
-| `bundles.py` | 38 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `bundles.py` | 38 | `BLE001` | Do not catch blind exception: `Exception` |
-| `campaign_deals.py` | 17 | `FURB167` | Use of regular expression alias `re.I` |
-| `campaign_deals.py` | 151 | `UP017` | Use `datetime.UTC` alias |
-| `captions.py` | 2 | `I001` | Import block is un-sorted or un-formatted |
-| `captions.py` | 18 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `captions.py` | 20 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `captions.py` | 20 | `BLE001` | Do not catch blind exception: `Exception` |
-| `captions.py` | 36 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `captions.py` | 37 | `BLE001` | Do not catch blind exception: `Exception` |
-| `captions.py` | 40 | `I001` | Import block is un-sorted or un-formatted |
-| `captions.py` | 41 | `BLE001` | Do not catch blind exception: `Exception` |
-| `captions.py` | 47 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `captions.py` | 47 | `BLE001` | Do not catch blind exception: `Exception` |
-| `captions.py` | 92 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `captions.py` | 92 | `BLE001` | Do not catch blind exception: `Exception` |
-| `captions.py` | 99 | `I001` | Import block is un-sorted or un-formatted |
-| `captions.py` | 139 | `RUF046` | Value being cast to `int` is already an integer |
-| `captions.py` | 203 | `I001` | Import block is un-sorted or un-formatted |
-| `captions_yt.py` | 3 | `I001` | Import block is un-sorted or un-formatted |
-| `chat_replay.py` | 21 | `FURB167` | Use of regular expression alias `re.I` |
-| `chat_replay.py` | 22 | `FURB167` | Use of regular expression alias `re.I` |
-| `chat_replay.py` | 23 | `FURB167` | Use of regular expression alias `re.I` |
-| `chat_replay.py` | 24 | `FURB167` | Use of regular expression alias `re.I` |
-| `chat_replay.py` | 25 | `FURB167` | Use of regular expression alias `re.I` |
-| `chat_replay.py` | 29 | `FURB167` | Use of regular expression alias `re.I` |
-| `chat_replay.py` | 30 | `FURB167` | Use of regular expression alias `re.I` |
-| `chat_replay.py` | 31 | `FURB167` | Use of regular expression alias `re.I` |
-| `chat_replay.py` | 32 | `FURB167` | Use of regular expression alias `re.I` |
-| `chat_replay.py` | 34 | `FURB167` | Use of regular expression alias `re.I` |
-| `compat.py` | 8 | `I001` | Import block is un-sorted or un-formatted |
-| `compat.py` | 12 | `I001` | Import block is un-sorted or un-formatted |
-| `compat.py` | 53 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `compat.py` | 60 | `I001` | Import block is un-sorted or un-formatted |
-| `compat.py` | 68 | `PIE810` | Call `startswith` once with a `tuple` |
-| `compat.py` | 70 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `compat.py` | 90 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `cover.py` | 2 | `I001` | Import block is un-sorted or un-formatted |
-| `cover.py` | 9 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `cover.py` | 71 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `creators.py` | 23 | `I001` | Import block is un-sorted or un-formatted |
-| `creators.py` | 52 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `creators.py` | 63 | `BLE001` | Do not catch blind exception: `Exception` |
-| `creators.py` | 147 | `PERF102` | When using only the values of a dict use the `values()` method |
-| `creators.py` | 175 | `BLE001` | Do not catch blind exception: `Exception` |
-| `creators.py` | 191 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `creators.py` | 191 | `BLE001` | Do not catch blind exception: `Exception` |
-| `curation.py` | 5 | `I001` | Import block is un-sorted or un-formatted |
-| `curation.py` | 5 | `F401` | `math` imported but unused |
-| `curation.py` | 39 | `FURB167` | Use of regular expression alias `re.I` |
-| `curation.py` | 83 | `FURB167` | Use of regular expression alias `re.I` |
-| `build_guides.py` | 26 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `build_guides.py` | 27 | `BLE001` | Do not catch blind exception: `Exception` |
-| `build_guides.py` | 155 | `F541` | f-string without any placeholders |
-| `build_guides.py` | 156 | `F541` | f-string without any placeholders |
-| `make_shots.py` | 94 | `BLE001` | Do not catch blind exception: `Exception` |
-| `make_shots.py` | 112 | `UP031` | Use format specifiers instead of percent format |
-| `make_shots.py` | 168 | `BLE001` | Do not catch blind exception: `Exception` |
-| `editor_export.py` | 147 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `encoders.py` | 8 | `I001` | Import block is un-sorted or un-formatted |
-| `encoders.py` | 15 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `encoders.py` | 29 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `excite.py` | 7 | `I001` | Import block is un-sorted or un-formatted |
-| `excite.py` | 27 | `FURB167` | Use of regular expression alias `re.I` |
-| `excite.py` | 28 | `FURB167` | Use of regular expression alias `re.I` |
-| `facecam_detect.py` | 34 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `facecam_detect.py` | 49 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `friendly.py` | 44 | `FURB167` | Use of regular expression alias `re.I` |
-| `frozen.py` | 27 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `glossary.py` | 20 | `FURB167` | Use of regular expression alias `re.S` |
-| `highlights.py` | 12 | `I001` | Import block is un-sorted or un-formatted |
-| `highlights.py` | 88 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `hooks.py` | 2 | `I001` | Import block is un-sorted or un-formatted |
-| `hooks.py` | 15 | `SIM905` | Consider using a list literal instead of `str.split` |
-| `hooks.py` | 42 | `TRY004` | Prefer `TypeError` exception for invalid type |
-| `hooks.py` | 48 | `TRY004` | Prefer `TypeError` exception for invalid type |
-| `hooks.py` | 55 | `TRY004` | Prefer `TypeError` exception for invalid type |
-| `hooks.py` | 60 | `I001` | Import block is un-sorted or un-formatted |
-| `hooks.py` | 121 | `I001` | Import block is un-sorted or un-formatted |
-| `hooks.py` | 127 | `BLE001` | Do not catch blind exception: `Exception` |
-| `intent.py` | 19 | `FURB167` | Use of regular expression alias `re.I` |
-| `intent.py` | 20 | `FURB167` | Use of regular expression alias `re.I` |
-| `intent.py` | 21 | `FURB167` | Use of regular expression alias `re.I` |
-| `intent.py` | 22 | `FURB167` | Use of regular expression alias `re.I` |
-| `jobs.py` | 2 | `I001` | Import block is un-sorted or un-formatted |
-| `jobs.py` | 98 | `BLE001` | Do not catch blind exception: `Exception` |
-| `layouts.py` | 67 | `BLE001` | Do not catch blind exception: `Exception` |
-| `learn.py` | 8 | `I001` | Import block is un-sorted or un-formatted |
-| `learn.py` | 29 | `TRY004` | Prefer `TypeError` exception for invalid type |
-| `learn.py` | 81 | `TRY004` | Prefer `TypeError` exception for invalid type |
-| `live_clip.py` | 10 | `I001` | Import block is un-sorted or un-formatted |
-| `live_clip.py` | 38 | `BLE001` | Do not catch blind exception: `Exception` |
-| `live_clip.py` | 64 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `live_clip.py` | 87 | `W605` | Invalid escape sequence: `\:` |
-| `live_clip.py` | 87 | `W605` | Invalid escape sequence: `\:` |
-| `live_clip.py` | 114 | `BLE001` | Do not catch blind exception: `Exception` |
-| `live_clip.py` | 128 | `BLE001` | Do not catch blind exception: `Exception` |
-| `live_clip.py` | 146 | `SIM115` | Use a context manager for opening files |
-| `live_clip.py` | 156 | `SIM115` | Use a context manager for opening files |
-| `live_session.py` | 7 | `I001` | Import block is un-sorted or un-formatted |
-| `live_session.py` | 151 | `BLE001` | Do not catch blind exception: `Exception` |
-| `live_session.py` | 171 | `BLE001` | Do not catch blind exception: `Exception` |
-| `live_session.py` | 189 | `BLE001` | Do not catch blind exception: `Exception` |
-| `live_session.py` | 206 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `live_session.py` | 214 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `live_session.py` | 214 | `BLE001` | Do not catch blind exception: `Exception` |
-| `live_session.py` | 229 | `SIM115` | Use a context manager for opening files |
-| `live_session.py` | 231 | `SIM115` | Use a context manager for opening files |
-| `live_session.py` | 256 | `UP031` | Use format specifiers instead of percent format |
-
-_282 more issues not shown._
 
 ### microsoft/FreeHand
 
@@ -571,207 +605,4 @@ _282 more issues not shown._
 | `test_ci.py` | 262 | `PLW1510` | `subprocess.run` without explicit `check` argument |
 
 _355 more issues not shown._
-
-### pierridotite/mobile-agent-testers
-
-| File | Line | Rule | Message |
-| :--- | ---: | :--- | :--- |
-| `a11y.py` | 21 | `UP031` | Use format specifiers instead of percent format |
-| `agent_status.py` | 12 | `I001` | Import block is un-sorted or un-formatted |
-| `agent_status.py` | 17 | `ISC004` | Unparenthesized implicit string concatenation in collection |
-| `agent_status.py` | 25 | `ISC004` | Unparenthesized implicit string concatenation in collection |
-| `agent_status.py` | 30 | `ISC004` | Unparenthesized implicit string concatenation in collection |
-| `agent_status.py` | 71 | `FURB167` | Use of regular expression alias `re.I` |
-| `crawl.py` | 35 | `I001` | Import block is un-sorted or un-formatted |
-| `crawl.py` | 35 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `crawl.py` | 36 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `crawl.py` | 42 | `FURB167` | Use of regular expression alias `re.I` |
-| `crawl.py` | 44 | `FURB167` | Use of regular expression alias `re.I` |
-| `crawl.py` | 46 | `FURB167` | Use of regular expression alias `re.I` |
-| `crawl.py` | 52 | `FURB167` | Use of regular expression alias `re.I` |
-| `crawl.py` | 54 | `FURB167` | Use of regular expression alias `re.I` |
-| `crawl.py` | 58 | `FURB167` | Use of regular expression alias `re.I` |
-| `crawl.py` | 60 | `FURB167` | Use of regular expression alias `re.I` |
-| `crawl.py` | 62 | `FURB167` | Use of regular expression alias `re.I` |
-| `crawl.py` | 173 | `FURB167` | Use of regular expression alias `re.S` |
-| `replay_check.py` | 179 | `RUF007` | Prefer `itertools.pairwise()` over `zip()` when iterating over successive pairs |
-| `screen.py` | 7 | `I001` | Import block is un-sorted or un-formatted |
-| `screen.py` | 12 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `screen.py` | 13 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `screen.py` | 14 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `screen.py` | 18 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `screen.py` | 77 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `screen.py` | 77 | `BLE001` | Do not catch blind exception: `Exception` |
-| `screen.py` | 89 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `screen.py` | 89 | `BLE001` | Do not catch blind exception: `Exception` |
-| `type.py` | 3 | `I001` | Import block is un-sorted or un-formatted |
-| `type.py` | 29 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `type.py` | 30 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `type.py` | 33 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `type.py` | 35 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `color_filter.py` | 58 | `RUF046` | Value being cast to `int` is already an integer |
-| `compare.py` | 10 | `I001` | Import block is un-sorted or un-formatted |
-| `compare.py` | 73 | `ISC004` | Unparenthesized implicit string concatenation in collection |
-| `compare.py` | 77 | `ISC004` | Unparenthesized implicit string concatenation in collection |
-| `compare.py` | 87 | `ISC004` | Unparenthesized implicit string concatenation in collection |
-| `compare.py` | 99 | `ISC004` | Unparenthesized implicit string concatenation in collection |
-| `dashboard.py` | 36 | `F401` | `xml.etree.ElementTree` imported but unused |
-| `dashboard.py` | 43 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `dashboard.py` | 382 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `dashboard_demo.py` | 113 | `ISC004` | Unparenthesized implicit string concatenation in collection |
-| `dashboard_demo.py` | 251 | `B023` | Function definition does not bind loop variable `lang` |
-| `dashboard_demo.py` | 251 | `B023` | Function definition does not bind loop variable `W` |
-| `dashboard_demo.py` | 252 | `B023` | Function definition does not bind loop variable `folder` |
-| `dashboard_demo.py` | 253 | `B023` | Function definition does not bind loop variable `folder` |
-| `dashboard_demo.py` | 253 | `B023` | Function definition does not bind loop variable `dark` |
-| `dashboard_demo.py` | 254 | `B023` | Function definition does not bind loop variable `log` |
-| `dashboard_demo.py` | 254 | `B023` | Function definition does not bind loop variable `folder` |
-| `dashboard_demo.py` | 254 | `B023` | Function definition does not bind loop variable `W` |
-| `draft_issues.py` | 14 | `I001` | Import block is un-sorted or un-formatted |
-| `draft_issues.py` | 18 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `draft_issues.py` | 24 | `FURB167` | Use of regular expression alias `re.I` |
-| `draft_issues.py` | 252 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `ecr_replay.py` | 28 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `ecr_replay.py` | 33 | `FURB167` | Use of regular expression alias `re.I` |
-| `ecr_trace.py` | 131 | `RUF100` | Unused `noqa` directive (non-enabled: `E731`) |
-| `ecr_trace.py` | 132 | `RUF100` | Unused `noqa` directive (non-enabled: `E731`) |
-| `ecr_trace.py` | 199 | `RUF100` | Unused `noqa` directive (non-enabled: `E731`) |
-| `ecr_trace.py` | 256 | `UP031` | Use format specifiers instead of percent format |
-| `ecr_trace.py` | 256 | `FURB167` | Use of regular expression alias `re.S` |
-| `ecr_trace.py` | 463 | `UP017` | Use `datetime.UTC` alias |
-| `create_sim.py` | 4 | `I001` | Import block is un-sorted or un-formatted |
-| `screen.py` | 7 | `I001` | Import block is un-sorted or un-formatted |
-| `screen.py` | 12 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `screen.py` | 13 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `screen.py` | 19 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `screen.py` | 76 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `screen.py` | 76 | `BLE001` | Do not catch blind exception: `Exception` |
-| `type.py` | 4 | `I001` | Import block is un-sorted or un-formatted |
-| `type.py` | 10 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `type.py` | 16 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `map_diff.py` | 36 | `I001` | Import block is un-sorted or un-formatted |
-| `map_diff.py` | 36 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `map_diff.py` | 37 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `map_diff.py` | 104 | `ISC004` | Unparenthesized implicit string concatenation in collection |
-| `map_diff.py` | 120 | `ISC004` | Unparenthesized implicit string concatenation in collection |
-| `map_stats.py` | 22 | `I001` | Import block is un-sorted or un-formatted |
-| `map_stats.py` | 22 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `map_stats.py` | 23 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `matrix.py` | 12 | `SIM115` | Use a context manager for opening files |
-| `matrix.py` | 33 | `SIM102` | Use a single `if` statement instead of nested `if` statements |
-| `merge_screens.py` | 26 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `merge_screens.py` | 64 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `merge_screens.py` | 68 | `FURB167` | Use of regular expression alias `re.S` |
-| `merge_screens.py` | 113 | `BLE001` | Do not catch blind exception: `Exception` |
-| `notify.py` | 12 | `I001` | Import block is un-sorted or un-formatted |
-| `notify.py` | 18 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `notify.py` | 85 | `BLE001` | Do not catch blind exception: `Exception` |
-| `repair.py` | 25 | `F401` | `subprocess` imported but unused |
-| `repair.py` | 26 | `F401` | `time` imported but unused |
-| `repair.py` | 31 | `FURB167` | Use of regular expression alias `re.M` |
-| `replay_set.py` | 34 | `F401` | `subprocess` imported but unused |
-| `replay_set.py` | 40 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `replay_set.py` | 41 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `replay_set.py` | 42 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `replay_set.py` | 187 | `RUF100` | Unused `noqa` directive (non-enabled: `E731`) |
-| `summarize.py` | 16 | `I001` | Import block is un-sorted or un-formatted |
-| `summarize.py` | 193 | `ISC004` | Unparenthesized implicit string concatenation in collection |
-| `summarize.py` | 230 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `summarize.py` | 235 | `FURB167` | Use of regular expression alias `re.S` |
-| `summarize.py` | 236 | `BLE001` | Do not catch blind exception: `Exception` |
-| `browser.py` | 100 | `RUF100` | Unused `noqa` directive (non-enabled: `E731`) |
-| `browser.py` | 107 | `BLE001` | Do not catch blind exception: `Exception` |
-| `browser.py` | 166 | `FURB167` | Use of regular expression alias `re.I` |
-| `browser.py` | 281 | `FURB188` | Prefer `str.removeprefix()` over conditionally replacing with slice. |
-| `browser.py` | 332 | `BLE001` | Do not catch blind exception: `Exception` |
-| `test_a11y.py` | 8 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `test_agent_status.py` | 12 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `test_android_type.py` | 62 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `test_bug_report.py` | 30 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `test_build_args.py` | 38 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `test_build_args.py` | 61 | `RUF059` | Unpacked variable `args` is never used |
-| `test_build_args.py` | 92 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `test_build_args.py` | 132 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `test_build_args.py` | 187 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `test_build_args.py` | 191 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `test_color_filter.py` | 11 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `test_compare.py` | 11 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `test_compare.py` | 81 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `test_crawl.py` | 11 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `test_crawl.py` | 27 | `RUF012` | Mutable default value for class attribute |
-| `test_crawl.py` | 48 | `RUF059` | Unpacked variable `title` is never used |
-| `test_crawl.py` | 127 | `RUF059` | Unpacked variable `folder` is never used |
-| `test_crawl.py` | 127 | `RUF059` | Unpacked variable `crawler` is never used |
-| `test_crawl.py` | 144 | `RUF059` | Unpacked variable `crawler` is never used |
-| `test_crawl.py` | 200 | `RUF059` | Unpacked variable `phone` is never used |
-| `test_crawl.py` | 220 | `I001` | Import block is un-sorted or un-formatted |
-| `test_dashboard.py` | 15 | `I001` | Import block is un-sorted or un-formatted |
-| `test_dashboard.py` | 15 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `test_dashboard.py` | 16 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `test_dashboard.py` | 84 | `F821` | Undefined name `trace` |
-| `test_dashboard.py` | 88 | `F811` | Redefinition of unused `test_the_map_maker_is_marked_and_finds_a_screen_no_persona_reached` from line 64: `test_the_map_maker_is_marked_and_finds_a_screen_no_persona_reached` redefined here |
-| `test_dashboard.py` | 97 | `F811` | Redefinition of unused `test_two_runs_open_together_with_distinct_keys` from line 73: `test_two_runs_open_together_with_distinct_keys` redefined here |
-| `test_demo_pack.py` | 10 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `test_draft_issues.py` | 3 | `I001` | Import block is un-sorted or un-formatted |
-| `test_draft_issues.py` | 9 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `test_draft_issues.py` | 10 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `test_draft_issues.py` | 72 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `test_draft_issues.py` | 200 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `test_ecr_replay.py` | 14 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `test_ecr_replay.py` | 53 | `RUF100` | Unused `noqa` directive (non-enabled: `E731`) |
-| `test_ecr_replay.py` | 101 | `ISC004` | Unparenthesized implicit string concatenation in collection |
-| `test_ecr_trace.py` | 13 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `test_ecr_trace.py` | 173 | `RUF100` | Unused `noqa` directive (non-enabled: `E731`) |
-| `test_ecr_trace.py` | 207 | `RUF100` | Unused `noqa` directive (non-enabled: `E731`) |
-| `test_ecr_trace.py` | 326 | `RUF059` | Unpacked variable `values` is never used |
-| `test_ecr_trace.py` | 408 | `RUF100` | Unused `noqa` directive (non-enabled: `E731`) |
-| `test_ecr_trace.py` | 446 | `RUF100` | Unused `noqa` directive (non-enabled: `E731`) |
-| `test_ecr_trace.py` | 479 | `RUF100` | Unused `noqa` directive (non-enabled: `E731`) |
-| `test_ecr_trace.py` | 510 | `RUF100` | Unused `noqa` directive (non-enabled: `E731`) |
-| `test_ecr_trace.py` | 527 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `test_goal_check.py` | 12 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `test_llm_env.py` | 20 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `test_llm_env.py` | 61 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `test_map_diff.py` | 14 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `test_map_diff.py` | 15 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `test_map_diff.py` | 16 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `test_map_diff.py` | 22 | `RUF012` | Mutable default value for class attribute |
-| `test_matrix.py` | 25 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `test_matrix.py` | 39 | `FURB167` | Use of regular expression alias `re.S` |
-| `test_merge_screens.py` | 13 | `I001` | Import block is un-sorted or un-formatted |
-| `test_merge_screens.py` | 13 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `test_merge_screens.py` | 14 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `test_notify.py` | 16 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `test_notify.py` | 17 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `test_notify.py` | 18 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `test_notify.py` | 147 | `RUF059` | Unpacked variable `shown` is never used |
-| `test_repair.py` | 13 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `test_repair.py` | 14 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `test_repair.py` | 92 | `RUF059` | Unpacked variable `printed` is never used |
-| `test_repair.py` | 116 | `RUF015` | Prefer `next(...)` over single element slice |
-| `test_repair.py` | 119 | `RUF015` | Prefer `next(...)` over single element slice |
-| `test_repair.py` | 138 | `RUF015` | Prefer `next(...)` over single element slice |
-| `test_replay_set.py` | 13 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `test_replay_set.py` | 126 | `RUF015` | Prefer `next(...)` over single element slice |
-| `test_replay_set.py` | 232 | `RUF100` | Unused `noqa` directive (non-enabled: `E731`) |
-| `test_replay_set.py` | 250 | `RUF100` | Unused `noqa` directive (non-enabled: `E731`) |
-| `test_results_pipeline.py` | 71 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `test_results_pipeline.py` | 102 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `test_results_pipeline.py` | 165 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `test_results_pipeline.py` | 199 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `test_results_pipeline.py` | 210 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `test_setup.py` | 49 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `test_skill_copy.py` | 10 | `FURB167` | Use of regular expression alias `re.M` |
-| `test_summarize.py` | 15 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `test_summarize.py` | 99 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `test_summarize.py` | 223 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `test_summarize.py` | 233 | `RUF012` | Mutable default value for class attribute |
-| `test_summarize.py` | 290 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `test_web.py` | 24 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `test_web.py` | 25 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `test_web.py` | 134 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `test_web.py` | 213 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `test_web.py` | 317 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `test_web.py` | 324 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `test_web.py` | 368 | `PLW1510` | `subprocess.run` without explicit `check` argument |
 
