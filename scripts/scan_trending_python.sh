@@ -12,7 +12,7 @@ DATE="$(date -u +%F)"
 RAW="$(mktemp -d)"
 trap 'rm -rf "$RAW"' EXIT
 
-REPOS="$("$DIR/select_trending_python.sh" "$COUNT")"
+REPOS="$(bash "$DIR/select_trending_python.sh" "$COUNT")"
 if [ -z "$REPOS" ]; then
   echo "No repos selected; nothing to scan." >&2
   exit 1
@@ -20,7 +20,7 @@ fi
 
 while read -r repo; do
   [ -n "$repo" ] || continue
-  "$DIR/lint_repo.sh" "$repo" "$RAW"
+  bash "$DIR/lint_repo.sh" "$repo" "$RAW"
 done <<< "$REPOS"
 
 mkdir -p "$REPORT_DIR"
