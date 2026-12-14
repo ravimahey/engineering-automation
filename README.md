@@ -14,6 +14,8 @@ Scheduled GitHub Actions that check this repository's health, scan trending publ
 | Trending Python Lint Scan | `.github/workflows/trending-lint.yml` | 05:00 daily | Lints trending public Python repos with ruff | `reports/linting/`, `docs/` |
 | Trending Python Security Scan | `.github/workflows/security-scan.yml` | 06:00 daily | Runs Bandit and Semgrep (OWASP rules) on trending public Python repos | `reports/security/`, `docs/` |
 
+The two trending scans run every day on today's trending repositories: the top 5 (or the number set by `repo_count`) most-starred recently created Python repos, selected as described in sections 2 and 3. Each run reports on that day's selection. The maintenance check covers this repository.
+
 All three can also be started from the Actions tab (`workflow_dispatch`). The two trending workflows accept a `repo_count` input (default 5).
 
 The two trending workflows share a concurrency group (`trending-reports-main`), so they never push at the same time. The maintenance workflow has its own group.
