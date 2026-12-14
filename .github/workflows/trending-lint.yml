@@ -16,7 +16,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: trending-lint-${{ github.ref }}
+  group: trending-reports-main
   cancel-in-progress: false
 
 jobs:
