@@ -19,6 +19,8 @@ WORK="$(mktemp -d)"
 trap 'rm -rf "$WORK"' EXIT
 
 mkdir -p "$OUT_DIR"
+# Resolve before cd: the script changes directory into the clone below.
+OUT_DIR="$(cd "$OUT_DIR" && pwd)"
 git clone -q --depth 1 "https://github.com/${REPO}.git" "$WORK/src"
 
 # Run from inside the repo so reported paths are relative.
