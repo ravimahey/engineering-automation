@@ -47,11 +47,15 @@ jobs:
           SEMGREP_SEND_METRICS: 'off'
         run: bash scripts/scan_security_trending.sh "$REPO_COUNT" reports/security
 
+      - name: Build GitHub Pages Site
+        run: python3 scripts/build_site.py
+
       - name: Commit and Push Security Reports
         run: |
           git config user.name "Ravi Kumar"
           git config user.email "ravi752696@gmail.com"
           git add reports/security
+          git add docs
           if git diff --cached --quiet; then
             echo "[-] No new security reports to commit."
             exit 0

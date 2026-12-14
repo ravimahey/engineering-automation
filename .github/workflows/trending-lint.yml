@@ -46,6 +46,9 @@ jobs:
           REPO_COUNT: ${{ github.event.inputs.repo_count || '5' }}
         run: bash scripts/scan_trending_python.sh "$REPO_COUNT" reports/linting
 
+      - name: Build GitHub Pages Site
+        run: python3 scripts/build_site.py
+
       - name: Commit and Push Lint Report
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -53,6 +56,7 @@ jobs:
           git config user.name "Ravi Kumar"
           git config user.email "ravi752696@gmail.com"
           git add reports/linting
+          git add docs
           if git diff --cached --quiet; then
             echo "[-] No new lint report to commit."
             exit 0
