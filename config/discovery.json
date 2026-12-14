@@ -1,0 +1,9 @@
+{
+  "_comment": "Discovery settings. trending_html.enabled controls whether github.com/trending is read. It stays false until the scraping question in README is decided.",
+  "trending_html": {
+    "enabled": false
+  },
+  "user_agent": "TrendSentry/1.0 (+https://github.com/ravimahey/engineering-automation)",
+  "timeout_seconds": 20,
+  "max_retries": 3
+}
