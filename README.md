@@ -1,302 +1,186 @@
-# Engineering Automation Pipeline (`engineering-automation`)
+# engineering-automation
 
-[![Daily Engineering Maintenance](https://github.com/OWNER/engineering-automation/actions/workflows/daily-maintenance.yml/badge.svg)](https://github.com/OWNER/engineering-automation/actions/workflows/daily-maintenance.yml)
-[![Repository Status](https://img.shields.io/badge/Status-Production--Ready-brightgreen.svg)](#)
-[![Python Version](https://img.shields.io/badge/Python-3.12-blue.svg)](#)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](#)
+Scheduled GitHub Actions that check this repository's health, scan trending public Python repositories for lint and security issues, and publish the results as committed reports and a GitHub Pages site.
 
-A zero-touch, enterprise-grade engineering maintenance pipeline implemented with GitHub Actions. This repository performs scheduled daily health verification, dependency auditing, secret scanning, repository structure validation, and regression testing—recording audit-ready maintenance reports without manual intervention.
+**Live reports:** https://ravimahey.github.io/engineering-automation/
 
 ---
 
-## Table of Contents
+## What runs and when
 
-- [Overview & Objectives](#overview--objectives)
-- [Architecture & Workflow Design](#architecture--workflow-design)
-- [Repository Structure](#repository-structure)
-- [Daily Automated Activities](#daily-automated-activities)
-- [Workflow Configuration & Security Scopes](#workflow-configuration--security-scopes)
-- [Execution Schedule & Triggers](#execution-schedule--triggers)
-  - [Scheduled Execution](#scheduled-execution)
-  - [Manual Execution (`workflow_dispatch`)](#manual-execution-workflow_dispatch)
-- [Automated Maintenance Report](#automated-maintenance-report)
-- [Git Automation & Idempotency](#git-automation--idempotency)
-- [Setup & Deployment Guide](#setup--deployment-guide)
-- [Verification & Observability](#verification--observability)
-- [Troubleshooting Guide](#troubleshooting-guide)
-- [Security & Maintenance Recommendations](#security--maintenance-recommendations)
+| Workflow | File | Schedule (UTC) | What it does | Commits |
+| :--- | :--- | :--- | :--- | :--- |
+| Daily Engineering Maintenance | `.github/workflows/daily-maintenance.yml` | 04:00 daily | Validates this repo, scans it for secrets, checks dependencies, runs tests, writes a maintenance report | `reports/daily-maintenance.md` |
+| Trending Python Lint Scan | `.github/workflows/trending-lint.yml` | 05:00 daily | Lints trending public Python repos with ruff | `reports/linting/`, `docs/` |
+| Trending Python Security Scan | `.github/workflows/security-scan.yml` | 06:00 daily | Runs Bandit and Semgrep (OWASP rules) on trending public Python repos | `reports/security/`, `docs/` |
+
+All three can also be started from the Actions tab (`workflow_dispatch`). The two trending workflows accept a `repo_count` input (default 5).
+
+The two trending workflows share a concurrency group (`trending-reports-main`), so they never push at the same time. The maintenance workflow has its own group.
 
 ---
 
-## Overview & Objectives
+## 1. Daily maintenance (`daily-maintenance.yml`)
 
-In production engineering, repositories degrade over time due to dependency drift, unpinned actions, deprecated workflows, and configuration changes. `engineering-automation` establishes an autonomous daily maintenance cycle that:
+Runs on this repository itself.
 
-1. **Continuously audits repository integrity**: Verifies workflow syntax, timeouts, permissions, and structure.
-2. **Safeguards code and credentials**: Scans for accidental API keys, tokens, or improperly ignored files.
-3. **Monitors dependency freshness**: Identifies outdated or unpinned packages against upstream registries (PyPI).
-4. **Executes regression tests**: Validates that automation scripts remain operational.
-5. **Maintains a verifiable audit record**: Compiles reports into [`reports/daily-maintenance.md`](reports/daily-maintenance.md) with historical trend tracking.
-6. **Eliminates synthetic noise**: Never produces empty commits, fake edits, or artificial contribution events. Commits occur **only** when legitimate audit results update the report.
+1. **Validate** (`scripts/validate.py`): checks that required directories and files exist, that no temporary or cache files are present, that all YAML parses, and that each workflow declares explicit permissions, pins actions to full commit SHAs, sets a job timeout, and sets a concurrency group.
+2. **Security and dependency check** (`scripts/security_check.py`): scans text files for credential patterns (AWS keys, GitHub tokens, private keys, generic secret assignments), checks `.gitignore` coverage, checks that `requirements.txt` pins versions, and looks up newer versions of each pinned package on PyPI. If PyPI is unreachable it falls back to an offline result.
+3. **Tests**: `pytest tests/` with JUnit XML output.
+4. **Report** (`scripts/generate_report.py`): combines the three results into `reports/daily-maintenance.md`, with an executive summary, findings, a dependency table and an audit history.
+5. **Commit**: commits the report only when it changed, then pushes to `main`.
 
----
-
-## Architecture & Workflow Design
-
-The automation architecture follows a modular, non-overlapping sequence governed by strict security boundaries and failure handling:
-
-```
-+-----------------------------------------------------------------------------------+
-|                           GitHub Actions Runner (Ubuntu)                          |
-+-----------------------------------------------------------------------------------+
-|                                                                                   |
-|  [Triggers]                                                                       |
-|    |-- Cron: 04:00 UTC Daily                                                      |
-|    +-- Manual: workflow_dispatch                                                  |
-|                                                                                   |
-|  [Step 1: Environment Setup]                                                      |
-|    |-- actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 (Pinned SHA)     |
-|    |-- actions/setup-python@42375524e23c412d93fb67b49958b491fce71c38 (Pinned SHA) |
-|    +-- Install pinned dependencies from requirements.txt                          |
-|                                                                                   |
-|  [Step 2: Automated Verification]                                                 |
-|    |-- scripts/validate.py        --> reports/validation_results.json             |
-|    |-- scripts/security_check.py  --> reports/security_results.json               |
-|    +-- pytest tests/              --> reports/test_results.xml                    |
-|                                                                                   |
-|  [Step 3: Synthesis & Audit]                                                      |
-|    +-- scripts/generate_report.py --> reports/daily-maintenance.md                |
-|                                                                                   |
-|  [Step 4: Git Synchronization]                                                    |
-|    |-- Dedicated Identity: github-actions[bot]                                    |
-|    |-- Idempotent check (git diff --porcelain)                                    |
-|    |-- Safe pull --rebase & push origin main                                      |
-|    +-- Message: chore(maintenance): automated daily maintenance report [skip ci]   |
-+-----------------------------------------------------------------------------------+
-```
+Each validation step runs with `continue-on-error`, so one failure does not stop the report. A final step fails the run if any check failed.
 
 ---
 
-## Repository Structure
+## 2. Trending Python lint (`trending-lint.yml`)
 
-```
-engineering-automation/
-├── .github/
-│   └── workflows/
-│       └── daily-maintenance.yml   # Enterprise CI/CD workflow specification
-├── scripts/
-│   ├── validate.py                 # Structure, YAML, & workflow security validator
-│   ├── security_check.py           # Secret scanning & PyPI dependency health auditor
-│   └── generate_report.py          # Markdown synthesizer with historical rollups
-├── reports/
-│   └── daily-maintenance.md        # Living daily maintenance log & history
-├── tests/
-│   ├── __init__.py                 # Test package marker
-│   ├── test_validate.py            # Unit tests for structure and workflow validator
-│   ├── test_security_check.py      # Unit tests for secret scanner and package parser
-│   └── test_generate_report.py     # Unit tests for report generator and XML parser
-├── requirements.txt                # Pinned production dependencies (PyYAML, pytest)
-├── README.md                       # Engineering documentation and runbook
-└── .gitignore                      # Git exclusion rules for secrets, cache, and reports
-```
+### How repos are chosen
+GitHub has no public trending API, so selection uses a proxy: the most-starred Python repositories created in the last 30 days with more than 100 stars, excluding archived repos. Repos listed in `scripts/lint_exclude.txt` are skipped. The first N (default 5) are scanned.
 
----
+Selection is done by `scripts/select_trending_python.sh` with the `gh` CLI.
 
-## Daily Automated Activities
+### How each repo is linted
+`scripts/lint_repo.sh` does the following for each repo:
 
-Every daily execution performs 8 structured maintenance operations:
+- Clones the repo shallow (`--depth 1`) into a temporary folder.
+- Runs `ruff check --isolated --output-format json .` with ruff pinned to 0.17.7. `--isolated` ignores the repo's own ruff configuration, so every repo is judged by the same rules.
+- Saves the raw JSON and a `.name` file to `reports/linting/raw/<date>/`.
 
-| # | Activity | Implementation | Objective |
-| :--- | :--- | :--- | :--- |
-| **1** | **Repository Structure Validation** | `scripts/validate.py` | Enforces standard directory trees, core config presence, and prevents junk files (`.env`, `*.tmp`, `*.bak`). |
-| **2** | **Configuration & YAML Linting** | `scripts/validate.py` | Validates YAML syntax across all workflows and configs using `yaml.safe_load`. |
-| **3** | **GitHub Actions Security Check** | `scripts/validate.py` | Enforces explicit permissions, detects unpinned third-party actions, and verifies job timeouts. |
-| **4** | **Secret & Credential Scanning** | `scripts/security_check.py` | Audits files for AWS keys, GitHub tokens, private keys, and credential assignments. |
-| **5** | **Gitignore Policy Audit** | `scripts/security_check.py` | Ensures sensitive file extensions and local cache directories are safely ignored. |
-| **6** | **Dependency Health & Freshness** | `scripts/security_check.py` | Compares pinned requirements against upstream PyPI releases using PyPI's JSON API. |
-| **7** | **Automated Regression Suite** | `pytest tests/` | Runs comprehensive unit tests on all automation scripts and outputs JUnit XML metrics. |
-| **8** | **Audit Report Generation** | `scripts/generate_report.py`| Aggregates metrics into `reports/daily-maintenance.md`, preserving audit history. |
+Nothing from the scanned repo is installed, built or executed. Only source files are read.
+
+### What is committed
+`scripts/lint_trending_report.py` builds three files from the raw output:
+
+- `reports/linting/<date>-trending-python.md`: a summary table, then up to 200 issues per repo.
+- `reports/linting/<date>-trending-python.html`: a self-contained page, up to 500 issues per repo.
+- `reports/linting/<date>-trending-python.json`: a summary and every issue, with file, line, column, rule and message.
+
+The raw ruff JSON stays in `reports/linting/raw/<date>/` so the reports can be rebuilt later.
 
 ---
 
-## Workflow Configuration & Security Scopes
+## 3. Trending Python security scan (`security-scan.yml`)
 
-The workflow file [`.github/workflows/daily-maintenance.yml`](.github/workflows/daily-maintenance.yml) adheres to the **Principle of Least Privilege**:
+### What it checks
+Two tools run on each repo, with the same selection and the same clone-only safety rules:
 
-### 1. Minimal GitHub Token Permissions
-```yaml
-permissions:
-  contents: write    # Required strictly to commit and push updated maintenance reports
+- **Bandit 1.9.4**: Python security linter. Runs all of its tests with `bandit -r .`. Findings are mapped to CWE IDs where Bandit provides them.
+- **Semgrep 1.189.0**: runs only the `p/owasp-top-ten` rule pack, with metrics off. Repo-supplied Semgrep config is never used.
+
+The per-repo script is `scripts/security_repo.sh`. The orchestrator is `scripts/scan_security_trending.sh`.
+
+### What is committed
+`scripts/lint_security_report.py` writes:
+
+- `reports/security/<date>-security-scan.md`: a summary table (total, High, Medium, Low, top rules) and findings per repo, up to 300 per repo.
+- `reports/security/<date>-security-scan.html`: the same data, up to 500 per repo.
+- `reports/security/<date>-security-scan.json`: normalized findings from both tools, with severity, rule, file, line, CWE and OWASP labels where the rule provides them.
+- `reports/security/security-raw/<date>/`: the raw Bandit and Semgrep JSON per repo.
+
+Severity mapping: Bandit HIGH/MEDIUM/LOW is kept as is. Semgrep ERROR maps to HIGH, WARNING to MEDIUM, and INFO to LOW.
+
+**These are static-analysis hints for review, not confirmed vulnerabilities.** Many Bandit findings are in test code (for example `assert` statements, rule `B101`).
+
+### Known issue: scan output can quote scanned code
+The reports copy messages and, in the raw files, source snippets from the scanned repos. A repo that contains a real hardcoded credential would have that value copied into the committed reports and the public Pages site. The current findings only quote test placeholders such as `app-password-for-test`. The daily maintenance secret scan flags those strings, so its test `test_no_secrets_in_repository` currently fails. See *Known gaps* below.
+
+---
+
+## 4. GitHub Pages site (`docs/`)
+
+`scripts/build_site.py` runs in both trending workflows before they commit. It:
+
+- Copies each day's HTML, Markdown and JSON reports into `docs/reports/linting/` and `docs/reports/security/`. Raw scanner output is not copied.
+- Writes `docs/index.html` with the latest lint and security summary tables and links to every day's reports.
+- Adds `docs/.nojekyll` so GitHub Pages serves the files as they are.
+
+Pages serves from `/docs` on `main`.
+
+---
+
+## Repository layout
+
 ```
-No extraneous privileges (`pull-requests: write`, `issues: write`, or `admin`) are granted.
-
-### 2. Action Pinning with Full 40-Character Commit SHAs
-To protect against supply chain tampering, all third-party actions are pinned to immutable commit hashes:
-```yaml
-- uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
-- uses: actions/setup-python@42375524e23c412d93fb67b49958b491fce71c38 # v5.4.0
-```
-
-### 3. Concurrency Locking
-Prevents overlapping runs from colliding when pushing git commits:
-```yaml
-concurrency:
-  group: daily-maintenance-${{ github.ref }}
-  cancel-in-progress: false
-```
-
-### 4. Runner Timeout Controls
-Protects runner budgets from rogue hanging processes:
-```yaml
-timeout-minutes: 15
+.github/workflows/
+  daily-maintenance.yml      maintenance for this repo
+  trending-lint.yml          lint scan of trending Python repos
+  security-scan.yml          security scan of trending Python repos
+scripts/
+  validate.py                repo and workflow checks
+  security_check.py          secret scan, .gitignore policy, PyPI update check
+  generate_report.py         builds reports/daily-maintenance.md
+  select_trending_python.sh  picks trending repos (gh API)
+  lint_repo.sh               clones and lints one repo with ruff
+  lint_trending_report.py    builds the lint Markdown, HTML and JSON
+  scan_trending_python.sh    runs the lint pipeline for the selected repos
+  security_repo.sh           clones and runs Bandit and Semgrep on one repo
+  lint_security_report.py    builds the security Markdown, HTML and JSON
+  scan_security_trending.sh  runs the security pipeline for the selected repos
+  build_site.py              builds docs/ for GitHub Pages
+  lint_exclude.txt           repos skipped by the trending scans
+tests/                       pytest tests for the maintenance scripts
+reports/                     committed reports (see above)
+docs/                        GitHub Pages site (generated)
+requirements.txt             PyYAML and pytest, used by the maintenance workflow
+.gitattributes               keeps shell, YAML and Python files LF
 ```
 
 ---
 
-## Execution Schedule & Triggers
+## Run it yourself
 
-### Scheduled Execution
-The workflow runs automatically once daily at **04:00 UTC** (off-peak hours):
-```yaml
-on:
-  schedule:
-    - cron: '0 4 * * *'
-```
-
-### Manual Execution (`workflow_dispatch`)
-To trigger an immediate maintenance run:
-1. Navigate to your repository on GitHub.
-2. Select **Actions** > **Daily Engineering Maintenance**.
-3. Click **Run workflow**.
-4. *(Optional)* Check `dry_run` to execute all verification steps without pushing report changes to git.
-
-Alternatively, trigger via GitHub CLI:
-```bash
-gh workflow run daily-maintenance.yml
-```
-
----
-
-## Automated Maintenance Report
-
-The report [`reports/daily-maintenance.md`](reports/daily-maintenance.md) provides an executive overview and an append-only historical log:
-
-- **Executive Summary**: Table showing status across Structure, YAML, Tests, Secrets, and Dependencies.
-- **Dependency Health Matrix**: Real-time snapshot of packages, current spec, upstream version, and update status.
-- **Issues & Findings**: Actionable alerts categorizing warnings or errors.
-- **Recommended Actions**: Clear remediation steps for the engineering team.
-- **Execution History Log**: Retains a rolling log of past daily runs (date, UTC timestamp, trigger, commit hash, summary).
-
----
-
-## Git Automation & Idempotency
-
-To ensure reliable, loop-free Git operations:
-
-1. **Automation Identity**:
-   ```bash
-   git config user.name "github-actions[bot]"
-   git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-   ```
-2. **Idempotent Commits**:
-   The workflow checks `git status --porcelain reports/daily-maintenance.md`. If no changes occurred, no commit is generated.
-3. **Loop Prevention (`[skip ci]`)**:
-   Commits use the message:
-   ```
-   chore(maintenance): automated daily maintenance report [skip ci]
-   ```
-   Combined with the fact that the workflow triggers **only** on `schedule` and `workflow_dispatch` (not on `push`), infinite recursive triggers are impossible.
-4. **History Preservation**:
-   Uses `git pull --rebase origin main` before `git push origin main`. It never uses `--force` and never overwrites commit history.
-
----
-
-## Setup & Deployment Guide
-
-Follow these steps to initialize and deploy this repository:
-
-### Step 1: Create a Private GitHub Repository
-1. Open GitHub and create a new repository named `engineering-automation`.
-2. Set visibility to **Private**.
-3. Do not initialize with template files (use the local files created here).
-
-### Step 2: Initialize Git and Push Local Files
-From the project directory:
-```bash
-# Initialize git if not already initialized
-git init -b main
-
-# Add remote repository
-git remote add origin https://github.com/<YOUR-USERNAME-OR-ORG>/engineering-automation.git
-
-# Stage and commit all files
-git add .
-git commit -m "feat(init): production engineering automation baseline"
-
-# Push to default branch
-git push -u origin main
-```
-
-### Step 3: Enable Workflow Permissions in Repository Settings
-To allow the GitHub Actions bot to push report updates:
-1. Go to repository **Settings** > **Actions** > **General**.
-2. Scroll to **Workflow permissions**.
-3. Select **Read and write permissions**.
-4. Check **Allow GitHub Actions to create and approve pull requests** (optional, recommended for PR automations).
-5. Click **Save**.
-
----
-
-## Verification & Observability
-
-### Local Verification
-Run the verification suite locally before pushing:
+Trending scans need `gh` logged in (`gh auth login`), with ruff and Bandit installed. Semgrep does not run on Windows, so run the security scan on Linux or macOS, or in Actions.
 
 ```bash
-# 1. Install dependencies
-pip install -r requirements.txt
-
-# 2. Run repository structure and workflow validation
-python scripts/validate.py
-
-# 3. Run security and dependency scans
-python scripts/security_check.py
-
-# 4. Run automated unit tests
+# Maintenance checks
+python scripts/validate.py --json-out reports/validation_results.json
+python scripts/security_check.py --json-out reports/security_results.json
 pytest tests/ -v
 
-# 5. Generate a test report
-python scripts/generate_report.py
+# Trending lint (writes reports/linting/)
+bash scripts/scan_trending_python.sh 5 reports/linting
+
+# Trending security (writes reports/security/)
+bash scripts/scan_security_trending.sh 5 reports/security
+
+# Rebuild the Pages site from the committed reports
+python scripts/build_site.py
 ```
 
-### Cloud Verification on GitHub
-1. After pushing to GitHub, go to **Actions** tab.
-2. Under **Workflows**, click **Daily Engineering Maintenance**.
-3. Click **Run workflow** to trigger a manual run (`workflow_dispatch`).
-4. Wait for completion (typically under 45 seconds).
-5. Verify:
-   - Green checkmark on the workflow run.
-   - Inspect step logs: `Validate Repository Structure and Workflows`, `Run Security and Dependency Audits`, `Execute Automated Regression Tests`.
-   - Inspect [`reports/daily-maintenance.md`](reports/daily-maintenance.md) to confirm the new execution entry was recorded.
+---
+
+## Permissions, security and identity
+
+- Each workflow requests only `contents: write`, the minimum needed to push its output.
+- Third-party actions are pinned to full commit SHAs.
+- Scanned repositories are only cloned and read. Nothing from them is installed or run.
+- Commits use the same git identity as the maintenance workflow.
+- Scans read public repositories only, and nothing is posted back to them.
 
 ---
 
-## Troubleshooting Guide
+## Known gaps
 
-| Issue | Root Cause | Solution |
-| :--- | :--- | :--- |
-| **`Permission to ... denied to github-actions[bot]`** | Repository permissions restrict GITHUB_TOKEN write access. | Navigate to **Settings > Actions > General > Workflow permissions**, select **Read and write permissions**, and save. |
-| **Action fails on PyPI lookup** | Transient network timeout during PyPI query. | The script handles network errors gracefully with `OFFLINE_SKIPPED` without failing the workflow. If persistent, check GitHub runner outbound networking. |
-| **Merge conflict during report push** | Another commit was pushed to `main` while workflow ran. | The workflow executes `git pull --rebase origin main` before pushing. Concurrency lock prevents overlapping runs. |
-| **Action pinning warning in `validate.py`** | A workflow step references a mutable tag (e.g. `@v4`). | Replace tag with the full 40-character commit SHA (e.g. `@11bd71901bbe5b1630ceea73d27597364c9af683`). |
-| **Scheduled cron not triggering** | GitHub disables cron on inactive private repositories (after 60 days of no repo activity). | Trigger the workflow manually via `workflow_dispatch` or push a commit to re-enable cron scheduling. |
+- **Secret scan fails on the scan reports.** See section 3. `test_no_secrets_in_repository` fails because the security reports quote test placeholders. The fix needs a decision: redact quoted values and source snippets in the reports, exclude generated scan output from the secret scan, or both. Removing the strings from git history would also require rewriting history.
+- **Trending is a proxy.** GitHub has no trending API, so repos are chosen by star count among recently created Python projects.
+- **Only Python is scanned.** Other languages are skipped, because building or installing them would run code from those repos.
+- **Excluded repos.** `scripts/lint_exclude.txt` currently excludes `Hut-hzf/ung220z-tool`, whose description is a device credential-extraction tool.
+- **Lint rule set.** Ruff runs its default rules at version 0.17.7 in isolated mode. Results change if the pin changes.
+- **Semgrep OWASP labels.** The OWASP column is filled only when a rule provides OWASP metadata. Not every rule does.
+- **No comments on other repos.** The scans only produce reports. Posting comments on scanned repos is not implemented.
+- **Truncated Markdown.** Markdown caps each repo at 300 security findings and 200 lint issues. The JSON has every finding.
+- **Maintenance JSON not kept.** The maintenance workflow commits only `reports/daily-maintenance.md`. Its JSON intermediates are not kept.
+- **Node 20 warning.** The pinned `actions/checkout` and `actions/setup-python` run on Node 20, which GitHub has deprecated. The pins need updating before Node 20 is removed.
 
 ---
 
-## Security & Maintenance Recommendations
+## Verification status
 
-1. **Keep Repository Private**: Ensure the repository settings maintain **Private** visibility to protect internal audit reports and operational logs.
-2. **Regularly Audit Dependencies**: When `reports/daily-maintenance.md` highlights outdated packages in the Dependency Health Matrix, update version bounds in `requirements.txt`.
-3. **Never Store Secrets in Code**: All sensitive credentials must use GitHub Secrets (`${{ secrets.SECRET_NAME }}`).
-4. **Monitor Runner Costs**: The pipeline uses `ubuntu-latest` and completes in under 1 minute per day (~30 minutes/month), remaining well within the GitHub Actions free tier (2,000 minutes/month for private repositories).
-5. **Enforce Branch Protection**: Configure branch protection rules on `main` to require status checks to pass before merging PRs.
+- The three workflows were run manually in GitHub Actions and succeeded after fixes. Their scheduled runs had not fired at the time of writing.
+- The GitHub Pages site builds and serves the reports.
+- `validate.py` passes on this repository.
+- The pytest suite runs; `test_no_secrets_in_repository` currently fails for the reason in *Known gaps*.
+
+Check the latest runs in the Actions tab and the latest reports on the Pages site.
