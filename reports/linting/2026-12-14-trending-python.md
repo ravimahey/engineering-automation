@@ -1,6 +1,6 @@
 # Trending Python Repos: Lint Report (2026-12-14)
 
-Static lint scan (`ruff check --isolated`, ruff 0.17.7, default rules) of public repos selected from GitHub's most-starred recently created Python projects. Repos were cloned shallow and never installed or executed.
+Static lint scan (ruff 0.17.7, `check --isolated`, default rules) of public repos selected from GitHub's most-starred recently created Python projects. Repos were cloned shallow and never installed or executed.
 
 ## Summary
 
@@ -219,7 +219,7 @@ Static lint scan (`ruff check --isolated`, ruff 0.17.7, default rules) of public
 | `cli.py` | 191 | `UP031` | Use format specifiers instead of percent format |
 | `cli.py` | 202 | `UP031` | Use format specifiers instead of percent format |
 
-_349 more issues not shown._
+_349 more issues not shown in Markdown; see the JSON report._
 
 ### RitOnchain/awesome-claude-trading
 
@@ -604,5 +604,5 @@ _349 more issues not shown._
 | `test_ci.py` | 253 | `PLW1510` | `subprocess.run` without explicit `check` argument |
 | `test_ci.py` | 262 | `PLW1510` | `subprocess.run` without explicit `check` argument |
 
-_355 more issues not shown._
+_355 more issues not shown in Markdown; see the JSON report._
 

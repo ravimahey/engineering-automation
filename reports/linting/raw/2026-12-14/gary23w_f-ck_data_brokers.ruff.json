@@ -1,0 +1,4116 @@
+[
+  {
+    "cell": null,
+    "code": "EXE001",
+    "end_location": {
+      "column": 23,
+      "row": 1
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/fuck_data_brokers.py",
+    "fix": null,
+    "location": {
+      "column": 1,
+      "row": 1
+    },
+    "message": "Shebang is present but file is not executable",
+    "name": "non-executable-file-with-shebang",
+    "noqa_row": 8,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/non-executable-file-with-shebang"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 30,
+      "row": 18
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/browser.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import json\nimport os\nimport queue\nimport shutil\nimport subprocess\nimport sys\nimport threading\nimport time\nfrom pathlib import Path\n\nfrom . import errors, storage\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 21
+          },
+          "location": {
+            "column": 1,
+            "row": 8
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 8
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "name": "unsorted-imports",
+    "noqa_row": 8,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "C408",
+    "end_location": {
+      "column": 97,
+      "row": 115
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/browser.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "{'stdin': subprocess.DEVNULL, 'stdout': subprocess.DEVNULL, 'stderr': subprocess.DEVNULL}",
+          "end_location": {
+            "column": 97,
+            "row": 115
+          },
+          "location": {
+            "column": 13,
+            "row": 115
+          }
+        }
+      ],
+      "message": "Rewrite as a literal"
+    },
+    "location": {
+      "column": 13,
+      "row": 115
+    },
+    "message": "Unnecessary `dict()` call (rewrite as a literal)",
+    "name": "unnecessary-collection-call",
+    "noqa_row": 115,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-collection-call"
+  },
+  {
+    "cell": null,
+    "code": "PLW1509",
+    "end_location": {
+      "column": 115,
+      "row": 136
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/browser.py",
+    "fix": null,
+    "location": {
+      "column": 87,
+      "row": 136
+    },
+    "message": "`preexec_fn` argument is unsafe when using threads",
+    "name": "subprocess-popen-preexec-fn",
+    "noqa_row": 136,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/subprocess-popen-preexec-fn"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 103,
+      "row": 6
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/cli.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import argparse\nimport sys\n\nfrom . import (\n    commands,\n    errors,\n    mcp_server,\n    menu,\n    prompts,\n    registry,\n    replies,\n    roster,\n    storage,\n    tracker,\n)\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 9
+          },
+          "location": {
+            "column": 1,
+            "row": 3
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 3
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "name": "unsorted-imports",
+    "noqa_row": 3,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "C408",
+    "end_location": {
+      "column": 108,
+      "row": 12
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/cli.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "{'nargs': '?', 'default': ''}",
+          "end_location": {
+            "column": 108,
+            "row": 12
+          },
+          "location": {
+            "column": 81,
+            "row": 12
+          }
+        }
+      ],
+      "message": "Rewrite as a literal"
+    },
+    "location": {
+      "column": 81,
+      "row": 12
+    },
+    "message": "Unnecessary `dict()` call (rewrite as a literal)",
+    "name": "unnecessary-collection-call",
+    "noqa_row": 12,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-collection-call"
+  },
+  {
+    "cell": null,
+    "code": "C408",
+    "end_location": {
+      "column": 92,
+      "row": 13
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/cli.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "{'type': int, 'default': 20}",
+          "end_location": {
+            "column": 92,
+            "row": 13
+          },
+          "location": {
+            "column": 66,
+            "row": 13
+          }
+        }
+      ],
+      "message": "Rewrite as a literal"
+    },
+    "location": {
+      "column": 66,
+      "row": 13
+    },
+    "message": "Unnecessary `dict()` call (rewrite as a literal)",
+    "name": "unnecessary-collection-call",
+    "noqa_row": 13,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-collection-call"
+  },
+  {
+    "cell": null,
+    "code": "C408",
+    "end_location": {
+      "column": 174,
+      "row": 13
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/cli.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "{'default': '', 'help': 'only brokers whose name contains this text'}",
+          "end_location": {
+            "column": 174,
+            "row": 13
+          },
+          "location": {
+            "column": 107,
+            "row": 13
+          }
+        }
+      ],
+      "message": "Rewrite as a literal"
+    },
+    "location": {
+      "column": 107,
+      "row": 13
+    },
+    "message": "Unnecessary `dict()` call (rewrite as a literal)",
+    "name": "unnecessary-collection-call",
+    "noqa_row": 13,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-collection-call"
+  },
+  {
+    "cell": null,
+    "code": "C408",
+    "end_location": {
+      "column": 306,
+      "row": 13
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/cli.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "{'action': 'store_true', 'help': 'for a platform you name with --match: ask for all of it, your account included'}",
+          "end_location": {
+            "column": 306,
+            "row": 13
+          },
+          "location": {
+            "column": 194,
+            "row": 13
+          }
+        }
+      ],
+      "message": "Rewrite as a literal"
+    },
+    "location": {
+      "column": 194,
+      "row": 13
+    },
+    "message": "Unnecessary `dict()` call (rewrite as a literal)",
+    "name": "unnecessary-collection-call",
+    "noqa_row": 13,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-collection-call"
+  },
+  {
+    "cell": null,
+    "code": "C408",
+    "end_location": {
+      "column": 125,
+      "row": 14
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/cli.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "{'nargs': '?', 'default': ''}",
+          "end_location": {
+            "column": 125,
+            "row": 14
+          },
+          "location": {
+            "column": 98,
+            "row": 14
+          }
+        }
+      ],
+      "message": "Rewrite as a literal"
+    },
+    "location": {
+      "column": 98,
+      "row": 14
+    },
+    "message": "Unnecessary `dict()` call (rewrite as a literal)",
+    "name": "unnecessary-collection-call",
+    "noqa_row": 14,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-collection-call"
+  },
+  {
+    "cell": null,
+    "code": "C408",
+    "end_location": {
+      "column": 91,
+      "row": 15
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/cli.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "{'nargs': '?', 'default': ''}",
+          "end_location": {
+            "column": 91,
+            "row": 15
+          },
+          "location": {
+            "column": 64,
+            "row": 15
+          }
+        }
+      ],
+      "message": "Rewrite as a literal"
+    },
+    "location": {
+      "column": 64,
+      "row": 15
+    },
+    "message": "Unnecessary `dict()` call (rewrite as a literal)",
+    "name": "unnecessary-collection-call",
+    "noqa_row": 15,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-collection-call"
+  },
+  {
+    "cell": null,
+    "code": "C408",
+    "end_location": {
+      "column": 171,
+      "row": 16
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/cli.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "{'nargs': '?', 'default': '', 'help': 'only companies whose name contains this text'}",
+          "end_location": {
+            "column": 171,
+            "row": 16
+          },
+          "location": {
+            "column": 91,
+            "row": 16
+          }
+        }
+      ],
+      "message": "Rewrite as a literal"
+    },
+    "location": {
+      "column": 91,
+      "row": 16
+    },
+    "message": "Unnecessary `dict()` call (rewrite as a literal)",
+    "name": "unnecessary-collection-call",
+    "noqa_row": 16,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-collection-call"
+  },
+  {
+    "cell": null,
+    "code": "C408",
+    "end_location": {
+      "column": 210,
+      "row": 16
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/cli.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "{'type': int, 'default': 1}",
+          "end_location": {
+            "column": 210,
+            "row": 16
+          },
+          "location": {
+            "column": 185,
+            "row": 16
+          }
+        }
+      ],
+      "message": "Rewrite as a literal"
+    },
+    "location": {
+      "column": 185,
+      "row": 16
+    },
+    "message": "Unnecessary `dict()` call (rewrite as a literal)",
+    "name": "unnecessary-collection-call",
+    "noqa_row": 16,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-collection-call"
+  },
+  {
+    "cell": null,
+    "code": "C408",
+    "end_location": {
+      "column": 184,
+      "row": 17
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/cli.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "{'action': 'store_true', 'help': 'leave out the companies and their numbers, to share the list'}",
+          "end_location": {
+            "column": 184,
+            "row": 17
+          },
+          "location": {
+            "column": 90,
+            "row": 17
+          }
+        }
+      ],
+      "message": "Rewrite as a literal"
+    },
+    "location": {
+      "column": 90,
+      "row": 17
+    },
+    "message": "Unnecessary `dict()` call (rewrite as a literal)",
+    "name": "unnecessary-collection-call",
+    "noqa_row": 17,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-collection-call"
+  },
+  {
+    "cell": null,
+    "code": "C408",
+    "end_location": {
+      "column": 192,
+      "row": 18
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/cli.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "{'nargs': 2, 'metavar': ('REF', 'NUMBER'), 'help': 'note the broker\\'s own number for a request by hand'}",
+          "end_location": {
+            "column": 192,
+            "row": 18
+          },
+          "location": {
+            "column": 92,
+            "row": 18
+          }
+        }
+      ],
+      "message": "Rewrite as a literal"
+    },
+    "location": {
+      "column": 92,
+      "row": 18
+    },
+    "message": "Unnecessary `dict()` call (rewrite as a literal)",
+    "name": "unnecessary-collection-call",
+    "noqa_row": 18,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-collection-call"
+  },
+  {
+    "cell": null,
+    "code": "C408",
+    "end_location": {
+      "column": 301,
+      "row": 19
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/cli.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "{'action': 'store_true', 'help': 'stop skipping them'}",
+          "end_location": {
+            "column": 301,
+            "row": 19
+          },
+          "location": {
+            "column": 249,
+            "row": 19
+          }
+        }
+      ],
+      "message": "Rewrite as a literal"
+    },
+    "location": {
+      "column": 249,
+      "row": 19
+    },
+    "message": "Unnecessary `dict()` call (rewrite as a literal)",
+    "name": "unnecessary-collection-call",
+    "noqa_row": 19,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-collection-call"
+  },
+  {
+    "cell": null,
+    "code": "C408",
+    "end_location": {
+      "column": 148,
+      "row": 20
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/cli.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "{'nargs': '?', 'default': '', 'choices': ['', 'on', 'off']}",
+          "end_location": {
+            "column": 148,
+            "row": 20
+          },
+          "location": {
+            "column": 94,
+            "row": 20
+          }
+        }
+      ],
+      "message": "Rewrite as a literal"
+    },
+    "location": {
+      "column": 94,
+      "row": 20
+    },
+    "message": "Unnecessary `dict()` call (rewrite as a literal)",
+    "name": "unnecessary-collection-call",
+    "noqa_row": 20,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-collection-call"
+  },
+  {
+    "cell": null,
+    "code": "C408",
+    "end_location": {
+      "column": 215,
+      "row": 22
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/cli.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "{'nargs': '?', 'default': '', 'help': 'another page of their form, if the one on record is wrong'}",
+          "end_location": {
+            "column": 215,
+            "row": 22
+          },
+          "location": {
+            "column": 122,
+            "row": 22
+          }
+        }
+      ],
+      "message": "Rewrite as a literal"
+    },
+    "location": {
+      "column": 122,
+      "row": 22
+    },
+    "message": "Unnecessary `dict()` call (rewrite as a literal)",
+    "name": "unnecessary-collection-call",
+    "noqa_row": 22,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-collection-call"
+  },
+  {
+    "cell": null,
+    "code": "C408",
+    "end_location": {
+      "column": 94,
+      "row": 23
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/cli.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "{'type': int, 'default': 20}",
+          "end_location": {
+            "column": 94,
+            "row": 23
+          },
+          "location": {
+            "column": 68,
+            "row": 23
+          }
+        }
+      ],
+      "message": "Rewrite as a literal"
+    },
+    "location": {
+      "column": 68,
+      "row": 23
+    },
+    "message": "Unnecessary `dict()` call (rewrite as a literal)",
+    "name": "unnecessary-collection-call",
+    "noqa_row": 23,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-collection-call"
+  },
+  {
+    "cell": null,
+    "code": "C408",
+    "end_location": {
+      "column": 124,
+      "row": 24
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/cli.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "{'type': int, 'default': 10}",
+          "end_location": {
+            "column": 124,
+            "row": 24
+          },
+          "location": {
+            "column": 98,
+            "row": 24
+          }
+        }
+      ],
+      "message": "Rewrite as a literal"
+    },
+    "location": {
+      "column": 98,
+      "row": 24
+    },
+    "message": "Unnecessary `dict()` call (rewrite as a literal)",
+    "name": "unnecessary-collection-call",
+    "noqa_row": 24,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-collection-call"
+  },
+  {
+    "cell": null,
+    "code": "C408",
+    "end_location": {
+      "column": 206,
+      "row": 24
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/cli.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "{'default': '', 'help': 'only brokers whose name contains this text'}",
+          "end_location": {
+            "column": 206,
+            "row": 24
+          },
+          "location": {
+            "column": 139,
+            "row": 24
+          }
+        }
+      ],
+      "message": "Rewrite as a literal"
+    },
+    "location": {
+      "column": 139,
+      "row": 24
+    },
+    "message": "Unnecessary `dict()` call (rewrite as a literal)",
+    "name": "unnecessary-collection-call",
+    "noqa_row": 24,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-collection-call"
+  },
+  {
+    "cell": null,
+    "code": "C408",
+    "end_location": {
+      "column": 130,
+      "row": 25
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/cli.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "{'nargs': '?', 'default': str(registry.BUNDLED_LIST)}",
+          "end_location": {
+            "column": 130,
+            "row": 25
+          },
+          "location": {
+            "column": 79,
+            "row": 25
+          }
+        }
+      ],
+      "message": "Rewrite as a literal"
+    },
+    "location": {
+      "column": 79,
+      "row": 25
+    },
+    "message": "Unnecessary `dict()` call (rewrite as a literal)",
+    "name": "unnecessary-collection-call",
+    "noqa_row": 25,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-collection-call"
+  },
+  {
+    "cell": null,
+    "code": "C408",
+    "end_location": {
+      "column": 281,
+      "row": 25
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/cli.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "{'dest': 'files', 'action': 'append', 'default': [], 'metavar': 'KEY=FILE', 'help': 'a registry file downloaded by hand, for example or=oregon.csv'}",
+          "end_location": {
+            "column": 281,
+            "row": 25
+          },
+          "location": {
+            "column": 144,
+            "row": 25
+          }
+        }
+      ],
+      "message": "Rewrite as a literal"
+    },
+    "location": {
+      "column": 144,
+      "row": 25
+    },
+    "message": "Unnecessary `dict()` call (rewrite as a literal)",
+    "name": "unnecessary-collection-call",
+    "noqa_row": 25,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-collection-call"
+  },
+  {
+    "cell": null,
+    "code": "C408",
+    "end_location": {
+      "column": 160,
+      "row": 26
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/cli.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "{'nargs': '+', 'help': 'references, or \"all\"; REF:LABEL when several emails wait for one request'}",
+          "end_location": {
+            "column": 160,
+            "row": 26
+          },
+          "location": {
+            "column": 64,
+            "row": 26
+          }
+        }
+      ],
+      "message": "Rewrite as a literal"
+    },
+    "location": {
+      "column": 64,
+      "row": 26
+    },
+    "message": "Unnecessary `dict()` call (rewrite as a literal)",
+    "name": "unnecessary-collection-call",
+    "noqa_row": 26,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-collection-call"
+  },
+  {
+    "cell": null,
+    "code": "C408",
+    "end_location": {
+      "column": 148,
+      "row": 27
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/cli.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "{'nargs': '?', 'help': 'the req-... reference; leave out if the reply contains it'}",
+          "end_location": {
+            "column": 148,
+            "row": 27
+          },
+          "location": {
+            "column": 67,
+            "row": 27
+          }
+        }
+      ],
+      "message": "Rewrite as a literal"
+    },
+    "location": {
+      "column": 67,
+      "row": 27
+    },
+    "message": "Unnecessary `dict()` call (rewrite as a literal)",
+    "name": "unnecessary-collection-call",
+    "noqa_row": 27,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-collection-call"
+  },
+  {
+    "cell": null,
+    "code": "C408",
+    "end_location": {
+      "column": 228,
+      "row": 27
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/cli.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "{'nargs': '?', 'help': 'file with the reply text; otherwise paste it'}",
+          "end_location": {
+            "column": 228,
+            "row": 27
+          },
+          "location": {
+            "column": 160,
+            "row": 27
+          }
+        }
+      ],
+      "message": "Rewrite as a literal"
+    },
+    "location": {
+      "column": 160,
+      "row": 27
+    },
+    "message": "Unnecessary `dict()` call (rewrite as a literal)",
+    "name": "unnecessary-collection-call",
+    "noqa_row": 27,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-collection-call"
+  },
+  {
+    "cell": null,
+    "code": "C408",
+    "end_location": {
+      "column": 162,
+      "row": 30
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/cli.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "{'type': int, 'default': 20, 'help': 'how many new letters each run (default 20)'}",
+          "end_location": {
+            "column": 162,
+            "row": 30
+          },
+          "location": {
+            "column": 85,
+            "row": 30
+          }
+        }
+      ],
+      "message": "Rewrite as a literal"
+    },
+    "location": {
+      "column": 85,
+      "row": 30
+    },
+    "message": "Unnecessary `dict()` call (rewrite as a literal)",
+    "name": "unnecessary-collection-call",
+    "noqa_row": 30,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-collection-call"
+  },
+  {
+    "cell": null,
+    "code": "C408",
+    "end_location": {
+      "column": 260,
+      "row": 30
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/cli.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "{'action': 'store_true', 'help': 'also send, using the app password in FDB_SMTP_PASS'}",
+          "end_location": {
+            "column": 260,
+            "row": 30
+          },
+          "location": {
+            "column": 176,
+            "row": 30
+          }
+        }
+      ],
+      "message": "Rewrite as a literal"
+    },
+    "location": {
+      "column": 176,
+      "row": 30
+    },
+    "message": "Unnecessary `dict()` call (rewrite as a literal)",
+    "name": "unnecessary-collection-call",
+    "noqa_row": 30,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-collection-call"
+  },
+  {
+    "cell": null,
+    "code": "C408",
+    "end_location": {
+      "column": 372,
+      "row": 30
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/cli.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "{'action': 'store_true', 'help': 'also read replies from your mailbox, with the same app password'}",
+          "end_location": {
+            "column": 372,
+            "row": 30
+          },
+          "location": {
+            "column": 275,
+            "row": 30
+          }
+        }
+      ],
+      "message": "Rewrite as a literal"
+    },
+    "location": {
+      "column": 275,
+      "row": 30
+    },
+    "message": "Unnecessary `dict()` call (rewrite as a literal)",
+    "name": "unnecessary-collection-call",
+    "noqa_row": 30,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-collection-call"
+  },
+  {
+    "cell": null,
+    "code": "C408",
+    "end_location": {
+      "column": 226,
+      "row": 32
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/cli.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "{'nargs': '?', 'default': 'list', 'choices': ['list', 'show', 'run', 'add', 'remove', 'template', 'status']}",
+          "end_location": {
+            "column": 226,
+            "row": 32
+          },
+          "location": {
+            "column": 123,
+            "row": 32
+          }
+        }
+      ],
+      "message": "Rewrite as a literal"
+    },
+    "location": {
+      "column": 123,
+      "row": 32
+    },
+    "message": "Unnecessary `dict()` call (rewrite as a literal)",
+    "name": "unnecessary-collection-call",
+    "noqa_row": 32,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-collection-call"
+  },
+  {
+    "cell": null,
+    "code": "C408",
+    "end_location": {
+      "column": 317,
+      "row": 32
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/cli.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "{'nargs': '?', 'default': '', 'help': 'a persona, or for \"add\" the file to take in'}",
+          "end_location": {
+            "column": 317,
+            "row": 32
+          },
+          "location": {
+            "column": 238,
+            "row": 32
+          }
+        }
+      ],
+      "message": "Rewrite as a literal"
+    },
+    "location": {
+      "column": 238,
+      "row": 32
+    },
+    "message": "Unnecessary `dict()` call (rewrite as a literal)",
+    "name": "unnecessary-collection-call",
+    "noqa_row": 32,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-collection-call"
+  },
+  {
+    "cell": null,
+    "code": "C408",
+    "end_location": {
+      "column": 404,
+      "row": 32
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/cli.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "{'type': int, 'default': 5, 'help': 'how long a session lasts (default 5)'}",
+          "end_location": {
+            "column": 404,
+            "row": 32
+          },
+          "location": {
+            "column": 334,
+            "row": 32
+          }
+        }
+      ],
+      "message": "Rewrite as a literal"
+    },
+    "location": {
+      "column": 334,
+      "row": 32
+    },
+    "message": "Unnecessary `dict()` call (rewrite as a literal)",
+    "name": "unnecessary-collection-call",
+    "noqa_row": 32,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-collection-call"
+  },
+  {
+    "cell": null,
+    "code": "C408",
+    "end_location": {
+      "column": 485,
+      "row": 32
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/cli.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "{'action': 'store_true', 'help': 'keep the browser window on screen'}",
+          "end_location": {
+            "column": 485,
+            "row": 32
+          },
+          "location": {
+            "column": 418,
+            "row": 32
+          }
+        }
+      ],
+      "message": "Rewrite as a literal"
+    },
+    "location": {
+      "column": 418,
+      "row": 32
+    },
+    "message": "Unnecessary `dict()` call (rewrite as a literal)",
+    "name": "unnecessary-collection-call",
+    "noqa_row": 32,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-collection-call"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 12,
+      "row": 3
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/clock.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import time\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 6
+          },
+          "location": {
+            "column": 1,
+            "row": 3
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 3
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "name": "unsorted-imports",
+    "noqa_row": 3,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 164,
+      "row": 13
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/commands.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import hashlib\nimport http.client\nimport json\nimport os\nimport re\nimport smtplib\nimport sys\nimport urllib.request\nfrom pathlib import Path\n\nfrom . import (\n    VERSION,\n    addresses,\n    errors,\n    formcheck,\n    inbound,\n    laws,\n    outbound,\n    pages,\n    person,\n    persona,\n    prompts,\n    records,\n    registry,\n    replies,\n    roster,\n    storage,\n    tracker,\n)\n\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 16
+          },
+          "location": {
+            "column": 1,
+            "row": 3
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 3
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "name": "unsorted-imports",
+    "noqa_row": 3,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "UP032",
+    "end_location": {
+      "column": 47,
+      "row": 137
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/commands.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "f'  {number}. {label}'",
+          "end_location": {
+            "column": 47,
+            "row": 137
+          },
+          "location": {
+            "column": 15,
+            "row": 137
+          }
+        }
+      ],
+      "message": "Convert to f-string"
+    },
+    "location": {
+      "column": 15,
+      "row": 137
+    },
+    "message": "Use f-string instead of `format` call",
+    "name": "str-format",
+    "noqa_row": 137,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/str-format"
+  },
+  {
+    "cell": null,
+    "code": "UP032",
+    "end_location": {
+      "column": 58,
+      "row": 159
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/commands.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "f'\\n{label} ({len(matches)} brokers)'",
+          "end_location": {
+            "column": 58,
+            "row": 159
+          },
+          "location": {
+            "column": 11,
+            "row": 159
+          }
+        }
+      ],
+      "message": "Convert to f-string"
+    },
+    "location": {
+      "column": 11,
+      "row": 159
+    },
+    "message": "Use f-string instead of `format` call",
+    "name": "str-format",
+    "noqa_row": 159,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/str-format"
+  },
+  {
+    "cell": null,
+    "code": "SIM102",
+    "end_location": {
+      "column": 137,
+      "row": 222
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/commands.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 221
+    },
+    "message": "Use a single `if` statement instead of nested `if` statements",
+    "name": "collapsible-if",
+    "noqa_row": 221,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/collapsible-if"
+  },
+  {
+    "cell": null,
+    "code": "PLC3002",
+    "end_location": {
+      "column": 109,
+      "row": 236
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/commands.py",
+    "fix": null,
+    "location": {
+      "column": 37,
+      "row": 236
+    },
+    "message": "Lambda expression called directly. Execute the expression inline instead.",
+    "name": "unnecessary-direct-lambda-call",
+    "noqa_row": 236,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-direct-lambda-call"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 57,
+      "row": 13
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/formcheck.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import base64\nimport html\nimport html.parser\nimport http.client\nimport json\nimport re\nimport urllib.error\nimport urllib.parse\nimport urllib.request\n\nfrom . import VERSION, addresses, clock, errors, records\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 16
+          },
+          "location": {
+            "column": 1,
+            "row": 3
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 3
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "name": "unsorted-imports",
+    "noqa_row": 3,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 26,
+      "row": 129
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/formcheck.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "    from . import (\n        persona,  # here, not at the top: persona needs storage, which needs the pages, which need this module\n    )\n",
+          "end_location": {
+            "column": 1,
+            "row": 130
+          },
+          "location": {
+            "column": 1,
+            "row": 129
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 5,
+      "row": 129
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "name": "unsorted-imports",
+    "noqa_row": 129,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "UP031",
+    "end_location": {
+      "column": 24,
+      "row": 52
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/inbound.py",
+    "fix": null,
+    "location": {
+      "column": 12,
+      "row": 52
+    },
+    "message": "Use format specifiers instead of percent format",
+    "name": "printf-string-formatting",
+    "noqa_row": 52,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/printf-string-formatting"
+  },
+  {
+    "cell": null,
+    "code": "SIM905",
+    "end_location": {
+      "column": 101,
+      "row": 52
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/inbound.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']",
+          "end_location": {
+            "column": 101,
+            "row": 52
+          },
+          "location": {
+            "column": 44,
+            "row": 52
+          }
+        }
+      ],
+      "message": "Replace with list literal"
+    },
+    "location": {
+      "column": 44,
+      "row": 52
+    },
+    "message": "Consider using a list literal instead of `str.split`",
+    "name": "split-static-string",
+    "noqa_row": 52,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/split-static-string"
+  },
+  {
+    "cell": null,
+    "code": "BLE001",
+    "end_location": {
+      "column": 21,
+      "row": 115
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/inbound.py",
+    "fix": null,
+    "location": {
+      "column": 12,
+      "row": 115
+    },
+    "message": "Do not catch blind exception: `Exception`",
+    "name": "catch-exception-or-base-exception",
+    "noqa_row": 115,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/catch-exception-or-base-exception"
+  },
+  {
+    "cell": null,
+    "code": "FURB167",
+    "end_location": {
+      "column": 60,
+      "row": 158
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/inbound.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import re",
+          "end_location": {
+            "column": 10,
+            "row": 10
+          },
+          "location": {
+            "column": 1,
+            "row": 10
+          }
+        },
+        {
+          "content": "re.MULTILINE",
+          "end_location": {
+            "column": 60,
+            "row": 158
+          },
+          "location": {
+            "column": 56,
+            "row": 158
+          }
+        }
+      ],
+      "message": "Replace with `re.MULTILINE`"
+    },
+    "location": {
+      "column": 56,
+      "row": 158
+    },
+    "message": "Use of regular expression alias `re.M`",
+    "name": "regex-flag-alias",
+    "noqa_row": 158,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/regex-flag-alias"
+  },
+  {
+    "cell": null,
+    "code": "S112",
+    "end_location": {
+      "column": 37,
+      "row": 270
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/inbound.py",
+    "fix": null,
+    "location": {
+      "column": 25,
+      "row": 269
+    },
+    "message": "`try`-`except`-`continue` detected, consider logging the exception",
+    "name": "try-except-continue",
+    "noqa_row": 269,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/try-except-continue"
+  },
+  {
+    "cell": null,
+    "code": "BLE001",
+    "end_location": {
+      "column": 41,
+      "row": 269
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/inbound.py",
+    "fix": null,
+    "location": {
+      "column": 32,
+      "row": 269
+    },
+    "message": "Do not catch blind exception: `Exception`",
+    "name": "catch-exception-or-base-exception",
+    "noqa_row": 269,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/catch-exception-or-base-exception"
+  },
+  {
+    "cell": null,
+    "code": "BLE001",
+    "end_location": {
+      "column": 37,
+      "row": 283
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/inbound.py",
+    "fix": null,
+    "location": {
+      "column": 28,
+      "row": 283
+    },
+    "message": "Do not catch blind exception: `Exception`",
+    "name": "catch-exception-or-base-exception",
+    "noqa_row": 283,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/catch-exception-or-base-exception"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 31,
+      "row": 7
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/intro.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import os\nimport sys\nimport time\n\nfrom . import prompts, storage\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 10
+          },
+          "location": {
+            "column": 1,
+            "row": 3
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 3
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "name": "unsorted-imports",
+    "noqa_row": 3,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "UP031",
+    "end_location": {
+      "column": 36,
+      "row": 130
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/intro.py",
+    "fix": null,
+    "location": {
+      "column": 15,
+      "row": 130
+    },
+    "message": "Use format specifiers instead of percent format",
+    "name": "printf-string-formatting",
+    "noqa_row": 130,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/printf-string-formatting"
+  },
+  {
+    "cell": null,
+    "code": "UP031",
+    "end_location": {
+      "column": 33,
+      "row": 157
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/intro.py",
+    "fix": null,
+    "location": {
+      "column": 23,
+      "row": 157
+    },
+    "message": "Use format specifiers instead of percent format",
+    "name": "printf-string-formatting",
+    "noqa_row": 157,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/printf-string-formatting"
+  },
+  {
+    "cell": null,
+    "code": "UP031",
+    "end_location": {
+      "column": 29,
+      "row": 162
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/intro.py",
+    "fix": null,
+    "location": {
+      "column": 19,
+      "row": 162
+    },
+    "message": "Use format specifiers instead of percent format",
+    "name": "printf-string-formatting",
+    "noqa_row": 162,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/printf-string-formatting"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 125,
+      "row": 7
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/mcp_server.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import json\nimport os\nimport sys\n\nfrom . import (\n    VERSION,\n    errors,\n    formcheck,\n    inbound,\n    laws,\n    pages,\n    person,\n    records,\n    registry,\n    replies,\n    roster,\n    storage,\n    tracker,\n)\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 10
+          },
+          "location": {
+            "column": 1,
+            "row": 3
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 3
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "name": "unsorted-imports",
+    "noqa_row": 3,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "ISC004",
+    "end_location": {
+      "column": 122,
+      "row": 20
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/mcp_server.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "(",
+          "end_location": {
+            "column": 26,
+            "row": 18
+          },
+          "location": {
+            "column": 26,
+            "row": 18
+          }
+        },
+        {
+          "content": ")",
+          "end_location": {
+            "column": 122,
+            "row": 20
+          },
+          "location": {
+            "column": 122,
+            "row": 20
+          }
+        }
+      ],
+      "message": "Did you forget a comma?"
+    },
+    "location": {
+      "column": 26,
+      "row": 18
+    },
+    "message": "Unparenthesized implicit string concatenation in collection",
+    "name": "implicit-string-concatenation-in-collection-literal",
+    "noqa_row": 18,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
+  },
+  {
+    "cell": null,
+    "code": "ISC004",
+    "end_location": {
+      "column": 110,
+      "row": 25
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/mcp_server.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "(",
+          "end_location": {
+            "column": 24,
+            "row": 23
+          },
+          "location": {
+            "column": 24,
+            "row": 23
+          }
+        },
+        {
+          "content": ")",
+          "end_location": {
+            "column": 110,
+            "row": 25
+          },
+          "location": {
+            "column": 110,
+            "row": 25
+          }
+        }
+      ],
+      "message": "Did you forget a comma?"
+    },
+    "location": {
+      "column": 24,
+      "row": 23
+    },
+    "message": "Unparenthesized implicit string concatenation in collection",
+    "name": "implicit-string-concatenation-in-collection-literal",
+    "noqa_row": 23,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
+  },
+  {
+    "cell": null,
+    "code": "ISC004",
+    "end_location": {
+      "column": 256,
+      "row": 32
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/mcp_server.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "(",
+          "end_location": {
+            "column": 25,
+            "row": 30
+          },
+          "location": {
+            "column": 25,
+            "row": 30
+          }
+        },
+        {
+          "content": ")",
+          "end_location": {
+            "column": 256,
+            "row": 32
+          },
+          "location": {
+            "column": 256,
+            "row": 32
+          }
+        }
+      ],
+      "message": "Did you forget a comma?"
+    },
+    "location": {
+      "column": 25,
+      "row": 30
+    },
+    "message": "Unparenthesized implicit string concatenation in collection",
+    "name": "implicit-string-concatenation-in-collection-literal",
+    "noqa_row": 30,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
+  },
+  {
+    "cell": null,
+    "code": "ISC004",
+    "end_location": {
+      "column": 177,
+      "row": 40
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/mcp_server.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "(",
+          "end_location": {
+            "column": 22,
+            "row": 39
+          },
+          "location": {
+            "column": 22,
+            "row": 39
+          }
+        },
+        {
+          "content": ")",
+          "end_location": {
+            "column": 177,
+            "row": 40
+          },
+          "location": {
+            "column": 177,
+            "row": 40
+          }
+        }
+      ],
+      "message": "Did you forget a comma?"
+    },
+    "location": {
+      "column": 22,
+      "row": 39
+    },
+    "message": "Unparenthesized implicit string concatenation in collection",
+    "name": "implicit-string-concatenation-in-collection-literal",
+    "noqa_row": 39,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
+  },
+  {
+    "cell": null,
+    "code": "BLE001",
+    "end_location": {
+      "column": 25,
+      "row": 149
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/mcp_server.py",
+    "fix": null,
+    "location": {
+      "column": 16,
+      "row": 149
+    },
+    "message": "Do not catch blind exception: `Exception`",
+    "name": "catch-exception-or-base-exception",
+    "noqa_row": 149,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/catch-exception-or-base-exception"
+  },
+  {
+    "cell": null,
+    "code": "BLE001",
+    "end_location": {
+      "column": 21,
+      "row": 162
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/mcp_server.py",
+    "fix": null,
+    "location": {
+      "column": 12,
+      "row": 162
+    },
+    "message": "Do not catch blind exception: `Exception`",
+    "name": "catch-exception-or-base-exception",
+    "noqa_row": 162,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/catch-exception-or-base-exception"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 72,
+      "row": 3
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/menu.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "from . import commands, intro, pages, prompts, roster, storage, tracker\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 6
+          },
+          "location": {
+            "column": 1,
+            "row": 3
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 3
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "name": "unsorted-imports",
+    "noqa_row": 3,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "B023",
+    "end_location": {
+      "column": 27,
+      "row": 53
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/menu.py",
+    "fix": null,
+    "location": {
+      "column": 21,
+      "row": 53
+    },
+    "message": "Function definition does not bind loop variable `number`",
+    "name": "function-uses-loop-variable",
+    "noqa_row": 53,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/function-uses-loop-variable"
+  },
+  {
+    "cell": null,
+    "code": "B023",
+    "end_location": {
+      "column": 35,
+      "row": 54
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/menu.py",
+    "fix": null,
+    "location": {
+      "column": 29,
+      "row": 54
+    },
+    "message": "Function definition does not bind loop variable `number`",
+    "name": "function-uses-loop-variable",
+    "noqa_row": 54,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/function-uses-loop-variable"
+  },
+  {
+    "cell": null,
+    "code": "B023",
+    "end_location": {
+      "column": 53,
+      "row": 57
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/menu.py",
+    "fix": null,
+    "location": {
+      "column": 47,
+      "row": 57
+    },
+    "message": "Function definition does not bind loop variable `number`",
+    "name": "function-uses-loop-variable",
+    "noqa_row": 57,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/function-uses-loop-variable"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 41,
+      "row": 12
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/outbound.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import email\nimport email.utils\nimport os\nimport re\nimport smtplib\nimport ssl\nimport time\nfrom email.message import EmailMessage\n\nfrom . import addresses, errors, storage\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 15
+          },
+          "location": {
+            "column": 1,
+            "row": 3
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 3
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "name": "unsorted-imports",
+    "noqa_row": 3,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "FURB167",
+    "end_location": {
+      "column": 78,
+      "row": 42
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/outbound.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import re",
+          "end_location": {
+            "column": 10,
+            "row": 6
+          },
+          "location": {
+            "column": 1,
+            "row": 6
+          }
+        },
+        {
+          "content": "re.IGNORECASE",
+          "end_location": {
+            "column": 78,
+            "row": 42
+          },
+          "location": {
+            "column": 74,
+            "row": 42
+          }
+        }
+      ],
+      "message": "Replace with `re.IGNORECASE`"
+    },
+    "location": {
+      "column": 74,
+      "row": 42
+    },
+    "message": "Use of regular expression alias `re.I`",
+    "name": "regex-flag-alias",
+    "noqa_row": 42,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/regex-flag-alias"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 22,
+      "row": 20
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/persona.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import http.client\nimport ipaddress\nimport json\nimport random\nimport re\nimport socket\nimport urllib.error\nimport urllib.parse\nimport urllib.request\nimport urllib.robotparser\nfrom pathlib import Path\n\nfrom . import VERSION, browser, clock, errors, storage\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 23
+          },
+          "location": {
+            "column": 1,
+            "row": 7
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 7
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "name": "unsorted-imports",
+    "noqa_row": 7,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 63,
+      "row": 12
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/registry.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import csv\nimport hashlib\nimport io\nimport json\nimport re\nimport urllib.error\nimport urllib.request\nfrom pathlib import Path\n\nfrom . import VERSION, addresses, clock, errors, laws, storage\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 15
+          },
+          "location": {
+            "column": 1,
+            "row": 3
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 3
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "name": "unsorted-imports",
+    "noqa_row": 3,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "BLE001",
+    "end_location": {
+      "column": 25,
+      "row": 194
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/registry.py",
+    "fix": null,
+    "location": {
+      "column": 16,
+      "row": 194
+    },
+    "message": "Do not catch blind exception: `Exception`",
+    "name": "catch-exception-or-base-exception",
+    "noqa_row": 194,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/catch-exception-or-base-exception"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 131,
+      "row": 6
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/replies.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import json\nimport re\n\nfrom . import (\n    addresses,\n    clock,\n    errors,\n    formcheck,\n    inbound,\n    laws,\n    outbound,\n    person,\n    records,\n    registry,\n    storage,\n    templates,\n    tracker,\n)\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 9
+          },
+          "location": {
+            "column": 1,
+            "row": 3
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 3
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "name": "unsorted-imports",
+    "noqa_row": 3,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "ISC004",
+    "end_location": {
+      "column": 154,
+      "row": 16
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/replies.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "(",
+          "end_location": {
+            "column": 23,
+            "row": 15
+          },
+          "location": {
+            "column": 23,
+            "row": 15
+          }
+        },
+        {
+          "content": ")",
+          "end_location": {
+            "column": 154,
+            "row": 16
+          },
+          "location": {
+            "column": 154,
+            "row": 16
+          }
+        }
+      ],
+      "message": "Did you forget a comma?"
+    },
+    "location": {
+      "column": 23,
+      "row": 15
+    },
+    "message": "Unparenthesized implicit string concatenation in collection",
+    "name": "implicit-string-concatenation-in-collection-literal",
+    "noqa_row": 15,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
+  },
+  {
+    "cell": null,
+    "code": "ISC004",
+    "end_location": {
+      "column": 159,
+      "row": 28
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/replies.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "(",
+          "end_location": {
+            "column": 19,
+            "row": 20
+          },
+          "location": {
+            "column": 19,
+            "row": 20
+          }
+        },
+        {
+          "content": ")",
+          "end_location": {
+            "column": 159,
+            "row": 28
+          },
+          "location": {
+            "column": 159,
+            "row": 28
+          }
+        }
+      ],
+      "message": "Did you forget a comma?"
+    },
+    "location": {
+      "column": 19,
+      "row": 20
+    },
+    "message": "Unparenthesized implicit string concatenation in collection",
+    "name": "implicit-string-concatenation-in-collection-literal",
+    "noqa_row": 20,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
+  },
+  {
+    "cell": null,
+    "code": "ISC004",
+    "end_location": {
+      "column": 246,
+      "row": 35
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/replies.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "(",
+          "end_location": {
+            "column": 18,
+            "row": 34
+          },
+          "location": {
+            "column": 18,
+            "row": 34
+          }
+        },
+        {
+          "content": ")",
+          "end_location": {
+            "column": 246,
+            "row": 35
+          },
+          "location": {
+            "column": 246,
+            "row": 35
+          }
+        }
+      ],
+      "message": "Did you forget a comma?"
+    },
+    "location": {
+      "column": 18,
+      "row": 34
+    },
+    "message": "Unparenthesized implicit string concatenation in collection",
+    "name": "implicit-string-concatenation-in-collection-literal",
+    "noqa_row": 34,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
+  },
+  {
+    "cell": null,
+    "code": "ISC004",
+    "end_location": {
+      "column": 140,
+      "row": 47
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/replies.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "(",
+          "end_location": {
+            "column": 19,
+            "row": 45
+          },
+          "location": {
+            "column": 19,
+            "row": 45
+          }
+        },
+        {
+          "content": ")",
+          "end_location": {
+            "column": 140,
+            "row": 47
+          },
+          "location": {
+            "column": 140,
+            "row": 47
+          }
+        }
+      ],
+      "message": "Did you forget a comma?"
+    },
+    "location": {
+      "column": 19,
+      "row": 45
+    },
+    "message": "Unparenthesized implicit string concatenation in collection",
+    "name": "implicit-string-concatenation-in-collection-literal",
+    "noqa_row": 45,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
+  },
+  {
+    "cell": null,
+    "code": "SIM905",
+    "end_location": {
+      "column": 84,
+      "row": 191
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/replies.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "['a', 'an', 'the', 'and', 'or', 'but', 'of', 'to', 'in', 'on', 'at', 'for', 'from', 'by', 'with', 'as', 'is', 'are', 'was', 'were', 'be', 'been', 'being', 'has', 'have', 'had', 'do', 'does', 'did', 'will', 'would', 'can', 'could', 'shall', 'should', 'may', 'might', 'must', 'this', 'that', 'these', 'those', 'it', 'its', 'we', 'us', 'our', 'ours', 'you', 'your', 'yours', 'i', 'me', 'my', 'they', 'them', 'their', 'he', 'she', 'his', 'her', 'not', 'no', 'yes', 'please', 'thank', 'thanks', 'kindly', 'regards', 'dear', 'hello', 'hi', 'team', 'support', 'privacy', 'customer', 'service', 'department', 'request', 'requests', 'requested', 'email', 'e-mail', 'mail', 'message', 'letter', 'inquiry', 'enquiry', 'ticket', 'case', 'reference', 'response', 'reply', 'data', 'information', 'personal', 'details', 'record', 'records', 'account', 'file', \"your's\", 'received', 'receive', 'receipt', 'contact', 'contacted', 'contacting', 'about', 'regarding', 'concerning', 'further', 'additional', 'any', 'all', 'some', 'more', 'other', 'time', 'now', 'today', 'soon', 'here', 'there', 'so', 'if', 'when', 'which', 'who', 'what', 'process', 'processed', 'processing', 'review', 'reviewed', 'handle', 'handled']",
+          "end_location": {
+            "column": 84,
+            "row": 191
+          },
+          "location": {
+            "column": 22,
+            "row": 185
+          }
+        }
+      ],
+      "message": "Replace with list literal"
+    },
+    "location": {
+      "column": 22,
+      "row": 185
+    },
+    "message": "Consider using a list literal instead of `str.split`",
+    "name": "split-static-string",
+    "noqa_row": 191,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/split-static-string"
+  },
+  {
+    "cell": null,
+    "code": "FURB167",
+    "end_location": {
+      "column": 78,
+      "row": 260
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/replies.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import re",
+          "end_location": {
+            "column": 10,
+            "row": 4
+          },
+          "location": {
+            "column": 1,
+            "row": 4
+          }
+        },
+        {
+          "content": "re.IGNORECASE",
+          "end_location": {
+            "column": 78,
+            "row": 260
+          },
+          "location": {
+            "column": 74,
+            "row": 260
+          }
+        }
+      ],
+      "message": "Replace with `re.IGNORECASE`"
+    },
+    "location": {
+      "column": 74,
+      "row": 260
+    },
+    "message": "Use of regular expression alias `re.I`",
+    "name": "regex-flag-alias",
+    "noqa_row": 260,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/regex-flag-alias"
+  },
+  {
+    "cell": null,
+    "code": "FURB167",
+    "end_location": {
+      "column": 112,
+      "row": 262
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/replies.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import re",
+          "end_location": {
+            "column": 10,
+            "row": 4
+          },
+          "location": {
+            "column": 1,
+            "row": 4
+          }
+        },
+        {
+          "content": "re.IGNORECASE",
+          "end_location": {
+            "column": 112,
+            "row": 262
+          },
+          "location": {
+            "column": 108,
+            "row": 262
+          }
+        }
+      ],
+      "message": "Replace with `re.IGNORECASE`"
+    },
+    "location": {
+      "column": 108,
+      "row": 262
+    },
+    "message": "Use of regular expression alias `re.I`",
+    "name": "regex-flag-alias",
+    "noqa_row": 262,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/regex-flag-alias"
+  },
+  {
+    "cell": null,
+    "code": "FURB167",
+    "end_location": {
+      "column": 111,
+      "row": 413
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/replies.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import re",
+          "end_location": {
+            "column": 10,
+            "row": 4
+          },
+          "location": {
+            "column": 1,
+            "row": 4
+          }
+        },
+        {
+          "content": "re.IGNORECASE",
+          "end_location": {
+            "column": 111,
+            "row": 413
+          },
+          "location": {
+            "column": 107,
+            "row": 413
+          }
+        }
+      ],
+      "message": "Replace with `re.IGNORECASE`"
+    },
+    "location": {
+      "column": 107,
+      "row": 413
+    },
+    "message": "Use of regular expression alias `re.I`",
+    "name": "regex-flag-alias",
+    "noqa_row": 413,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/regex-flag-alias"
+  },
+  {
+    "cell": null,
+    "code": "S110",
+    "end_location": {
+      "column": 17,
+      "row": 63
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/roster.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 62
+    },
+    "message": "`try`-`except`-`pass` detected, consider logging the exception",
+    "name": "try-except-pass",
+    "noqa_row": 62,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/try-except-pass"
+  },
+  {
+    "cell": null,
+    "code": "BLE001",
+    "end_location": {
+      "column": 25,
+      "row": 62
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/roster.py",
+    "fix": null,
+    "location": {
+      "column": 16,
+      "row": 62
+    },
+    "message": "Do not catch blind exception: `Exception`",
+    "name": "catch-exception-or-base-exception",
+    "noqa_row": 62,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/catch-exception-or-base-exception"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 28,
+      "row": 11
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/storage.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import contextlib\nimport errno\nimport json\nimport os\nimport shutil\nimport time\nfrom pathlib import Path\n\nfrom . import errors, pages\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 14
+          },
+          "location": {
+            "column": 1,
+            "row": 3
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 3
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "name": "unsorted-imports",
+    "noqa_row": 3,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "SIM115",
+    "end_location": {
+      "column": 22,
+      "row": 117
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/storage.py",
+    "fix": null,
+    "location": {
+      "column": 18,
+      "row": 117
+    },
+    "message": "Use a context manager for opening files",
+    "name": "open-file-without-context-manager",
+    "noqa_row": 117,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/open-file-without-context-manager"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 136,
+      "row": 6
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/tracker.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import os\nimport smtplib\n\nfrom . import (\n    addresses,\n    clock,\n    errors,\n    formcheck,\n    inbound,\n    laws,\n    outbound,\n    pages,\n    person,\n    records,\n    replies,\n    roster,\n    storage,\n    templates,\n)\n\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 9
+          },
+          "location": {
+            "column": 1,
+            "row": 3
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 3
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "name": "unsorted-imports",
+    "noqa_row": 3,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "B023",
+    "end_location": {
+      "column": 83,
+      "row": 101
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/tracker.py",
+    "fix": null,
+    "location": {
+      "column": 80,
+      "row": 101
+    },
+    "message": "Function definition does not bind loop variable `ref`",
+    "name": "function-uses-loop-variable",
+    "noqa_row": 101,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/function-uses-loop-variable"
+  },
+  {
+    "cell": null,
+    "code": "BLE001",
+    "end_location": {
+      "column": 21,
+      "row": 226
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/tracker.py",
+    "fix": null,
+    "location": {
+      "column": 12,
+      "row": 226
+    },
+    "message": "Do not catch blind exception: `Exception`",
+    "name": "catch-exception-or-base-exception",
+    "noqa_row": 226,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/catch-exception-or-base-exception"
+  },
+  {
+    "cell": null,
+    "code": "BLE001",
+    "end_location": {
+      "column": 25,
+      "row": 236
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/src/fuck_data_brokers/tracker.py",
+    "fix": null,
+    "location": {
+      "column": 16,
+      "row": 236
+    },
+    "message": "Do not catch blind exception: `Exception`",
+    "name": "catch-exception-or-base-exception",
+    "noqa_row": 236,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/catch-exception-or-base-exception"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 73,
+      "row": 11
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/support.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import os\nimport smtplib\nimport tempfile\nimport time\nimport unittest\nfrom pathlib import Path\nfrom unittest import mock\n\nfrom fuck_data_brokers import person, registry, roster, storage, tracker\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 14
+          },
+          "location": {
+            "column": 1,
+            "row": 3
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 3
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "name": "unsorted-imports",
+    "noqa_row": 3,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 51,
+      "row": 11
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_agent_intro.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import contextlib\nimport io\nimport os\nimport sys\nimport tempfile\nimport time\nimport unittest\nfrom pathlib import Path\nfrom unittest.mock import patch\n\nfrom fuck_data_brokers import intro, menu, prompts\n\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 14
+          },
+          "location": {
+            "column": 1,
+            "row": 1
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 1
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "name": "unsorted-imports",
+    "noqa_row": 1,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 39,
+      "row": 12
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_broker_list.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import contextlib\nimport io\nimport json\nimport urllib.request\nfrom pathlib import Path\nfrom unittest import mock\n\nfrom fuck_data_brokers import (\n    addresses,\n    cli,\n    clock,\n    commands,\n    errors,\n    laws,\n    mcp_server,\n    pages,\n    person,\n    records,\n    registry,\n    roster,\n    storage,\n    templates,\n    tracker,\n)\n\nfrom .support import REGISTRY, FdbCase\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 15
+          },
+          "location": {
+            "column": 1,
+            "row": 3
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 3
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "name": "unsorted-imports",
+    "noqa_row": 3,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 29,
+      "row": 13
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_cli.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import contextlib\nimport io\nimport json\nimport smtplib\nimport sys\nfrom pathlib import Path\nfrom unittest import mock\n\nfrom fuck_data_brokers import (\n    cli,\n    mcp_server,\n    outbound,\n    person,\n    replies,\n    roster,\n    storage,\n    tracker,\n)\n\nfrom .support import FdbCase\n\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 16
+          },
+          "location": {
+            "column": 1,
+            "row": 3
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 3
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "name": "unsorted-imports",
+    "noqa_row": 3,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 29,
+      "row": 13
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_formcheck.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import http.client\nimport json\nimport urllib.error\nimport urllib.parse\nimport urllib.request\nfrom pathlib import Path\nfrom unittest import mock\n\nfrom fuck_data_brokers import addresses, errors, formcheck, pages, person, replies\n\nfrom .support import FdbCase\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 16
+          },
+          "location": {
+            "column": 1,
+            "row": 3
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 3
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "name": "unsorted-imports",
+    "noqa_row": 3,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "ISC004",
+    "end_location": {
+      "column": 103,
+      "row": 118
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_formcheck.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "(",
+          "end_location": {
+            "column": 22,
+            "row": 117
+          },
+          "location": {
+            "column": 22,
+            "row": 117
+          }
+        },
+        {
+          "content": ")",
+          "end_location": {
+            "column": 103,
+            "row": 118
+          },
+          "location": {
+            "column": 103,
+            "row": 118
+          }
+        }
+      ],
+      "message": "Did you forget a comma?"
+    },
+    "location": {
+      "column": 22,
+      "row": 117
+    },
+    "message": "Unparenthesized implicit string concatenation in collection",
+    "name": "implicit-string-concatenation-in-collection-literal",
+    "noqa_row": 117,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
+  },
+  {
+    "cell": null,
+    "code": "B023",
+    "end_location": {
+      "column": 139,
+      "row": 119
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_formcheck.py",
+    "fix": null,
+    "location": {
+      "column": 135,
+      "row": 119
+    },
+    "message": "Function definition does not bind loop variable `page`",
+    "name": "function-uses-loop-variable",
+    "noqa_row": 119,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/function-uses-loop-variable"
+  },
+  {
+    "cell": null,
+    "code": "B023",
+    "end_location": {
+      "column": 141,
+      "row": 126
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_formcheck.py",
+    "fix": null,
+    "location": {
+      "column": 135,
+      "row": 126
+    },
+    "message": "Function definition does not bind loop variable `search`",
+    "name": "function-uses-loop-variable",
+    "noqa_row": 126,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/function-uses-loop-variable"
+  },
+  {
+    "cell": null,
+    "code": "B023",
+    "end_location": {
+      "column": 121,
+      "row": 194
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_formcheck.py",
+    "fix": null,
+    "location": {
+      "column": 118,
+      "row": 194
+    },
+    "message": "Function definition does not bind loop variable `odd`",
+    "name": "function-uses-loop-variable",
+    "noqa_row": 194,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/function-uses-loop-variable"
+  },
+  {
+    "cell": null,
+    "code": "SIM117",
+    "end_location": {
+      "column": 49,
+      "row": 239
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_formcheck.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 238
+    },
+    "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements",
+    "name": "multiple-with-statements",
+    "noqa_row": 238,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multiple-with-statements"
+  },
+  {
+    "cell": null,
+    "code": "SIM117",
+    "end_location": {
+      "column": 49,
+      "row": 242
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_formcheck.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 241
+    },
+    "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements",
+    "name": "multiple-with-statements",
+    "noqa_row": 241,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multiple-with-statements"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 29,
+      "row": 14
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_hardening.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import contextlib\nimport io\nimport json\nimport os\nimport socket\nimport time\nfrom pathlib import Path\nfrom unittest import mock\n\nfrom fuck_data_brokers import (\n    addresses,\n    commands,\n    errors,\n    formcheck,\n    inbound,\n    mcp_server,\n    pages,\n    person,\n    persona,\n    records,\n    replies,\n    roster,\n    storage,\n    tracker,\n)\n\nfrom .support import FdbCase\n\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 17
+          },
+          "location": {
+            "column": 1,
+            "row": 3
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 3
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "name": "unsorted-imports",
+    "noqa_row": 3,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "PLW1510",
+    "end_location": {
+      "column": 26,
+      "row": 23
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_launcher.py",
+    "fix": {
+      "applicability": "displayonly",
+      "edits": [
+        {
+          "content": "check=False, ",
+          "end_location": {
+            "column": 70,
+            "row": 23
+          },
+          "location": {
+            "column": 70,
+            "row": 23
+          }
+        }
+      ],
+      "message": "Add explicit `check=False`"
+    },
+    "location": {
+      "column": 12,
+      "row": 23
+    },
+    "message": "`subprocess.run` without explicit `check` argument",
+    "name": "subprocess-run-without-check",
+    "noqa_row": 23,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/subprocess-run-without-check"
+  },
+  {
+    "cell": null,
+    "code": "C401",
+    "end_location": {
+      "column": 69,
+      "row": 30
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_letters.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "{",
+          "end_location": {
+            "column": 30,
+            "row": 30
+          },
+          "location": {
+            "column": 26,
+            "row": 30
+          }
+        },
+        {
+          "content": "}",
+          "end_location": {
+            "column": 69,
+            "row": 30
+          },
+          "location": {
+            "column": 68,
+            "row": 30
+          }
+        }
+      ],
+      "message": "Rewrite as a set comprehension"
+    },
+    "location": {
+      "column": 26,
+      "row": 30
+    },
+    "message": "Unnecessary generator (rewrite as a set comprehension)",
+    "name": "unnecessary-generator-set",
+    "noqa_row": 30,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-generator-set"
+  },
+  {
+    "cell": null,
+    "code": "UP012",
+    "end_location": {
+      "column": 72,
+      "row": 41
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_letters.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "()",
+          "end_location": {
+            "column": 72,
+            "row": 41
+          },
+          "location": {
+            "column": 63,
+            "row": 41
+          }
+        }
+      ],
+      "message": "Remove unnecessary `encoding` argument"
+    },
+    "location": {
+      "column": 23,
+      "row": 41
+    },
+    "message": "Unnecessary UTF-8 `encoding` argument to `encode`",
+    "name": "unnecessary-encode-utf8",
+    "noqa_row": 41,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-encode-utf8"
+  },
+  {
+    "cell": null,
+    "code": "UP020",
+    "end_location": {
+      "column": 69,
+      "row": 84
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_navigation.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "open",
+          "end_location": {
+            "column": 24,
+            "row": 84
+          },
+          "location": {
+            "column": 17,
+            "row": 84
+          }
+        }
+      ],
+      "message": "Replace with builtin `open`"
+    },
+    "location": {
+      "column": 17,
+      "row": 84
+    },
+    "message": "Use builtin `open`",
+    "name": "open-alias",
+    "noqa_row": 84,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/open-alias"
+  },
+  {
+    "cell": null,
+    "code": "SIM115",
+    "end_location": {
+      "column": 24,
+      "row": 84
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_navigation.py",
+    "fix": null,
+    "location": {
+      "column": 17,
+      "row": 84
+    },
+    "message": "Use a context manager for opening files",
+    "name": "open-file-without-context-manager",
+    "noqa_row": 84,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/open-file-without-context-manager"
+  },
+  {
+    "cell": null,
+    "code": "UP012",
+    "end_location": {
+      "column": 130,
+      "row": 86
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_navigation.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "()",
+          "end_location": {
+            "column": 130,
+            "row": 86
+          },
+          "location": {
+            "column": 121,
+            "row": 86
+          }
+        }
+      ],
+      "message": "Remove unnecessary `encoding` argument"
+    },
+    "location": {
+      "column": 58,
+      "row": 86
+    },
+    "message": "Unnecessary UTF-8 `encoding` argument to `encode`",
+    "name": "unnecessary-encode-utf8",
+    "noqa_row": 86,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-encode-utf8"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 29,
+      "row": 12
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_password.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import contextlib\nimport hashlib\nimport io\nfrom pathlib import Path\nfrom unittest import mock\n\nfrom fuck_data_brokers import cli, commands, mcp_server, menu, prompts\n\nfrom .support import FdbCase\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 15
+          },
+          "location": {
+            "column": 1,
+            "row": 4
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 4
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "name": "unsorted-imports",
+    "noqa_row": 4,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 29,
+      "row": 17
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_persona.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import contextlib\nimport http.client\nimport io\nimport json\nimport os\nimport random\nimport socket\nimport sys\nfrom pathlib import Path\nfrom unittest import mock\n\nfrom fuck_data_brokers import browser, cli, errors, persona, storage\n\nfrom .support import FdbCase\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 20
+          },
+          "location": {
+            "column": 1,
+            "row": 4
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 4
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "name": "unsorted-imports",
+    "noqa_row": 4,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "RUF012",
+    "end_location": {
+      "column": 16,
+      "row": 24
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_persona.py",
+    "fix": null,
+    "location": {
+      "column": 14,
+      "row": 24
+    },
+    "message": "Mutable default value for class attribute",
+    "name": "mutable-class-default",
+    "noqa_row": 24,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/mutable-class-default"
+  },
+  {
+    "cell": null,
+    "code": "SIM117",
+    "end_location": {
+      "column": 49,
+      "row": 151
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_persona.py",
+    "fix": null,
+    "location": {
+      "column": 13,
+      "row": 149
+    },
+    "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements",
+    "name": "multiple-with-statements",
+    "noqa_row": 150,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multiple-with-statements"
+  },
+  {
+    "cell": null,
+    "code": "SIM117",
+    "end_location": {
+      "column": 122,
+      "row": 286
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_persona.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 285
+    },
+    "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements",
+    "name": "multiple-with-statements",
+    "noqa_row": 285,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multiple-with-statements"
+  },
+  {
+    "cell": null,
+    "code": "SIM117",
+    "end_location": {
+      "column": 49,
+      "row": 291
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_persona.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 290
+    },
+    "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements",
+    "name": "multiple-with-statements",
+    "noqa_row": 290,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multiple-with-statements"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 29,
+      "row": 11
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_profile.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import contextlib\nimport io\nimport json\nfrom pathlib import Path\nfrom unittest import mock\n\nfrom fuck_data_brokers import (\n    commands,\n    errors,\n    laws,\n    mcp_server,\n    person,\n    storage,\n    templates,\n    tracker,\n)\n\nfrom .support import FdbCase\n\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 14
+          },
+          "location": {
+            "column": 1,
+            "row": 3
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 3
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "name": "unsorted-imports",
+    "noqa_row": 3,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "B023",
+    "end_location": {
+      "column": 28,
+      "row": 121
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_profile.py",
+    "fix": null,
+    "location": {
+      "column": 21,
+      "row": 121
+    },
+    "message": "Function definition does not bind loop variable `prompts`",
+    "name": "function-uses-loop-variable",
+    "noqa_row": 121,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/function-uses-loop-variable"
+  },
+  {
+    "cell": null,
+    "code": "B023",
+    "end_location": {
+      "column": 40,
+      "row": 122
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_profile.py",
+    "fix": null,
+    "location": {
+      "column": 33,
+      "row": 122
+    },
+    "message": "Function definition does not bind loop variable `answers`",
+    "name": "function-uses-loop-variable",
+    "noqa_row": 122,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/function-uses-loop-variable"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 29,
+      "row": 11
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_replies.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import contextlib\nimport io\nimport textwrap\nfrom pathlib import Path\nfrom unittest import mock\n\nfrom fuck_data_brokers import (\n    cli,\n    clock,\n    errors,\n    inbound,\n    laws,\n    person,\n    records,\n    replies,\n    roster,\n    storage,\n    templates,\n    tracker,\n)\n\nfrom .support import FdbCase\n\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 14
+          },
+          "location": {
+            "column": 1,
+            "row": 3
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 3
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "name": "unsorted-imports",
+    "noqa_row": 3,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "ISC004",
+    "end_location": {
+      "column": 132,
+      "row": 195
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_replies.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "(",
+          "end_location": {
+            "column": 13,
+            "row": 194
+          },
+          "location": {
+            "column": 13,
+            "row": 194
+          }
+        },
+        {
+          "content": ")",
+          "end_location": {
+            "column": 132,
+            "row": 195
+          },
+          "location": {
+            "column": 132,
+            "row": 195
+          }
+        }
+      ],
+      "message": "Did you forget a comma?"
+    },
+    "location": {
+      "column": 13,
+      "row": 194
+    },
+    "message": "Unparenthesized implicit string concatenation in collection",
+    "name": "implicit-string-concatenation-in-collection-literal",
+    "noqa_row": 194,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 39,
+      "row": 11
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_reply_only.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import contextlib\nimport io\nimport json\nfrom pathlib import Path\nfrom unittest import mock\n\nfrom fuck_data_brokers import (\n    commands,\n    errors,\n    mcp_server,\n    pages,\n    person,\n    roster,\n    storage,\n    tracker,\n)\n\nfrom .support import REGISTRY, FdbCase\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 13
+          },
+          "location": {
+            "column": 1,
+            "row": 3
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 3
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "name": "unsorted-imports",
+    "noqa_row": 3,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "PLW1510",
+    "end_location": {
+      "column": 36,
+      "row": 15
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_repository.py",
+    "fix": {
+      "applicability": "displayonly",
+      "edits": [
+        {
+          "content": "check=False, ",
+          "end_location": {
+            "column": 58,
+            "row": 15
+          },
+          "location": {
+            "column": 58,
+            "row": 15
+          }
+        }
+      ],
+      "message": "Add explicit `check=False`"
+    },
+    "location": {
+      "column": 22,
+      "row": 15
+    },
+    "message": "`subprocess.run` without explicit `check` argument",
+    "name": "subprocess-run-without-check",
+    "noqa_row": 15,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/subprocess-run-without-check"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 29,
+      "row": 14
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_requests.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import contextlib\nimport io\nimport json\nimport os\nimport tempfile\nimport urllib.request\nfrom pathlib import Path\nfrom unittest import mock\n\nfrom fuck_data_brokers import (\n    addresses,\n    cli,\n    clock,\n    commands,\n    errors,\n    mcp_server,\n    pages,\n    person,\n    records,\n    registry,\n    replies,\n    roster,\n    storage,\n    tracker,\n)\n\nfrom .support import FdbCase\n\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 17
+          },
+          "location": {
+            "column": 1,
+            "row": 3
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 3
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "name": "unsorted-imports",
+    "noqa_row": 3,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 29,
+      "row": 20
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_safekeeping.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import contextlib\nimport errno\nimport imaplib\nimport io\nimport json\nimport os\nimport re\nimport socket\nimport subprocess\nimport sys\nimport time\nimport unittest\nfrom pathlib import Path\nfrom unittest import mock\n\nfrom fuck_data_brokers import (\n    cli,\n    errors,\n    inbound,\n    mcp_server,\n    replies,\n    storage,\n    tracker,\n)\n\nfrom .support import FdbCase\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 23
+          },
+          "location": {
+            "column": 1,
+            "row": 3
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 3
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "name": "unsorted-imports",
+    "noqa_row": 3,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "PLW1510",
+    "end_location": {
+      "column": 26,
+      "row": 28
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_safekeeping.py",
+    "fix": {
+      "applicability": "displayonly",
+      "edits": [
+        {
+          "content": "check=False, ",
+          "end_location": {
+            "column": 27,
+            "row": 29
+          },
+          "location": {
+            "column": 27,
+            "row": 29
+          }
+        }
+      ],
+      "message": "Add explicit `check=False`"
+    },
+    "location": {
+      "column": 12,
+      "row": 28
+    },
+    "message": "`subprocess.run` without explicit `check` argument",
+    "name": "subprocess-run-without-check",
+    "noqa_row": 28,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/subprocess-run-without-check"
+  },
+  {
+    "cell": null,
+    "code": "SIM117",
+    "end_location": {
+      "column": 48,
+      "row": 58
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_safekeeping.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 57
+    },
+    "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements",
+    "name": "multiple-with-statements",
+    "noqa_row": 57,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multiple-with-statements"
+  },
+  {
+    "cell": null,
+    "code": "SIM117",
+    "end_location": {
+      "column": 48,
+      "row": 61
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_safekeeping.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 60
+    },
+    "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements",
+    "name": "multiple-with-statements",
+    "noqa_row": 60,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multiple-with-statements"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 39,
+      "row": 14
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_sending.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import contextlib\nimport getpass\nimport io\nimport os\nimport ssl\nimport urllib.parse\nfrom pathlib import Path\nfrom unittest import mock\n\nfrom fuck_data_brokers import (\n    commands,\n    errors,\n    laws,\n    menu,\n    outbound,\n    pages,\n    person,\n    prompts,\n    roster,\n    storage,\n    templates,\n    tracker,\n)\n\nfrom .support import REGISTRY, FdbCase\n\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 17
+          },
+          "location": {
+            "column": 1,
+            "row": 3
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 3
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "name": "unsorted-imports",
+    "noqa_row": 3,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "SIM117",
+    "end_location": {
+      "column": 55,
+      "row": 50
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_sending.py",
+    "fix": null,
+    "location": {
+      "column": 13,
+      "row": 48
+    },
+    "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements",
+    "name": "multiple-with-statements",
+    "noqa_row": 49,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multiple-with-statements"
+  },
+  {
+    "cell": null,
+    "code": "B023",
+    "end_location": {
+      "column": 73,
+      "row": 95
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_sending.py",
+    "fix": null,
+    "location": {
+      "column": 68,
+      "row": 95
+    },
+    "message": "Function definition does not bind loop variable `asked`",
+    "name": "function-uses-loop-variable",
+    "noqa_row": 96,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/function-uses-loop-variable"
+  },
+  {
+    "cell": null,
+    "code": "B023",
+    "end_location": {
+      "column": 104,
+      "row": 95
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_sending.py",
+    "fix": null,
+    "location": {
+      "column": 97,
+      "row": 95
+    },
+    "message": "Function definition does not bind loop variable `answers`",
+    "name": "function-uses-loop-variable",
+    "noqa_row": 96,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/function-uses-loop-variable"
+  },
+  {
+    "cell": null,
+    "code": "B023",
+    "end_location": {
+      "column": 79,
+      "row": 96
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_sending.py",
+    "fix": null,
+    "location": {
+      "column": 74,
+      "row": 96
+    },
+    "message": "Function definition does not bind loop variable `asked`",
+    "name": "function-uses-loop-variable",
+    "noqa_row": 96,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/function-uses-loop-variable"
+  },
+  {
+    "cell": null,
+    "code": "B023",
+    "end_location": {
+      "column": 73,
+      "row": 118
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_sending.py",
+    "fix": null,
+    "location": {
+      "column": 68,
+      "row": 118
+    },
+    "message": "Function definition does not bind loop variable `asked`",
+    "name": "function-uses-loop-variable",
+    "noqa_row": 119,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/function-uses-loop-variable"
+  },
+  {
+    "cell": null,
+    "code": "B023",
+    "end_location": {
+      "column": 104,
+      "row": 118
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_sending.py",
+    "fix": null,
+    "location": {
+      "column": 97,
+      "row": 118
+    },
+    "message": "Function definition does not bind loop variable `answers`",
+    "name": "function-uses-loop-variable",
+    "noqa_row": 119,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/function-uses-loop-variable"
+  },
+  {
+    "cell": null,
+    "code": "B023",
+    "end_location": {
+      "column": 79,
+      "row": 119
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_sending.py",
+    "fix": null,
+    "location": {
+      "column": 74,
+      "row": 119
+    },
+    "message": "Function definition does not bind loop variable `asked`",
+    "name": "function-uses-loop-variable",
+    "noqa_row": 119,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/function-uses-loop-variable"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 29,
+      "row": 264
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_sending.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "        import smtplib\n        import time\n",
+          "end_location": {
+            "column": 1,
+            "row": 265
+          },
+          "location": {
+            "column": 1,
+            "row": 264
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 9,
+      "row": 264
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "name": "unsorted-imports",
+    "noqa_row": 264,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 29,
+      "row": 287
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_sending.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "        import smtplib\n        import time\n",
+          "end_location": {
+            "column": 1,
+            "row": 288
+          },
+          "location": {
+            "column": 1,
+            "row": 287
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 9,
+      "row": 287
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "name": "unsorted-imports",
+    "noqa_row": 287,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "UP012",
+    "end_location": {
+      "column": 153,
+      "row": 301
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_sending.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "b'Spamschutz: Der Versand ist auf 50 E-Mails pro Stunde begrenzt.'",
+          "end_location": {
+            "column": 153,
+            "row": 301
+          },
+          "location": {
+            "column": 79,
+            "row": 301
+          }
+        }
+      ],
+      "message": "Rewrite as bytes literal"
+    },
+    "location": {
+      "column": 79,
+      "row": 301
+    },
+    "message": "Unnecessary call to `encode` as UTF-8",
+    "name": "unnecessary-encode-utf8",
+    "noqa_row": 301,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-encode-utf8"
+  },
+  {
+    "cell": null,
+    "code": "SIM117",
+    "end_location": {
+      "column": 60,
+      "row": 306
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_sending.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 305
+    },
+    "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements",
+    "name": "multiple-with-statements",
+    "noqa_row": 305,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multiple-with-statements"
+  },
+  {
+    "cell": null,
+    "code": "SIM117",
+    "end_location": {
+      "column": 60,
+      "row": 325
+    },
+    "filename": "/tmp/tmp.VuPcF7yZe3/src/tests/test_sending.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 324
+    },
+    "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements",
+    "name": "multiple-with-statements",
+    "noqa_row": 324,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multiple-with-statements"
+  }
+]
