@@ -1,9 +1,9 @@
 # Engineering Daily Maintenance Report
 
-> **Generated at**: `2026-12-14 20:21:05 UTC`  
+> **Generated at**: `2026-12-15 23:59:14 UTC`  
 > **Execution Status**: 🔴 FAILED  
 > **Trigger Event**: `schedule`  
-> **Commit Reference**: `47b149e51919d677bcf0e67e83996dbefd51f88b`
+> **Commit Reference**: `20307ae96f70cb1d498c4b9e7f8740d18090c4f7`
 
 ## Executive Summary
 
@@ -12,7 +12,7 @@
 | **Overall Health** | 🔴 FAILED | Systematic daily verification complete |
 | **Repository Structure** | PASSED | Required files, directories & clean tree |
 | **YAML & Workflows** | PASSED | Syntactic compliance, permissions & action pinning |
-| **Automated Tests** | FAILED | 14/15 tests passed in 0.58s |
+| **Automated Tests** | FAILED | 14/15 tests passed in 0.49s |
 | **Secret Scanning** | FAILED | 62 files audited |
 | **Dependency Health** | WARNING | 2 update(s) available |
 
@@ -29,26 +29,12 @@
 
 | Package | Current Spec | Latest Version | Update Available | Status |
 | :--- | :--- | :--- | :---: | :--- |
-| `PyYAML` | `6.0.2` | `6.0.4` | Yes | `UPDATE_AVAILABLE` |
+| `PyYAML` | `6.0.2` | `6.0.5` | Yes | `UPDATE_AVAILABLE` |
 | `pytest` | `8.3.4` | `9.2.0` | Yes | `UPDATE_AVAILABLE` |
 
 ## Issues & Findings
 
 - ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `README.md:366`
-- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.json:1197`
-- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.json:1209`
-- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.json:1221`
-- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.json:1233`
-- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.json:1245`
-- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.json:1293`
-- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.json:1401`
-- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.md:129`
-- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.md:130`
-- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.md:131`
-- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.md:132`
-- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.md:133`
-- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.md:137`
-- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.md:146`
 - ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-14-security-scan.json:1197`
 - ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-14-security-scan.json:1209`
 - ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-14-security-scan.json:1221`
@@ -71,8 +57,22 @@
 - ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/security-raw/2026-12-14/gary23w_f-ck_data_brokers.bandit.json:898`
 - ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/security-raw/2026-12-14/gary23w_f-ck_data_brokers.bandit.json:978`
 - ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/security-raw/2026-12-14/gary23w_f-ck_data_brokers.bandit.json:1158`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.json:1197`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.json:1209`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.json:1221`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.json:1233`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.json:1245`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.json:1293`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.json:1401`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.md:129`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.md:130`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.md:131`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.md:132`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.md:133`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.md:137`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.md:146`
 - ⚠️ Testing: 1 failures and 0 errors detected during test run.
-- ⚠️ Dependencies: Update available for `PyYAML` (Current: `6.0.2`, Latest: `6.0.4`)
+- ⚠️ Dependencies: Update available for `PyYAML` (Current: `6.0.2`, Latest: `6.0.5`)
 - ⚠️ Dependencies: Update available for `pytest` (Current: `8.3.4`, Latest: `9.2.0`)
 
 ## Recommended Actions
@@ -85,6 +85,7 @@
 
 | Date | UTC Timestamp | Status | Trigger | Commit | Summary |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-15 | 2026-12-15 23:59:14 UTC | FAILED | schedule | 20307ae9 | 14/15 tests passed, 40 findings |
 | 2026-12-14 | 2026-12-14 20:21:05 UTC | FAILED | schedule | 47b149e5 | 14/15 tests passed, 40 findings |
 | 2026-12-13 | 2026-12-13 18:46:47 UTC | WARNING | schedule | 8732cada | 15/15 tests passed, 2 findings |
 | 2026-12-12 | 2026-12-12 19:12:48 UTC | WARNING | schedule | c70b2cda | 15/15 tests passed, 2 findings |
@@ -104,4 +105,3 @@
 | 2026-11-27 | 2026-11-27 13:26:03 UTC | WARNING | schedule | 27a9b0c7 | 15/15 tests passed, 2 findings |
 | 2026-11-26 | 2026-11-26 13:29:17 UTC | WARNING | schedule | 17d80793 | 15/15 tests passed, 2 findings |
 | 2026-11-25 | 2026-11-25 13:49:25 UTC | WARNING | schedule | 0c02f4c1 | 15/15 tests passed, 2 findings |
-| 2026-11-24 | 2026-11-24 14:29:41 UTC | WARNING | schedule | f1eb8593 | 15/15 tests passed, 2 findings |
