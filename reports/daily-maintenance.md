@@ -1,9 +1,9 @@
 # Engineering Daily Maintenance Report
 
-> **Generated at**: `2026-12-15 23:59:14 UTC`  
+> **Generated at**: `2026-12-16 15:00:41 UTC`  
 > **Execution Status**: 🔴 FAILED  
 > **Trigger Event**: `schedule`  
-> **Commit Reference**: `20307ae96f70cb1d498c4b9e7f8740d18090c4f7`
+> **Commit Reference**: `d9d7ff1b6e10a1df758fedf3b02bddba8b49edb9`
 
 ## Executive Summary
 
@@ -12,8 +12,8 @@
 | **Overall Health** | 🔴 FAILED | Systematic daily verification complete |
 | **Repository Structure** | PASSED | Required files, directories & clean tree |
 | **YAML & Workflows** | PASSED | Syntactic compliance, permissions & action pinning |
-| **Automated Tests** | FAILED | 14/15 tests passed in 0.49s |
-| **Secret Scanning** | FAILED | 62 files audited |
+| **Automated Tests** | FAILED | 14/15 tests passed in 1.88s |
+| **Secret Scanning** | FAILED | 99 files audited |
 | **Dependency Health** | WARNING | 2 update(s) available |
 
 ## Automated Activities Performed
@@ -42,6 +42,20 @@
 - ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-14-security-scan.json:1245`
 - ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-14-security-scan.json:1293`
 - ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-14-security-scan.json:1401`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-16-security-scan.json:1218`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-16-security-scan.json:1230`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-16-security-scan.json:1242`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-16-security-scan.json:1254`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-16-security-scan.json:1266`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-16-security-scan.json:1278`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-16-security-scan.json:1326`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-16-security-scan.json:1386`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-16-security-scan.json:1422`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-16-security-scan.json:1434`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-16-security-scan.json:1446`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-16-security-scan.json:1458`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-16-security-scan.json:79784`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-16-security-scan.json:101528`
 - ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-14-security-scan.md:129`
 - ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-14-security-scan.md:130`
 - ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-14-security-scan.md:131`
@@ -49,6 +63,39 @@
 - ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-14-security-scan.md:133`
 - ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-14-security-scan.md:137`
 - ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-14-security-scan.md:146`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-16-security-scan.md:127`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-16-security-scan.md:128`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-16-security-scan.md:129`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-16-security-scan.md:130`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-16-security-scan.md:131`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-16-security-scan.md:132`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-16-security-scan.md:136`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-16-security-scan.md:141`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-16-security-scan.md:144`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-16-security-scan.md:145`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-16-security-scan.md:146`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-16-security-scan.md:147`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/2026-12-16-security-scan.md:468`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/security-raw/2026-12-16/walidboulanouar_freefall.bandit.json:3204`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/security-raw/2026-12-16/walidboulanouar_freefall.bandit.json:39791`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/security-raw/2026-12-16/gary23w_f-ck_data_brokers.bandit.json:1064`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/security-raw/2026-12-16/gary23w_f-ck_data_brokers.bandit.json:1074`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/security-raw/2026-12-16/gary23w_f-ck_data_brokers.bandit.json:1094`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/security-raw/2026-12-16/gary23w_f-ck_data_brokers.bandit.json:1114`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/security-raw/2026-12-16/gary23w_f-ck_data_brokers.bandit.json:1124`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/security-raw/2026-12-16/gary23w_f-ck_data_brokers.bandit.json:1134`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/security-raw/2026-12-16/gary23w_f-ck_data_brokers.bandit.json:1154`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/security-raw/2026-12-16/gary23w_f-ck_data_brokers.bandit.json:1174`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/security-raw/2026-12-16/gary23w_f-ck_data_brokers.bandit.json:1254`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/security-raw/2026-12-16/gary23w_f-ck_data_brokers.bandit.json:1354`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/security-raw/2026-12-16/gary23w_f-ck_data_brokers.bandit.json:1405`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/security-raw/2026-12-16/gary23w_f-ck_data_brokers.bandit.json:1415`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/security-raw/2026-12-16/gary23w_f-ck_data_brokers.bandit.json:1425`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/security-raw/2026-12-16/gary23w_f-ck_data_brokers.bandit.json:1435`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/security-raw/2026-12-16/gary23w_f-ck_data_brokers.bandit.json:1445`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/security-raw/2026-12-16/gary23w_f-ck_data_brokers.bandit.json:1455`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/security-raw/2026-12-16/gary23w_f-ck_data_brokers.bandit.json:1465`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/security-raw/2026-12-16/gary23w_f-ck_data_brokers.bandit.json:1475`
 - ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/security-raw/2026-12-14/gary23w_f-ck_data_brokers.bandit.json:818`
 - ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/security-raw/2026-12-14/gary23w_f-ck_data_brokers.bandit.json:838`
 - ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `reports/security/security-raw/2026-12-14/gary23w_f-ck_data_brokers.bandit.json:848`
@@ -64,6 +111,20 @@
 - ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.json:1245`
 - ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.json:1293`
 - ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.json:1401`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-16-security-scan.json:1218`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-16-security-scan.json:1230`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-16-security-scan.json:1242`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-16-security-scan.json:1254`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-16-security-scan.json:1266`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-16-security-scan.json:1278`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-16-security-scan.json:1326`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-16-security-scan.json:1386`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-16-security-scan.json:1422`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-16-security-scan.json:1434`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-16-security-scan.json:1446`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-16-security-scan.json:1458`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-16-security-scan.json:79784`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-16-security-scan.json:101528`
 - ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.md:129`
 - ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.md:130`
 - ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.md:131`
@@ -71,6 +132,19 @@
 - ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.md:133`
 - ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.md:137`
 - ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-14-security-scan.md:146`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-16-security-scan.md:127`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-16-security-scan.md:128`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-16-security-scan.md:129`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-16-security-scan.md:130`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-16-security-scan.md:131`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-16-security-scan.md:132`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-16-security-scan.md:136`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-16-security-scan.md:141`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-16-security-scan.md:144`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-16-security-scan.md:145`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-16-security-scan.md:146`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-16-security-scan.md:147`
+- ⚠️ Security: Detected potential secret (Generic API Secret Assignment) in `docs/reports/security/2026-12-16-security-scan.md:468`
 - ⚠️ Testing: 1 failures and 0 errors detected during test run.
 - ⚠️ Dependencies: Update available for `PyYAML` (Current: `6.0.2`, Latest: `6.0.5`)
 - ⚠️ Dependencies: Update available for `pytest` (Current: `8.3.4`, Latest: `9.2.0`)
@@ -85,6 +159,7 @@
 
 | Date | UTC Timestamp | Status | Trigger | Commit | Summary |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-16 | 2026-12-16 15:00:41 UTC | FAILED | schedule | d9d7ff1b | 14/15 tests passed, 114 findings |
 | 2026-12-15 | 2026-12-15 23:59:14 UTC | FAILED | schedule | 20307ae9 | 14/15 tests passed, 40 findings |
 | 2026-12-14 | 2026-12-14 20:21:05 UTC | FAILED | schedule | 47b149e5 | 14/15 tests passed, 40 findings |
 | 2026-12-13 | 2026-12-13 18:46:47 UTC | WARNING | schedule | 8732cada | 15/15 tests passed, 2 findings |
@@ -104,4 +179,3 @@
 | 2026-11-28 | 2026-11-28 12:39:47 UTC | WARNING | schedule | c343f72c | 15/15 tests passed, 2 findings |
 | 2026-11-27 | 2026-11-27 13:26:03 UTC | WARNING | schedule | 27a9b0c7 | 15/15 tests passed, 2 findings |
 | 2026-11-26 | 2026-11-26 13:29:17 UTC | WARNING | schedule | 17d80793 | 15/15 tests passed, 2 findings |
-| 2026-11-25 | 2026-11-25 13:49:25 UTC | WARNING | schedule | 0c02f4c1 | 15/15 tests passed, 2 findings |
