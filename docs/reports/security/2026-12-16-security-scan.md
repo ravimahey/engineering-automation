@@ -8,9 +8,9 @@ Static analysis with Bandit 1.9.4 (all tests) and Semgrep 1.189.0 with p/owasp-t
 | :--- | ---: | ---: | ---: | ---: | :--- |
 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | 73 | 0 | 21 | 52 | `B603` (25), `B404` (10), `B607` (10), `B310` (9), `github-actions-mutable-action-tag` (7) |
 | [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG) | 7 | 0 | 5 | 2 | `B615` (3), `B314` (2), `B405` (2) |
-| [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 37 | 0 | 1 | 36 | `B105` (16), `B106` (6), `B404` (4), `B603` (4), `dependabot-missing-cooldown` (2) |
-| [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | 6515 | 11 | 61 | 6443 | `B101` (6205), `B603` (93), `B404` (59), `B607` (34), `B310` (31) |
-| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 3109 | 1 | 5 | 3103 | `B101` (3002), `B603` (38), `B607` (20), `B404` (16), `B110` (13) |
+| [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 38 | 0 | 1 | 37 | `B105` (16), `B106` (7), `B404` (4), `B603` (4), `dependabot-missing-cooldown` (2) |
+| [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | 6616 | 11 | 61 | 6544 | `B101` (6295), `B603` (99), `B404` (60), `B607` (37), `B310` (31) |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 4232 | 1 | 6 | 4225 | `B101` (4111), `B603` (42), `B404` (21), `B607` (20), `B110` (13) |
 
 ## Details
 
@@ -108,11 +108,11 @@ Static analysis with Bandit 1.9.4 (all tests) and Semgrep 1.189.0 with p/owasp-t
 
 | Severity | Tool | Rule | File | Line | CWE | OWASP | Message |
 | :--- | :--- | :--- | :--- | ---: | :--- | :--- | :--- |
-| MEDIUM | semgrep | `insecure-hash-algorithm-sha1` | `src/fuck_data_brokers/commands.py` | 425 | CWE-327 | A03:2017 - Sensitive Data Exposure; A02:2021 - Cryptographic Failures; A04:2025 - Cryptographic Failures | Detected SHA1 hash algorithm which is considered insecure. SHA1 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead. |
+| MEDIUM | semgrep | `insecure-hash-algorithm-sha1` | `src/fuck_data_brokers/commands.py` | 428 | CWE-327 | A03:2017 - Sensitive Data Exposure; A02:2021 - Cryptographic Failures; A04:2025 - Cryptographic Failures | Detected SHA1 hash algorithm which is considered insecure. SHA1 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead. |
 | LOW | semgrep | `dependabot-missing-cooldown` | `.github/dependabot.yml` | 5 | CWE-829 | A08:2021 - Software and Data Integrity Failures | This Dependabot configuration does not set a cooldown period. Newly published packages can be malicious or unstable. Add a `cooldown` block with `default-days: 7` to each `package-ecosystem` entry under `updates` to wait 7 days before proposing updates to newly published package versions. Reference: https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file#cooldown |
 | LOW | semgrep | `dependabot-missing-cooldown` | `.github/dependabot.yml` | 9 | CWE-829 | A08:2021 - Software and Data Integrity Failures | This Dependabot configuration does not set a cooldown period. Newly published packages can be malicious or unstable. Add a `cooldown` block with `default-days: 7` to each `package-ecosystem` entry under `updates` to wait 7 days before proposing updates to newly published package versions. Reference: https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file#cooldown |
-| LOW | bandit | `B112` | `src/fuck_data_brokers/inbound.py` | 307 | CWE-703 |  | Try, Except, Continue detected. |
-| LOW | bandit | `B110` | `src/fuck_data_brokers/roster.py` | 87 | CWE-703 |  | Try, Except, Pass detected. |
+| LOW | bandit | `B112` | `src/fuck_data_brokers/inbound.py` | 331 | CWE-703 |  | Try, Except, Continue detected. |
+| LOW | bandit | `B110` | `src/fuck_data_brokers/roster.py` | 98 | CWE-703 |  | Try, Except, Pass detected. |
 | LOW | bandit | `B404` | `src/fuck_data_brokers/vault.py` | 6 | CWE-78 |  | Consider possible security implications associated with the subprocess module. |
 | LOW | bandit | `B603` | `src/fuck_data_brokers/vault.py` | 27 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
 | LOW | bandit | `B105` | `tests/test_cloudmail.py` | 63 | CWE-259 |  | Possible hardcoded password: 'fake' |
@@ -124,13 +124,14 @@ Static analysis with Bandit 1.9.4 (all tests) and Semgrep 1.189.0 with p/owasp-t
 | LOW | bandit | `B105` | `tests/test_cloudmail.py` | 128 | CWE-259 |  | Possible hardcoded password: '' |
 | LOW | bandit | `B105` | `tests/test_cloudmail.py` | 129 | CWE-259 |  | Possible hardcoded password: 'new' |
 | LOW | bandit | `B105` | `tests/test_cloudmail.py` | 129 | CWE-259 |  | Possible hardcoded password: 'short' |
-| LOW | bandit | `B106` | `tests/test_form_problem.py` | 117 | CWE-259 |  | Possible hardcoded password: 'app-password-for-test' |
+| LOW | bandit | `B106` | `tests/test_form_problem.py` | 132 | CWE-259 |  | Possible hardcoded password: 'app-password-for-test' |
 | LOW | bandit | `B105` | `tests/test_hardening.py` | 192 | CWE-259 |  | Possible hardcoded password: 'app-password-for-test' |
 | LOW | bandit | `B105` | `tests/test_hardening.py` | 279 | CWE-259 |  | Possible hardcoded password: 'app-password-for-test' |
 | LOW | bandit | `B106` | `tests/test_hardening.py` | 288 | CWE-259 |  | Possible hardcoded password: 'app-password-for-test' |
 | LOW | bandit | `B105` | `tests/test_inbox.py` | 60 | CWE-259 |  | Possible hardcoded password: 'app-password-for-test' |
 | LOW | bandit | `B105` | `tests/test_inbox.py` | 179 | CWE-259 |  | Possible hardcoded password: 'app-password-for-test' |
-| LOW | bandit | `B101` | `tests/test_inbox.py` | 282 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_inbox.py` | 309 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B106` | `tests/test_inbox.py` | 500 | CWE-259 |  | Possible hardcoded password: 'app-password-for-test' |
 | LOW | bandit | `B404` | `tests/test_launcher.py` | 8 | CWE-78 |  | Consider possible security implications associated with the subprocess module. |
 | LOW | bandit | `B603` | `tests/test_launcher.py` | 23 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
 | LOW | bandit | `B105` | `tests/test_mcp.py` | 80 | CWE-259 |  | Possible hardcoded password: 'app-password-for-test' |
@@ -153,10 +154,10 @@ Static analysis with Bandit 1.9.4 (all tests) and Semgrep 1.189.0 with p/owasp-t
 | HIGH | semgrep | `run-shell-injection` | `.github/workflows/desktop-release.yml` | 101 | CWE-78 | A01:2017 - Injection; A03:2021 - Injection; A05:2025 - Injection | Using variable interpolation `${{...}}` with `github` context data in a `run:` step could allow an attacker to inject their own code into the runner. This would allow them to steal secrets and code. `github` context data can have arbitrary user input and should be treated as untrusted. Instead, use an intermediate environment variable with `env:` to store the data and use the environment variable in the `run:` script. Be sure to use double-quotes the environment variable, like this: "$ENVVAR". |
 | HIGH | bandit | `B602` | `src/freehand/hooks.py` | 83 | CWE-78 |  | subprocess call with shell=True identified, security issue. |
 | HIGH | semgrep | `subprocess-shell-true` | `src/freehand/hooks.py` | 83 | CWE-78 | A01:2017 - Injection; A03:2021 - Injection; A05:2025 - Injection | Found 'subprocess' function 'run' with 'shell=True'. This is dangerous because this call will spawn the command using a shell process. Doing so propagates current shell settings and variables, which makes it much easier for a malicious actor to execute commands. Use 'shell=False' instead. |
-| HIGH | semgrep | `dangerous-subprocess-use-tainted-env-args` | `src/freehand/runtime/copilot.py` | 102 | CWE-78 | A01:2017 - Injection; A03:2021 - Injection; A05:2025 - Injection | Detected subprocess function 'Popen' with user controlled data. A malicious actor could leverage this to perform command injection. You may consider using 'shlex.quote()'. |
+| HIGH | semgrep | `dangerous-subprocess-use-tainted-env-args` | `src/freehand/runtime/copilot.py` | 103 | CWE-78 | A01:2017 - Injection; A03:2021 - Injection; A05:2025 - Injection | Detected subprocess function 'Popen' with user controlled data. A malicious actor could leverage this to perform command injection. You may consider using 'shlex.quote()'. |
 | HIGH | bandit | `B324` | `src/freehand/runtime/wsclient.py` | 128 | CWE-327 |  | Use of weak SHA1 hash for security. Consider usedforsecurity=False |
 | HIGH | semgrep | `dangerous-os-exec-tainted-env-args` | `src/freehand/terminal_child.py` | 13 | CWE-78 | A01:2017 - Injection; A03:2021 - Injection; A05:2025 - Injection | Found user controlled content when spawning a process. This is dangerous because it allows a malicious actor to execute commands. |
-| HIGH | semgrep | `dangerous-subprocess-use-tainted-env-args` | `src/freehand/terminals.py` | 36 | CWE-78 | A01:2017 - Injection; A03:2021 - Injection; A05:2025 - Injection | Detected subprocess function 'Popen' with user controlled data. A malicious actor could leverage this to perform command injection. You may consider using 'shlex.quote()'. |
+| HIGH | semgrep | `dangerous-subprocess-use-tainted-env-args` | `src/freehand/terminals.py` | 38 | CWE-78 | A01:2017 - Injection; A03:2021 - Injection; A05:2025 - Injection | Detected subprocess function 'Popen' with user controlled data. A malicious actor could leverage this to perform command injection. You may consider using 'shlex.quote()'. |
 | HIGH | semgrep | `dangerous-subprocess-use-tainted-env-args` | `src/freehand/ui.py` | 2544 | CWE-78 | A01:2017 - Injection; A03:2021 - Injection; A05:2025 - Injection | Detected subprocess function 'call' with user controlled data. A malicious actor could leverage this to perform command injection. You may consider using 'shlex.quote()'. |
 | HIGH | bandit | `B324` | `tests/fake_ws.py` | 76 | CWE-327 |  | Use of weak SHA1 hash for security. Consider usedforsecurity=False |
 | HIGH | bandit | `B602` | `tests/test_packaging.py` | 121 | CWE-78 |  | subprocess call with shell=True identified, security issue. |
@@ -164,13 +165,13 @@ Static analysis with Bandit 1.9.4 (all tests) and Semgrep 1.189.0 with p/owasp-t
 | MEDIUM | bandit | `B310` | `.github/scripts/pr_hygiene.py` | 88 | CWE-22 |  | Audit url open for permitted schemes. Allowing use of file:/ or custom schemes is often unexpected. |
 | MEDIUM | bandit | `B310` | `scripts/model-icons.py` | 31 | CWE-22 |  | Audit url open for permitted schemes. Allowing use of file:/ or custom schemes is often unexpected. |
 | MEDIUM | bandit | `B310` | `scripts/model-metadata.py` | 33 | CWE-22 |  | Audit url open for permitted schemes. Allowing use of file:/ or custom schemes is often unexpected. |
-| MEDIUM | bandit | `B108` | `src/freehand/acp_mcp.py` | 241 | CWE-377 |  | Probable insecure usage of temp file/directory. |
-| MEDIUM | bandit | `B310` | `src/freehand/cli.py` | 67 | CWE-22 |  | Audit url open for permitted schemes. Allowing use of file:/ or custom schemes is often unexpected. |
+| MEDIUM | bandit | `B108` | `src/freehand/acp_mcp.py` | 242 | CWE-377 |  | Probable insecure usage of temp file/directory. |
+| MEDIUM | bandit | `B310` | `src/freehand/cli.py` | 68 | CWE-22 |  | Audit url open for permitted schemes. Allowing use of file:/ or custom schemes is often unexpected. |
 | MEDIUM | bandit | `B108` | `src/freehand/control.py` | 1080 | CWE-377 |  | Probable insecure usage of temp file/directory. |
 | MEDIUM | bandit | `B310` | `src/freehand/daemon.py` | 64 | CWE-22 |  | Audit url open for permitted schemes. Allowing use of file:/ or custom schemes is often unexpected. |
 | MEDIUM | bandit | `B108` | `src/freehand/integrations/harbor.py` | 113 | CWE-377 |  | Probable insecure usage of temp file/directory. |
 | MEDIUM | bandit | `B108` | `src/freehand/integrations/harbor.py` | 113 | CWE-377 |  | Probable insecure usage of temp file/directory. |
-| MEDIUM | bandit | `B104` | `src/freehand/runtime/agent.py` | 617 | CWE-605 |  | Possible binding to all interfaces. |
+| MEDIUM | bandit | `B104` | `src/freehand/runtime/agent.py` | 624 | CWE-605 |  | Possible binding to all interfaces. |
 | MEDIUM | bandit | `B310` | `src/freehand/runtime/auth.py` | 117 | CWE-22 |  | Audit url open for permitted schemes. Allowing use of file:/ or custom schemes is often unexpected. |
 | MEDIUM | bandit | `B310` | `src/freehand/runtime/auth.py` | 126 | CWE-22 |  | Audit url open for permitted schemes. Allowing use of file:/ or custom schemes is often unexpected. |
 | MEDIUM | bandit | `B108` | `src/freehand/runtime/imagefiles.py` | 57 | CWE-377 |  | Probable insecure usage of temp file/directory. |
@@ -235,16 +236,16 @@ Static analysis with Bandit 1.9.4 (all tests) and Semgrep 1.189.0 with p/owasp-t
 | LOW | bandit | `B101` | `scripts/model-icons.py` | 51 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B101` | `scripts/model-icons.py` | 55 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B404` | `src/freehand/acp_mcp.py` | 17 | CWE-78 |  | Consider possible security implications associated with the subprocess module. |
-| LOW | bandit | `B603` | `src/freehand/acp_mcp.py` | 189 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
-| LOW | bandit | `B404` | `src/freehand/cli.py` | 8 | CWE-78 |  | Consider possible security implications associated with the subprocess module. |
-| LOW | bandit | `B101` | `src/freehand/cli.py` | 471 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B603` | `src/freehand/cli.py` | 1031 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
-| LOW | bandit | `B607` | `src/freehand/cli.py` | 1144 | CWE-78 |  | Starting a process with a partial executable path |
-| LOW | bandit | `B603` | `src/freehand/cli.py` | 1144 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
-| LOW | bandit | `B603` | `src/freehand/cli.py` | 1192 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
+| LOW | bandit | `B603` | `src/freehand/acp_mcp.py` | 190 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
+| LOW | bandit | `B404` | `src/freehand/cli.py` | 9 | CWE-78 |  | Consider possible security implications associated with the subprocess module. |
+| LOW | bandit | `B101` | `src/freehand/cli.py` | 472 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B603` | `src/freehand/cli.py` | 1033 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
+| LOW | bandit | `B607` | `src/freehand/cli.py` | 1153 | CWE-78 |  | Starting a process with a partial executable path |
+| LOW | bandit | `B603` | `src/freehand/cli.py` | 1153 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
+| LOW | bandit | `B603` | `src/freehand/cli.py` | 1201 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
 | LOW | bandit | `B110` | `src/freehand/control.py` | 278 | CWE-703 |  | Try, Except, Pass detected. |
 | LOW | bandit | `B404` | `src/freehand/daemon.py` | 14 | CWE-78 |  | Consider possible security implications associated with the subprocess module. |
-| LOW | bandit | `B603` | `src/freehand/daemon.py` | 111 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
+| LOW | bandit | `B603` | `src/freehand/daemon.py` | 112 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
 | LOW | bandit | `B404` | `src/freehand/hooks.py` | 18 | CWE-78 |  | Consider possible security implications associated with the subprocess module. |
 | LOW | bandit | `B404` | `src/freehand/inputs.py` | 7 | CWE-78 |  | Consider possible security implications associated with the subprocess module. |
 | LOW | bandit | `B607` | `src/freehand/inputs.py` | 58 | CWE-78 |  | Starting a process with a partial executable path |
@@ -276,39 +277,39 @@ Static analysis with Bandit 1.9.4 (all tests) and Semgrep 1.189.0 with p/owasp-t
 | LOW | bandit | `B101` | `src/freehand/mcp.py` | 99 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B101` | `src/freehand/mcp.py` | 116 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B101` | `src/freehand/mcp.py` | 128 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B603` | `src/freehand/mcp.py` | 462 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
+| LOW | bandit | `B603` | `src/freehand/mcp.py` | 463 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
 | LOW | bandit | `B311` | `src/freehand/meter.py` | 136 | CWE-330 |  | Standard pseudo-random generators are not suitable for security/cryptographic purposes. |
 | LOW | bandit | `B311` | `src/freehand/meter.py` | 330 | CWE-330 |  | Standard pseudo-random generators are not suitable for security/cryptographic purposes. |
 | LOW | bandit | `B404` | `src/freehand/runtime/agent.py` | 37 | CWE-78 |  | Consider possible security implications associated with the subprocess module. |
-| LOW | bandit | `B105` | `src/freehand/runtime/agent.py` | 219 | CWE-259 |  | Possible hardcoded password: 'None' |
-| LOW | bandit | `B105` | `src/freehand/runtime/agent.py` | 256 | CWE-259 |  | Possible hardcoded password: 'USD per token used for the cost shown to you: input, cached_input, output and optionally cache_write (default: the input rate); null = the built-in price of the model (a gateway prefix such as gw- is ignored), or no cost shown when the model is unknown' |
-| LOW | bandit | `B311` | `src/freehand/runtime/agent.py` | 665 | CWE-330 |  | Standard pseudo-random generators are not suitable for security/cryptographic purposes. |
-| LOW | bandit | `B110` | `src/freehand/runtime/agent.py` | 784 | CWE-703 |  | Try, Except, Pass detected. |
-| LOW | bandit | `B110` | `src/freehand/runtime/agent.py` | 799 | CWE-703 |  | Try, Except, Pass detected. |
-| LOW | bandit | `B110` | `src/freehand/runtime/agent.py` | 815 | CWE-703 |  | Try, Except, Pass detected. |
-| LOW | bandit | `B110` | `src/freehand/runtime/agent.py` | 823 | CWE-703 |  | Try, Except, Pass detected. |
-| LOW | bandit | `B603` | `src/freehand/runtime/agent.py` | 1535 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
-| LOW | bandit | `B110` | `src/freehand/runtime/agent.py` | 1570 | CWE-703 |  | Try, Except, Pass detected. |
-| LOW | bandit | `B110` | `src/freehand/runtime/agent.py` | 1921 | CWE-703 |  | Try, Except, Pass detected. |
+| LOW | bandit | `B105` | `src/freehand/runtime/agent.py` | 221 | CWE-259 |  | Possible hardcoded password: 'None' |
+| LOW | bandit | `B105` | `src/freehand/runtime/agent.py` | 263 | CWE-259 |  | Possible hardcoded password: 'USD per token used for the cost shown to you: input, cached_input, output and optionally cache_write (default: the input rate); null = the built-in price of the model (a gateway prefix such as gw- is ignored), or no cost shown when the model is unknown' |
+| LOW | bandit | `B311` | `src/freehand/runtime/agent.py` | 672 | CWE-330 |  | Standard pseudo-random generators are not suitable for security/cryptographic purposes. |
+| LOW | bandit | `B110` | `src/freehand/runtime/agent.py` | 795 | CWE-703 |  | Try, Except, Pass detected. |
+| LOW | bandit | `B110` | `src/freehand/runtime/agent.py` | 810 | CWE-703 |  | Try, Except, Pass detected. |
+| LOW | bandit | `B110` | `src/freehand/runtime/agent.py` | 826 | CWE-703 |  | Try, Except, Pass detected. |
+| LOW | bandit | `B110` | `src/freehand/runtime/agent.py` | 834 | CWE-703 |  | Try, Except, Pass detected. |
+| LOW | bandit | `B603` | `src/freehand/runtime/agent.py` | 1561 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
+| LOW | bandit | `B110` | `src/freehand/runtime/agent.py` | 1596 | CWE-703 |  | Try, Except, Pass detected. |
+| LOW | bandit | `B110` | `src/freehand/runtime/agent.py` | 2017 | CWE-703 |  | Try, Except, Pass detected. |
 | LOW | bandit | `B105` | `src/freehand/runtime/auth.py` | 427 | CWE-259 |  | Possible hardcoded password: 'refresh_token' |
 | LOW | bandit | `B404` | `src/freehand/runtime/copilot.py` | 10 | CWE-78 |  | Consider possible security implications associated with the subprocess module. |
-| LOW | bandit | `B603` | `src/freehand/runtime/copilot.py` | 102 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
-| LOW | bandit | `B110` | `src/freehand/runtime/providers.py` | 1557 | CWE-703 |  | Try, Except, Pass detected. |
+| LOW | bandit | `B603` | `src/freehand/runtime/copilot.py` | 103 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
+| LOW | bandit | `B110` | `src/freehand/runtime/providers.py` | 1559 | CWE-703 |  | Try, Except, Pass detected. |
 | LOW | bandit | `B404` | `src/freehand/server.py` | 28 | CWE-78 |  | Consider possible security implications associated with the subprocess module. |
 | LOW | bandit | `B606` | `src/freehand/server.py` | 224 | CWE-78 |  | Starting a process without a shell. |
 | LOW | bandit | `B603` | `src/freehand/server.py` | 227 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
 | LOW | bandit | `B603` | `src/freehand/server.py` | 695 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
 | LOW | bandit | `B404` | `src/freehand/session.py` | 13 | CWE-78 |  | Consider possible security implications associated with the subprocess module. |
-| LOW | bandit | `B603` | `src/freehand/session.py` | 944 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
+| LOW | bandit | `B603` | `src/freehand/session.py` | 945 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
 | LOW | bandit | `B404` | `src/freehand/snapshots.py` | 20 | CWE-78 |  | Consider possible security implications associated with the subprocess module. |
-| LOW | bandit | `B603` | `src/freehand/snapshots.py` | 158 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
-| LOW | bandit | `B603` | `src/freehand/snapshots.py` | 202 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
-| LOW | bandit | `B603` | `src/freehand/snapshots.py` | 215 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
-| LOW | bandit | `B603` | `src/freehand/snapshots.py` | 365 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
-| LOW | bandit | `B603` | `src/freehand/snapshots.py` | 388 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
+| LOW | bandit | `B603` | `src/freehand/snapshots.py` | 160 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
+| LOW | bandit | `B603` | `src/freehand/snapshots.py` | 204 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
+| LOW | bandit | `B603` | `src/freehand/snapshots.py` | 217 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
+| LOW | bandit | `B603` | `src/freehand/snapshots.py` | 367 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
+| LOW | bandit | `B603` | `src/freehand/snapshots.py` | 390 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
 | LOW | bandit | `B606` | `src/freehand/terminal_child.py` | 13 | CWE-78 |  | Starting a process without a shell. |
 | LOW | bandit | `B404` | `src/freehand/terminals.py` | 9 | CWE-78 |  | Consider possible security implications associated with the subprocess module. |
-| LOW | bandit | `B603` | `src/freehand/terminals.py` | 36 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
+| LOW | bandit | `B603` | `src/freehand/terminals.py` | 38 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
 | LOW | bandit | `B404` | `src/freehand/tui.py` | 566 | CWE-78 |  | Consider possible security implications associated with the subprocess module. |
 | LOW | bandit | `B603` | `src/freehand/tui.py` | 570 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
 | LOW | bandit | `B404` | `src/freehand/tui.py` | 841 | CWE-78 |  | Consider possible security implications associated with the subprocess module. |
@@ -323,6 +324,7 @@ Static analysis with Bandit 1.9.4 (all tests) and Semgrep 1.189.0 with p/owasp-t
 | LOW | bandit | `B110` | `src/freehand/ui.py` | 3148 | CWE-703 |  | Try, Except, Pass detected. |
 | LOW | bandit | `B404` | `src/freehand/workbench.py` | 11 | CWE-78 |  | Consider possible security implications associated with the subprocess module. |
 | LOW | bandit | `B603` | `src/freehand/workbench.py` | 79 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
+| LOW | bandit | `B603` | `src/freehand/workbench.py` | 106 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
 | LOW | bandit | `B101` | `tests/acp_sdk_smoke.py` | 50 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B101` | `tests/acp_sdk_smoke.py` | 54 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B101` | `tests/acp_sdk_smoke.py` | 58 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
@@ -449,52 +451,55 @@ Static analysis with Bandit 1.9.4 (all tests) and Semgrep 1.189.0 with p/owasp-t
 | LOW | bandit | `B101` | `tests/test_aimlapi.py` | 55 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B101` | `tests/test_aimlapi.py` | 56 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B101` | `tests/test_aimlapi.py` | 57 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_aimlapi.py` | 58 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 
-_6215 more findings in the JSON report._
+_6316 more findings in the JSON report._
 
 ### walidboulanouar/freefall
 
 | Severity | Tool | Rule | File | Line | CWE | OWASP | Message |
 | :--- | :--- | :--- | :--- | ---: | :--- | :--- | :--- |
 | HIGH | semgrep | `dangerous-subprocess-use-tainted-env-args` | `app/scripts/bench_pointer.py` | 52 | CWE-78 | A01:2017 - Injection; A03:2021 - Injection; A05:2025 - Injection | Detected subprocess function 'run' with user controlled data. A malicious actor could leverage this to perform command injection. You may consider using 'shlex.quote()'. |
-| MEDIUM | bandit | `B202` | `scripts/dmg_brain.py` | 316 | CWE-22 |  | Found tarfile.extractall(members=?) but couldn't identify the type of members. Check if the members were properly validated {'Other': 'members'}). |
-| MEDIUM | bandit | `B108` | `tests/test_chatgpt_provider.py` | 683 | CWE-377 |  | Probable insecure usage of temp file/directory. |
-| MEDIUM | bandit | `B108` | `tests/test_open_links.py` | 66 | CWE-377 |  | Probable insecure usage of temp file/directory. |
+| MEDIUM | bandit | `B202` | `scripts/dmg_brain.py` | 392 | CWE-22 |  | Found tarfile.extractall(members=?) but couldn't identify the type of members. Check if the members were properly validated {'Other': 'members'}). |
+| MEDIUM | bandit | `B108` | `tests/test_chatgpt_provider.py` | 761 | CWE-377 |  | Probable insecure usage of temp file/directory. |
+| MEDIUM | bandit | `B108` | `tests/test_open_links.py` | 76 | CWE-377 |  | Probable insecure usage of temp file/directory. |
 | MEDIUM | bandit | `B108` | `tests/test_provider_warm.py` | 63 | CWE-377 |  | Probable insecure usage of temp file/directory. |
+| MEDIUM | bandit | `B314` | `tests/test_windows_msi_installer.py` | 31 | CWE-20 |  | Using xml.etree.ElementTree.fromstring to parse untrusted XML data is known to be vulnerable to XML attacks. Replace xml.etree.ElementTree.fromstring with its defusedxml equivalent function or make sure defusedxml.defuse_stdlib() is called |
 | MEDIUM | bandit | `B108` | `tests/ws_test_server.py` | 21 | CWE-377 |  | Probable insecure usage of temp file/directory. |
 | LOW | bandit | `B404` | `app/scripts/bench_pointer.py` | 19 | CWE-78 |  | Consider possible security implications associated with the subprocess module. |
 | LOW | bandit | `B603` | `app/scripts/bench_pointer.py` | 52 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
 | LOW | bandit | `B105` | `clients/linux/fixtures/gtk_fixture.py` | 19 | CWE-259 |  | Possible hardcoded password: 'hunter2-not-for-the-model' |
 | LOW | bandit | `B404` | `scripts/bench_speed.py` | 53 | CWE-78 |  | Consider possible security implications associated with the subprocess module. |
-| LOW | bandit | `B311` | `scripts/bench_speed.py` | 291 | CWE-330 |  | Standard pseudo-random generators are not suitable for security/cryptographic purposes. |
-| LOW | bandit | `B311` | `scripts/bench_speed.py` | 567 | CWE-330 |  | Standard pseudo-random generators are not suitable for security/cryptographic purposes. |
-| LOW | bandit | `B607` | `scripts/bench_speed.py` | 658 | CWE-78 |  | Starting a process with a partial executable path |
-| LOW | bandit | `B603` | `scripts/bench_speed.py` | 658 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
+| LOW | bandit | `B311` | `scripts/bench_speed.py` | 336 | CWE-330 |  | Standard pseudo-random generators are not suitable for security/cryptographic purposes. |
+| LOW | bandit | `B311` | `scripts/bench_speed.py` | 621 | CWE-330 |  | Standard pseudo-random generators are not suitable for security/cryptographic purposes. |
+| LOW | bandit | `B607` | `scripts/bench_speed.py` | 732 | CWE-78 |  | Starting a process with a partial executable path |
+| LOW | bandit | `B603` | `scripts/bench_speed.py` | 732 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
 | LOW | bandit | `B404` | `scripts/ci/gate.py` | 19 | CWE-78 |  | Consider possible security implications associated with the subprocess module. |
 | LOW | bandit | `B607` | `scripts/ci/gate.py` | 66 | CWE-78 |  | Starting a process with a partial executable path |
 | LOW | bandit | `B603` | `scripts/ci/gate.py` | 66 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
-| LOW | bandit | `B404` | `scripts/dmg_brain.py` | 30 | CWE-78 |  | Consider possible security implications associated with the subprocess module. |
-| LOW | bandit | `B607` | `scripts/dmg_brain.py` | 98 | CWE-78 |  | Starting a process with a partial executable path |
-| LOW | bandit | `B603` | `scripts/dmg_brain.py` | 98 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
-| LOW | bandit | `B607` | `scripts/dmg_brain.py` | 204 | CWE-78 |  | Starting a process with a partial executable path |
-| LOW | bandit | `B603` | `scripts/dmg_brain.py` | 204 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
-| LOW | bandit | `B607` | `scripts/dmg_brain.py` | 299 | CWE-78 |  | Starting a process with a partial executable path |
-| LOW | bandit | `B603` | `scripts/dmg_brain.py` | 299 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
-| LOW | bandit | `B603` | `scripts/dmg_brain.py` | 318 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
-| LOW | bandit | `B603` | `scripts/dmg_brain.py` | 353 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
-| LOW | bandit | `B603` | `scripts/dmg_brain.py` | 385 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
-| LOW | bandit | `B603` | `scripts/dmg_brain.py` | 535 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
-| LOW | bandit | `B603` | `scripts/dmg_brain.py` | 592 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
-| LOW | bandit | `B603` | `scripts/dmg_brain.py` | 598 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
-| LOW | bandit | `B603` | `scripts/dmg_brain.py` | 600 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
-| LOW | bandit | `B607` | `scripts/dmg_brain.py` | 601 | CWE-78 |  | Starting a process with a partial executable path |
-| LOW | bandit | `B603` | `scripts/dmg_brain.py` | 601 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
+| LOW | bandit | `B404` | `scripts/dmg_brain.py` | 34 | CWE-78 |  | Consider possible security implications associated with the subprocess module. |
+| LOW | bandit | `B607` | `scripts/dmg_brain.py` | 106 | CWE-78 |  | Starting a process with a partial executable path |
+| LOW | bandit | `B603` | `scripts/dmg_brain.py` | 106 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
+| LOW | bandit | `B607` | `scripts/dmg_brain.py` | 280 | CWE-78 |  | Starting a process with a partial executable path |
+| LOW | bandit | `B603` | `scripts/dmg_brain.py` | 280 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
+| LOW | bandit | `B607` | `scripts/dmg_brain.py` | 375 | CWE-78 |  | Starting a process with a partial executable path |
+| LOW | bandit | `B603` | `scripts/dmg_brain.py` | 375 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
+| LOW | bandit | `B603` | `scripts/dmg_brain.py` | 394 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
+| LOW | bandit | `B603` | `scripts/dmg_brain.py` | 429 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
+| LOW | bandit | `B603` | `scripts/dmg_brain.py` | 463 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
+| LOW | bandit | `B603` | `scripts/dmg_brain.py` | 613 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
+| LOW | bandit | `B603` | `scripts/dmg_brain.py` | 670 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
+| LOW | bandit | `B603` | `scripts/dmg_brain.py` | 676 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
+| LOW | bandit | `B603` | `scripts/dmg_brain.py` | 678 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
+| LOW | bandit | `B607` | `scripts/dmg_brain.py` | 679 | CWE-78 |  | Starting a process with a partial executable path |
+| LOW | bandit | `B603` | `scripts/dmg_brain.py` | 679 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
 | LOW | bandit | `B404` | `src/freefall/accounts.py` | 27 | CWE-78 |  | Consider possible security implications associated with the subprocess module. |
 | LOW | bandit | `B603` | `src/freefall/accounts.py` | 132 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
 | LOW | bandit | `B110` | `src/freefall/act/ax.py` | 60 | CWE-703 |  | Try, Except, Pass detected. |
-| LOW | bandit | `B110` | `src/freefall/act/executor.py` | 144 | CWE-703 |  | Try, Except, Pass detected. |
-| LOW | bandit | `B110` | `src/freefall/act/interrupt.py` | 106 | CWE-703 |  | Try, Except, Pass detected. |
+| LOW | bandit | `B110` | `src/freefall/act/executor.py` | 145 | CWE-703 |  | Try, Except, Pass detected. |
+| LOW | bandit | `B404` | `src/freefall/act/focus.py` | 24 | CWE-78 |  | Consider possible security implications associated with the subprocess module. |
+| LOW | bandit | `B603` | `src/freefall/act/focus.py` | 62 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
+| LOW | bandit | `B603` | `src/freefall/act/focus.py` | 110 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
+| LOW | bandit | `B110` | `src/freefall/act/interrupt.py` | 109 | CWE-703 |  | Try, Except, Pass detected. |
 | LOW | bandit | `B110` | `src/freefall/act/interrupt_win.py` | 128 | CWE-703 |  | Try, Except, Pass detected. |
 | LOW | bandit | `B110` | `src/freefall/act/interrupt_win.py` | 139 | CWE-703 |  | Try, Except, Pass detected. |
 | LOW | bandit | `B404` | `src/freefall/bench_live.py` | 34 | CWE-78 |  | Consider possible security implications associated with the subprocess module. |
@@ -506,105 +511,129 @@ _6215 more findings in the JSON report._
 | LOW | bandit | `B603` | `src/freefall/bench_live.py` | 236 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
 | LOW | bandit | `B607` | `src/freefall/bench_live.py` | 238 | CWE-78 |  | Starting a process with a partial executable path |
 | LOW | bandit | `B603` | `src/freefall/bench_live.py` | 238 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
-| LOW | bandit | `B607` | `src/freefall/bench_live.py` | 687 | CWE-78 |  | Starting a process with a partial executable path |
-| LOW | bandit | `B603` | `src/freefall/bench_live.py` | 687 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
-| LOW | bandit | `B110` | `src/freefall/brain/loop.py` | 1212 | CWE-703 |  | Try, Except, Pass detected. |
+| LOW | bandit | `B607` | `src/freefall/bench_live.py` | 688 | CWE-78 |  | Starting a process with a partial executable path |
+| LOW | bandit | `B603` | `src/freefall/bench_live.py` | 688 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
+| LOW | bandit | `B101` | `src/freefall/brain/loop.py` | 1203 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B110` | `src/freefall/brain/loop.py` | 1823 | CWE-703 |  | Try, Except, Pass detected. |
 | LOW | bandit | `B404` | `src/freefall/cli.py` | 304 | CWE-78 |  | Consider possible security implications associated with the subprocess module. |
 | LOW | bandit | `B603` | `src/freefall/cli.py` | 307 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
-| LOW | bandit | `B112` | `src/freefall/live/agent.py` | 340 | CWE-703 |  | Try, Except, Continue detected. |
-| LOW | bandit | `B110` | `src/freefall/live/openai.py` | 230 | CWE-703 |  | Try, Except, Pass detected. |
-| LOW | bandit | `B110` | `src/freefall/point/dexter.py` | 126 | CWE-703 |  | Try, Except, Pass detected. |
-| LOW | bandit | `B110` | `src/freefall/point/dexter.py` | 288 | CWE-703 |  | Try, Except, Pass detected. |
-| LOW | bandit | `B110` | `src/freefall/point/dexter.py` | 325 | CWE-703 |  | Try, Except, Pass detected. |
+| LOW | bandit | `B112` | `src/freefall/live/agent.py` | 376 | CWE-703 |  | Try, Except, Continue detected. |
+| LOW | bandit | `B110` | `src/freefall/live/openai.py` | 236 | CWE-703 |  | Try, Except, Pass detected. |
+| LOW | bandit | `B110` | `src/freefall/point/dexter.py` | 127 | CWE-703 |  | Try, Except, Pass detected. |
+| LOW | bandit | `B110` | `src/freefall/point/dexter.py` | 291 | CWE-703 |  | Try, Except, Pass detected. |
+| LOW | bandit | `B110` | `src/freefall/point/dexter.py` | 328 | CWE-703 |  | Try, Except, Pass detected. |
 | LOW | bandit | `B404` | `src/freefall/providers/chatgpt.py` | 43 | CWE-78 |  | Consider possible security implications associated with the subprocess module. |
 | LOW | bandit | `B603` | `src/freefall/providers/chatgpt.py` | 283 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
 | LOW | bandit | `B101` | `src/freefall/providers/chatgpt.py` | 466 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B101` | `src/freefall/providers/chatgpt.py` | 483 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B311` | `src/freefall/providers/fake.py` | 40 | CWE-330 |  | Standard pseudo-random generators are not suitable for security/cryptographic purposes. |
 | LOW | bandit | `B105` | `src/freefall/providers/gemini_computer_use.py` | 121 | CWE-259 |  | Possible hardcoded password: 'delete' |
-| LOW | bandit | `B110` | `src/freefall/providers/gemini_live.py` | 307 | CWE-703 |  | Try, Except, Pass detected. |
-| LOW | bandit | `B110` | `src/freefall/providers/gemini_live.py` | 372 | CWE-703 |  | Try, Except, Pass detected. |
-| LOW | bandit | `B110` | `src/freefall/providers/gemini_live.py` | 465 | CWE-703 |  | Try, Except, Pass detected. |
+| LOW | bandit | `B110` | `src/freefall/providers/gemini_live.py` | 319 | CWE-703 |  | Try, Except, Pass detected. |
+| LOW | bandit | `B110` | `src/freefall/providers/gemini_live.py` | 385 | CWE-703 |  | Try, Except, Pass detected. |
+| LOW | bandit | `B110` | `src/freefall/providers/gemini_live.py` | 478 | CWE-703 |  | Try, Except, Pass detected. |
+| LOW | bandit | `B105` | `src/freefall/server/__init__.py` | 50 | CWE-259 |  | Possible hardcoded password: 'FREEFALL_OWNER_TOKEN' |
 | LOW | bandit | `B101` | `tests/test_accounts.py` | 50 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B101` | `tests/test_accounts.py` | 56 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B101` | `tests/test_accounts.py` | 69 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B101` | `tests/test_accounts.py` | 71 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B101` | `tests/test_accounts.py` | 72 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_accounts.py` | 83 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_accounts.py` | 84 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_accounts.py` | 90 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_accounts.py` | 100 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_accounts.py` | 103 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_accounts.py` | 106 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_accounts.py` | 87 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_accounts.py` | 89 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_accounts.py` | 95 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_accounts.py` | 105 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_accounts.py` | 108 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B101` | `tests/test_accounts.py` | 111 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_accounts.py` | 112 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_accounts.py` | 113 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_accounts.py` | 114 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_accounts.py` | 115 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B101` | `tests/test_accounts.py` | 116 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_accounts.py` | 117 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_accounts.py` | 118 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_accounts.py` | 119 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_accounts.py` | 120 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B101` | `tests/test_accounts.py` | 121 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_accounts.py` | 122 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_accounts.py` | 123 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 30 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 31 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 50 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 56 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 57 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 58 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_accounts.py` | 126 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_accounts.py` | 127 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_accounts.py` | 128 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B404` | `tests/test_accounts_timeout.py` | 6 | CWE-78 |  | Consider possible security implications associated with the subprocess module. |
+| LOW | bandit | `B101` | `tests/test_accounts_timeout.py` | 23 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_accounts_timeout.py` | 24 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_accounts_timeout.py` | 30 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_accounts_timeout.py` | 31 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_accounts_timeout.py` | 51 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_accounts_timeout.py` | 52 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 39 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 40 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B101` | `tests/test_act.py` | 59 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 61 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 62 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 106 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 107 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 108 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 109 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 65 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 66 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 67 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 68 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 70 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 71 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B101` | `tests/test_act.py` | 115 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 116 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 117 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 118 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B101` | `tests/test_act.py` | 124 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 129 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 130 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B101` | `tests/test_act.py` | 133 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 138 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B101` | `tests/test_act.py` | 139 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 140 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 141 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 142 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B101` | `tests/test_act.py` | 148 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 158 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 159 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 160 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 165 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 149 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 150 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 157 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 167 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 168 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 169 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B101` | `tests/test_act.py` | 174 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 175 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 176 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 181 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 182 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 183 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B101` | `tests/test_act.py` | 184 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B101` | `tests/test_act.py` | 185 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 187 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 188 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 190 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 191 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B101` | `tests/test_act.py` | 193 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 195 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 194 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B101` | `tests/test_act.py` | 196 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 201 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 197 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B101` | `tests/test_act.py` | 202 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 206 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 207 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 232 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 233 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 234 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 235 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 236 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 253 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 254 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 279 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 280 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 281 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 282 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 292 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 294 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 297 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 308 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 310 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 312 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 314 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_act.py` | 316 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 204 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 205 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 210 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 211 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 215 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 216 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 241 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 242 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 243 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 244 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 245 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 262 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 263 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 288 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 289 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 290 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 291 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 301 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 303 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 306 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 319 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 321 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 323 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 325 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_act.py` | 327 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B404` | `tests/test_acting_lock.py` | 7 | CWE-78 |  | Consider possible security implications associated with the subprocess module. |
+| LOW | bandit | `B603` | `tests/test_acting_lock.py` | 42 | CWE-78 |  | subprocess call - check for execution of untrusted input. |
+| LOW | bandit | `B101` | `tests/test_acting_lock.py` | 50 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_acting_lock.py` | 65 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_acting_lock.py` | 73 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_acting_lock.py` | 91 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_acting_lock.py` | 117 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_acting_lock.py` | 119 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_acting_lock.py` | 129 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_acting_lock.py` | 132 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_acting_lock.py` | 133 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_acting_lock.py` | 153 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_acting_lock.py` | 162 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
+| LOW | bandit | `B101` | `tests/test_acting_lock.py` | 163 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B101` | `tests/test_app_notes.py` | 36 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B101` | `tests/test_app_notes.py` | 37 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B101` | `tests/test_app_notes.py` | 39 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
@@ -729,34 +758,6 @@ _6215 more findings in the JSON report._
 | LOW | bandit | `B101` | `tests/test_audio_cli.py` | 263 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B101` | `tests/test_audio_cli.py` | 264 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 | LOW | bandit | `B101` | `tests/test_audio_cli.py` | 265 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_audio_cli.py` | 266 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_audio_cli.py` | 268 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_audio_cli.py` | 270 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_audio_cli.py` | 277 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_audio_cli.py` | 308 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_audio_cli.py` | 309 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_audio_cli.py` | 310 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_audio_cli.py` | 311 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_audio_cli.py` | 346 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_audio_cli.py` | 347 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_audio_cli.py` | 348 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_audio_cli.py` | 353 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_audio_cli.py` | 390 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_audio_cli.py` | 391 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_audio_cli.py` | 392 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_audio_cli.py` | 393 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_audio_cli.py` | 416 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_audio_cli.py` | 423 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_background_recovery.py` | 65 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_background_recovery.py` | 68 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_background_recovery.py` | 71 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_background_recovery.py` | 74 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_background_recovery.py` | 79 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_background_recovery.py` | 80 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_background_recovery.py` | 83 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_background_recovery.py` | 115 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_background_recovery.py` | 116 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
-| LOW | bandit | `B101` | `tests/test_background_recovery.py` | 137 | CWE-703 |  | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code. |
 
-_2809 more findings in the JSON report._
+_3932 more findings in the JSON report._
 
