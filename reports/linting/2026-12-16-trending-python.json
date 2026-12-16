@@ -3908,12 +3908,12 @@
     {
       "repo": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "issue_count": 164,
-      "files_affected": 42,
+      "issue_count": 176,
+      "files_affected": 43,
       "rules": {
         "I001": 36,
+        "ISC004": 35,
         "C408": 30,
-        "ISC004": 24,
         "B023": 15,
         "BLE001": 9,
         "SIM117": 9,
@@ -3933,6 +3933,7 @@
         "S112": 1,
         "S110": 1,
         "UP022": 1,
+        "RUF059": 1,
         "C401": 1,
         "UP020": 1,
         "FLY002": 1
@@ -4192,21 +4193,21 @@
         },
         {
           "file": "commands.py",
-          "line": 168,
+          "line": 169,
           "column": 11,
           "rule": "UP032",
           "message": "Use f-string instead of `format` call"
         },
         {
           "file": "commands.py",
-          "line": 296,
+          "line": 297,
           "column": 37,
           "rule": "PLC3002",
           "message": "Lambda expression called directly. Execute the expression inline instead."
         },
         {
           "file": "commands.py",
-          "line": 538,
+          "line": 541,
           "column": 41,
           "rule": "SIM210",
           "message": "Use `bool(...)` instead of `True if ... else False`"
@@ -4241,35 +4242,35 @@
         },
         {
           "file": "inbound.py",
-          "line": 125,
+          "line": 144,
           "column": 12,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "inbound.py",
-          "line": 168,
+          "line": 187,
           "column": 56,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.M`"
         },
         {
           "file": "inbound.py",
-          "line": 267,
+          "line": 291,
           "column": 16,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "inbound.py",
-          "line": 307,
+          "line": 331,
           "column": 25,
           "rule": "S112",
           "message": "`try`-`except`-`continue` detected, consider logging the exception"
         },
         {
           "file": "inbound.py",
-          "line": 307,
+          "line": 331,
           "column": 32,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
@@ -4311,14 +4312,14 @@
         },
         {
           "file": "laws.py",
-          "line": 326,
+          "line": 331,
           "column": 49,
           "rule": "ISC004",
           "message": "Unparenthesized implicit string concatenation in collection"
         },
         {
           "file": "laws.py",
-          "line": 352,
+          "line": 358,
           "column": 18,
           "rule": "ISC004",
           "message": "Unparenthesized implicit string concatenation in collection"
@@ -4367,14 +4368,14 @@
         },
         {
           "file": "mcp_server.py",
-          "line": 169,
+          "line": 171,
           "column": 16,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "mcp_server.py",
-          "line": 182,
+          "line": 184,
           "column": 12,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
@@ -4451,70 +4452,77 @@
         },
         {
           "file": "replies.py",
-          "line": 30,
+          "line": 31,
           "column": 19,
           "rule": "ISC004",
           "message": "Unparenthesized implicit string concatenation in collection"
         },
         {
           "file": "replies.py",
-          "line": 38,
+          "line": 39,
           "column": 19,
           "rule": "ISC004",
           "message": "Unparenthesized implicit string concatenation in collection"
         },
         {
           "file": "replies.py",
-          "line": 53,
+          "line": 55,
+          "column": 15,
+          "rule": "ISC004",
+          "message": "Unparenthesized implicit string concatenation in collection"
+        },
+        {
+          "file": "replies.py",
+          "line": 63,
           "column": 18,
           "rule": "ISC004",
           "message": "Unparenthesized implicit string concatenation in collection"
         },
         {
           "file": "replies.py",
-          "line": 64,
+          "line": 74,
           "column": 19,
           "rule": "ISC004",
           "message": "Unparenthesized implicit string concatenation in collection"
         },
         {
           "file": "replies.py",
-          "line": 217,
+          "line": 240,
           "column": 22,
           "rule": "SIM905",
           "message": "Consider using a list literal instead of `str.split`"
         },
         {
           "file": "replies.py",
-          "line": 292,
+          "line": 320,
           "column": 74,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.I`"
         },
         {
           "file": "replies.py",
-          "line": 294,
+          "line": 322,
           "column": 108,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.I`"
         },
         {
           "file": "replies.py",
-          "line": 402,
+          "line": 430,
           "column": 105,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.I`"
         },
         {
           "file": "replies.py",
-          "line": 449,
+          "line": 477,
           "column": 128,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.I`"
         },
         {
           "file": "replies.py",
-          "line": 489,
+          "line": 517,
           "column": 107,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.I`"
@@ -4528,14 +4536,14 @@
         },
         {
           "file": "roster.py",
-          "line": 87,
+          "line": 98,
           "column": 9,
           "rule": "S110",
           "message": "`try`-`except`-`pass` detected, consider logging the exception"
         },
         {
           "file": "roster.py",
-          "line": 87,
+          "line": 98,
           "column": 16,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
@@ -4563,21 +4571,21 @@
         },
         {
           "file": "tracker.py",
-          "line": 125,
+          "line": 128,
           "column": 80,
           "rule": "B023",
           "message": "Function definition does not bind loop variable `ref`"
         },
         {
           "file": "tracker.py",
-          "line": 331,
+          "line": 341,
           "column": 12,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "tracker.py",
-          "line": 341,
+          "line": 353,
           "column": 16,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
@@ -4737,6 +4745,13 @@
           "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements"
         },
         {
+          "file": "test_inbox.py",
+          "line": 191,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `calls` is never used"
+        },
+        {
           "file": "test_launcher.py",
           "line": 23,
           "column": 12,
@@ -4773,7 +4788,7 @@
         },
         {
           "file": "test_letters.py",
-          "line": 305,
+          "line": 321,
           "column": 68,
           "rule": "UP017",
           "message": "Use `datetime.UTC` alias"
@@ -4857,78 +4872,148 @@
         },
         {
           "file": "test_replies.py",
-          "line": 737,
+          "line": 776,
           "column": 13,
           "rule": "ISC004",
           "message": "Unparenthesized implicit string concatenation in collection"
         },
         {
           "file": "test_replies.py",
-          "line": 742,
+          "line": 781,
           "column": 13,
           "rule": "ISC004",
           "message": "Unparenthesized implicit string concatenation in collection"
         },
         {
           "file": "test_replies.py",
-          "line": 744,
+          "line": 783,
           "column": 13,
           "rule": "ISC004",
           "message": "Unparenthesized implicit string concatenation in collection"
         },
         {
           "file": "test_replies.py",
-          "line": 751,
+          "line": 790,
           "column": 22,
           "rule": "ISC004",
           "message": "Unparenthesized implicit string concatenation in collection"
         },
         {
           "file": "test_replies.py",
-          "line": 753,
+          "line": 792,
           "column": 22,
           "rule": "ISC004",
           "message": "Unparenthesized implicit string concatenation in collection"
         },
         {
           "file": "test_replies.py",
-          "line": 759,
+          "line": 798,
           "column": 22,
           "rule": "ISC004",
           "message": "Unparenthesized implicit string concatenation in collection"
         },
         {
           "file": "test_replies.py",
-          "line": 762,
+          "line": 801,
           "column": 22,
           "rule": "ISC004",
           "message": "Unparenthesized implicit string concatenation in collection"
         },
         {
           "file": "test_replies.py",
-          "line": 764,
+          "line": 803,
           "column": 22,
           "rule": "ISC004",
           "message": "Unparenthesized implicit string concatenation in collection"
         },
         {
           "file": "test_replies.py",
-          "line": 770,
+          "line": 809,
           "column": 22,
           "rule": "ISC004",
           "message": "Unparenthesized implicit string concatenation in collection"
         },
         {
           "file": "test_replies.py",
-          "line": 772,
+          "line": 811,
           "column": 22,
           "rule": "ISC004",
           "message": "Unparenthesized implicit string concatenation in collection"
         },
         {
           "file": "test_replies.py",
-          "line": 777,
+          "line": 816,
           "column": 22,
+          "rule": "ISC004",
+          "message": "Unparenthesized implicit string concatenation in collection"
+        },
+        {
+          "file": "test_replies.py",
+          "line": 892,
+          "column": 14,
+          "rule": "ISC004",
+          "message": "Unparenthesized implicit string concatenation in collection"
+        },
+        {
+          "file": "test_replies.py",
+          "line": 895,
+          "column": 14,
+          "rule": "ISC004",
+          "message": "Unparenthesized implicit string concatenation in collection"
+        },
+        {
+          "file": "test_replies.py",
+          "line": 897,
+          "column": 14,
+          "rule": "ISC004",
+          "message": "Unparenthesized implicit string concatenation in collection"
+        },
+        {
+          "file": "test_replies.py",
+          "line": 899,
+          "column": 14,
+          "rule": "ISC004",
+          "message": "Unparenthesized implicit string concatenation in collection"
+        },
+        {
+          "file": "test_replies.py",
+          "line": 901,
+          "column": 14,
+          "rule": "ISC004",
+          "message": "Unparenthesized implicit string concatenation in collection"
+        },
+        {
+          "file": "test_replies.py",
+          "line": 903,
+          "column": 14,
+          "rule": "ISC004",
+          "message": "Unparenthesized implicit string concatenation in collection"
+        },
+        {
+          "file": "test_replies.py",
+          "line": 906,
+          "column": 14,
+          "rule": "ISC004",
+          "message": "Unparenthesized implicit string concatenation in collection"
+        },
+        {
+          "file": "test_replies.py",
+          "line": 908,
+          "column": 14,
+          "rule": "ISC004",
+          "message": "Unparenthesized implicit string concatenation in collection"
+        },
+        {
+          "file": "test_replies.py",
+          "line": 910,
+          "column": 14,
+          "rule": "ISC004",
+          "message": "Unparenthesized implicit string concatenation in collection"
+        },
+        {
+          "file": "test_replies.py",
+          "line": 919,
+          "column": 14,
           "rule": "ISC004",
           "message": "Unparenthesized implicit string concatenation in collection"
         },
@@ -5004,77 +5089,77 @@
         },
         {
           "file": "test_sending.py",
-          "line": 95,
+          "line": 96,
           "column": 68,
           "rule": "B023",
           "message": "Function definition does not bind loop variable `asked`"
-        },
-        {
-          "file": "test_sending.py",
-          "line": 95,
-          "column": 97,
-          "rule": "B023",
-          "message": "Function definition does not bind loop variable `answers`"
         },
         {
           "file": "test_sending.py",
           "line": 96,
-          "column": 74,
-          "rule": "B023",
-          "message": "Function definition does not bind loop variable `asked`"
-        },
-        {
-          "file": "test_sending.py",
-          "line": 118,
-          "column": 68,
-          "rule": "B023",
-          "message": "Function definition does not bind loop variable `asked`"
-        },
-        {
-          "file": "test_sending.py",
-          "line": 118,
           "column": 97,
           "rule": "B023",
           "message": "Function definition does not bind loop variable `answers`"
         },
         {
           "file": "test_sending.py",
-          "line": 119,
+          "line": 97,
           "column": 74,
           "rule": "B023",
           "message": "Function definition does not bind loop variable `asked`"
         },
         {
           "file": "test_sending.py",
-          "line": 264,
+          "line": 119,
+          "column": 68,
+          "rule": "B023",
+          "message": "Function definition does not bind loop variable `asked`"
+        },
+        {
+          "file": "test_sending.py",
+          "line": 119,
+          "column": 97,
+          "rule": "B023",
+          "message": "Function definition does not bind loop variable `answers`"
+        },
+        {
+          "file": "test_sending.py",
+          "line": 120,
+          "column": 74,
+          "rule": "B023",
+          "message": "Function definition does not bind loop variable `asked`"
+        },
+        {
+          "file": "test_sending.py",
+          "line": 265,
           "column": 9,
           "rule": "I001",
           "message": "Import block is un-sorted or un-formatted"
         },
         {
           "file": "test_sending.py",
-          "line": 287,
+          "line": 288,
           "column": 9,
           "rule": "I001",
           "message": "Import block is un-sorted or un-formatted"
         },
         {
           "file": "test_sending.py",
-          "line": 301,
+          "line": 302,
           "column": 79,
           "rule": "UP012",
           "message": "Unnecessary call to `encode` as UTF-8"
         },
         {
           "file": "test_sending.py",
-          "line": 305,
+          "line": 306,
           "column": 9,
           "rule": "SIM117",
           "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements"
         },
         {
           "file": "test_sending.py",
-          "line": 324,
+          "line": 325,
           "column": 9,
           "rule": "SIM117",
           "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements"
@@ -5091,12 +5176,12 @@
     {
       "repo": "microsoft/FreeHand",
       "url": "https://github.com/microsoft/FreeHand",
-      "issue_count": 563,
-      "files_affected": 178,
+      "issue_count": 571,
+      "files_affected": 181,
       "rules": {
-        "I001": 168,
-        "RUF059": 126,
-        "PLW1510": 57,
+        "I001": 170,
+        "RUF059": 128,
+        "PLW1510": 61,
         "RUF100": 26,
         "FURB167": 26,
         "UP035": 21,
@@ -5238,112 +5323,105 @@
         },
         {
           "file": "acp_mcp.py",
-          "line": 38,
+          "line": 39,
           "column": 13,
           "rule": "TRY004",
           "message": "Prefer `TypeError` exception for invalid type"
         },
         {
           "file": "acp_mcp.py",
-          "line": 48,
+          "line": 49,
           "column": 13,
           "rule": "TRY004",
           "message": "Prefer `TypeError` exception for invalid type"
         },
         {
           "file": "acp_mcp.py",
-          "line": 89,
+          "line": 90,
           "column": 13,
           "rule": "TRY004",
           "message": "Prefer `TypeError` exception for invalid type"
         },
         {
           "file": "acp_mcp.py",
-          "line": 108,
+          "line": 109,
           "column": 13,
           "rule": "TRY004",
           "message": "Prefer `TypeError` exception for invalid type"
         },
         {
           "file": "acp_mcp.py",
-          "line": 132,
+          "line": 133,
           "column": 9,
           "rule": "PYI034",
           "message": "`__enter__` methods in classes like `Remote` usually return `self` at runtime"
         },
         {
           "file": "acp_mcp.py",
-          "line": 135,
+          "line": 136,
           "column": 30,
           "rule": "PYI036",
           "message": "Star-args in `__exit__` should be annotated with `object`"
         },
         {
           "file": "acp_mcp.py",
-          "line": 268,
+          "line": 269,
           "column": 20,
           "rule": "UP041",
           "message": "Replace aliased errors with `TimeoutError`"
         },
         {
           "file": "acp_mcp.py",
-          "line": 289,
+          "line": 290,
           "column": 24,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "acp_mcp.py",
-          "line": 322,
+          "line": 323,
           "column": 20,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "acp_mcp.py",
-          "line": 331,
+          "line": 332,
           "column": 12,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "cli.py",
-          "line": 116,
+          "line": 117,
           "column": 13,
           "rule": "ISC004",
           "message": "Unparenthesized implicit string concatenation in collection"
         },
         {
           "file": "cli.py",
-          "line": 345,
+          "line": 346,
           "column": 32,
           "rule": "UP031",
           "message": "Use format specifiers instead of percent format"
         },
         {
           "file": "cli.py",
-          "line": 734,
-          "column": 9,
-          "rule": "I001",
-          "message": "Import block is un-sorted or un-formatted"
-        },
-        {
-          "file": "cli.py",
-          "line": 756,
+          "line": 758,
           "column": 5,
           "rule": "I001",
           "message": "Import block is un-sorted or un-formatted"
         },
         {
           "file": "cli.py",
-          "line": 1031,
+          "line": 1033,
           "column": 15,
           "rule": "PLW1510",
           "message": "`subprocess.run` without explicit `check` argument"
         },
         {
           "file": "cli.py",
-          "line": 1144,
+          "line": 1153,
           "column": 17,
           "rule": "PLW1510",
           "message": "`subprocess.run` without explicit `check` argument"
@@ -5431,6 +5509,13 @@
           "column": 22,
           "rule": "PIE810",
           "message": "Call `startswith` once with a `tuple`"
+        },
+        {
+          "file": "gitflow.py",
+          "line": 3,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
         },
         {
           "file": "hooks.py",
@@ -5595,21 +5680,21 @@
         },
         {
           "file": "mcp.py",
-          "line": 476,
+          "line": 477,
           "column": 9,
           "rule": "PYI034",
           "message": "`__enter__` methods in classes like `PersistentClient` usually return `self` at runtime"
         },
         {
           "file": "mcp.py",
-          "line": 476,
+          "line": 477,
           "column": 28,
           "rule": "UP037",
           "message": "Remove quotes from type annotation"
         },
         {
           "file": "mcp.py",
-          "line": 480,
+          "line": 481,
           "column": 30,
           "rule": "PYI036",
           "message": "Star-args in `__exit__` should be annotated with `object`"
@@ -5700,133 +5785,133 @@
         },
         {
           "file": "agent.py",
-          "line": 373,
+          "line": 380,
           "column": 79,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.I`"
         },
         {
           "file": "agent.py",
-          "line": 568,
+          "line": 575,
           "column": 110,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.I`"
         },
         {
           "file": "agent.py",
-          "line": 570,
+          "line": 577,
           "column": 48,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.I`"
         },
         {
           "file": "agent.py",
-          "line": 582,
+          "line": 589,
           "column": 106,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.I`"
         },
         {
           "file": "agent.py",
-          "line": 640,
+          "line": 647,
           "column": 54,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.I`"
         },
         {
           "file": "agent.py",
-          "line": 640,
+          "line": 647,
           "column": 61,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.S`"
         },
         {
           "file": "agent.py",
-          "line": 784,
+          "line": 795,
           "column": 13,
           "rule": "S110",
           "message": "`try`-`except`-`pass` detected, consider logging the exception"
         },
         {
           "file": "agent.py",
-          "line": 799,
+          "line": 810,
           "column": 13,
           "rule": "S110",
           "message": "`try`-`except`-`pass` detected, consider logging the exception"
         },
         {
           "file": "agent.py",
-          "line": 815,
+          "line": 826,
           "column": 13,
           "rule": "S110",
           "message": "`try`-`except`-`pass` detected, consider logging the exception"
         },
         {
           "file": "agent.py",
-          "line": 823,
+          "line": 834,
           "column": 17,
           "rule": "S110",
           "message": "`try`-`except`-`pass` detected, consider logging the exception"
         },
         {
           "file": "agent.py",
-          "line": 905,
+          "line": 916,
           "column": 17,
           "rule": "TRY004",
           "message": "Prefer `TypeError` exception for invalid type"
         },
         {
           "file": "agent.py",
-          "line": 1341,
+          "line": 1353,
           "column": 21,
           "rule": "SIM102",
           "message": "Use a single `if` statement instead of nested `if` statements"
         },
         {
           "file": "agent.py",
-          "line": 1570,
+          "line": 1596,
           "column": 13,
           "rule": "S110",
           "message": "`try`-`except`-`pass` detected, consider logging the exception"
         },
         {
           "file": "agent.py",
-          "line": 1582,
+          "line": 1608,
           "column": 16,
           "rule": "FURB188",
           "message": "Prefer `str.removeprefix()` over conditionally replacing with slice."
         },
         {
           "file": "agent.py",
-          "line": 1759,
+          "line": 1855,
           "column": 98,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.I`"
         },
         {
           "file": "agent.py",
-          "line": 1782,
+          "line": 1878,
           "column": 97,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.I`"
         },
         {
           "file": "agent.py",
-          "line": 1797,
+          "line": 1893,
           "column": 114,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.I`"
         },
         {
           "file": "agent.py",
-          "line": 1812,
+          "line": 1908,
           "column": 35,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.I`"
         },
         {
           "file": "agent.py",
-          "line": 1921,
+          "line": 2017,
           "column": 13,
           "rule": "S110",
           "message": "`try`-`except`-`pass` detected, consider logging the exception"
@@ -5917,105 +6002,105 @@
         },
         {
           "file": "providers.py",
-          "line": 40,
+          "line": 41,
           "column": 1,
           "rule": "UP035",
           "message": "Import from `collections.abc` instead: `Callable`, `Iterator`"
         },
         {
           "file": "providers.py",
-          "line": 43,
+          "line": 44,
           "column": 5,
           "rule": "I001",
           "message": "Import block is un-sorted or un-formatted"
         },
         {
           "file": "providers.py",
-          "line": 46,
+          "line": 47,
           "column": 27,
           "rule": "RUF100",
           "message": "Unused `noqa` directive (non-enabled: `E402`)"
         },
         {
           "file": "providers.py",
-          "line": 47,
+          "line": 48,
           "column": 24,
           "rule": "RUF100",
           "message": "Unused `noqa` directive (non-enabled: `E402`)"
         },
         {
           "file": "providers.py",
-          "line": 48,
+          "line": 49,
           "column": 46,
           "rule": "RUF100",
           "message": "Unused `noqa` directive (non-enabled: `E402`)"
         },
         {
           "file": "providers.py",
-          "line": 93,
+          "line": 94,
           "column": 17,
           "rule": "FURB188",
           "message": "Prefer `str.removeprefix()` over conditionally replacing with slice."
         },
         {
           "file": "providers.py",
-          "line": 539,
+          "line": 540,
           "column": 9,
           "rule": "PYI034",
           "message": "`__enter__` methods in classes like `_SocketTracker` usually return `self` at runtime"
         },
         {
           "file": "providers.py",
-          "line": 545,
+          "line": 546,
           "column": 28,
           "rule": "PYI036",
           "message": "Star-args in `__exit__` should be annotated with `object`"
         },
         {
           "file": "providers.py",
-          "line": 612,
+          "line": 613,
           "column": 9,
           "rule": "PYI034",
           "message": "`__enter__` methods in classes like `_StallWatch` usually return `self` at runtime"
         },
         {
           "file": "providers.py",
-          "line": 615,
+          "line": 616,
           "column": 31,
           "rule": "PYI036",
           "message": "The first argument in `__exit__` should be annotated with `object` or `type[BaseException] | None`"
         },
         {
           "file": "providers.py",
-          "line": 615,
+          "line": 616,
           "column": 41,
           "rule": "PYI036",
           "message": "The second argument in `__exit__` should be annotated with `object` or `BaseException | None`"
         },
         {
           "file": "providers.py",
-          "line": 615,
+          "line": 616,
           "column": 51,
           "rule": "PYI036",
           "message": "The third argument in `__exit__` should be annotated with `object` or `types.TracebackType | None`"
         },
         {
           "file": "providers.py",
-          "line": 698,
+          "line": 699,
           "column": 9,
           "rule": "SIM117",
           "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements"
         },
         {
           "file": "providers.py",
-          "line": 724,
+          "line": 725,
           "column": 39,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.I`"
         },
         {
           "file": "providers.py",
-          "line": 1557,
+          "line": 1559,
           "column": 13,
           "rule": "S110",
           "message": "`try`-`except`-`pass` detected, consider logging the exception"
@@ -6078,63 +6163,63 @@
         },
         {
           "file": "session.py",
-          "line": 213,
+          "line": 214,
           "column": 62,
           "rule": "FURB188",
           "message": "Prefer `str.removesuffix()` over conditionally replacing with slice."
         },
         {
           "file": "session.py",
-          "line": 839,
+          "line": 840,
           "column": 65,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.I`"
         },
         {
           "file": "session.py",
-          "line": 854,
+          "line": 855,
           "column": 12,
           "rule": "ISC004",
           "message": "Unparenthesized implicit string concatenation in collection"
         },
         {
           "file": "session.py",
-          "line": 944,
+          "line": 945,
           "column": 15,
           "rule": "PLW1510",
           "message": "`subprocess.run` without explicit `check` argument"
         },
         {
           "file": "snapshots.py",
-          "line": 158,
+          "line": 160,
           "column": 23,
           "rule": "PLW1510",
           "message": "`subprocess.run` without explicit `check` argument"
         },
         {
           "file": "snapshots.py",
-          "line": 202,
+          "line": 204,
           "column": 19,
           "rule": "PLW1510",
           "message": "`subprocess.run` without explicit `check` argument"
         },
         {
           "file": "snapshots.py",
-          "line": 215,
+          "line": 217,
           "column": 20,
           "rule": "PLW1510",
           "message": "`subprocess.run` without explicit `check` argument"
         },
         {
           "file": "snapshots.py",
-          "line": 365,
+          "line": 367,
           "column": 15,
           "rule": "PLW1510",
           "message": "`subprocess.run` without explicit `check` argument"
         },
         {
           "file": "snapshots.py",
-          "line": 388,
+          "line": 390,
           "column": 23,
           "rule": "PLW1510",
           "message": "`subprocess.run` without explicit `check` argument"
@@ -6379,6 +6464,13 @@
         },
         {
           "file": "workbench.py",
+          "line": 2,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
+        },
+        {
+          "file": "workbench.py",
           "line": 79,
           "column": 18,
           "rule": "PLW1510",
@@ -6386,7 +6478,14 @@
         },
         {
           "file": "workbench.py",
-          "line": 362,
+          "line": 106,
+          "column": 15,
+          "rule": "PLW1510",
+          "message": "`subprocess.run` without explicit `check` argument"
+        },
+        {
+          "file": "workbench.py",
+          "line": 444,
           "column": 13,
           "rule": "I001",
           "message": "Import block is un-sorted or un-formatted"
@@ -6523,6 +6622,20 @@
           "column": 1,
           "rule": "I001",
           "message": "Import block is un-sorted or un-formatted"
+        },
+        {
+          "file": "test_cache_keepalive.py",
+          "line": 3,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
+        },
+        {
+          "file": "test_cache_keepalive.py",
+          "line": 181,
+          "column": 10,
+          "rule": "RUF059",
+          "message": "Unpacked variable `h` is never used"
         },
         {
           "file": "test_calltrace.py",
@@ -6971,6 +7084,34 @@
           "column": 5,
           "rule": "I001",
           "message": "Import block is un-sorted or un-formatted"
+        },
+        {
+          "file": "test_local_action_boundaries.py",
+          "line": 51,
+          "column": 13,
+          "rule": "PLW1510",
+          "message": "`subprocess.run` without explicit `check` argument"
+        },
+        {
+          "file": "test_local_action_boundaries.py",
+          "line": 56,
+          "column": 11,
+          "rule": "PLW1510",
+          "message": "`subprocess.run` without explicit `check` argument"
+        },
+        {
+          "file": "test_local_action_boundaries.py",
+          "line": 119,
+          "column": 5,
+          "rule": "PLW1510",
+          "message": "`subprocess.run` without explicit `check` argument"
+        },
+        {
+          "file": "test_local_action_boundaries.py",
+          "line": 163,
+          "column": 10,
+          "rule": "RUF059",
+          "message": "Unpacked variable `remote` is never used"
         },
         {
           "file": "test_mcp.py",
@@ -9077,36 +9218,38 @@
     {
       "repo": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "issue_count": 597,
-      "files_affected": 128,
+      "issue_count": 866,
+      "files_affected": 174,
       "rules": {
-        "C408": 164,
-        "RUF059": 82,
-        "BLE001": 78,
-        "I001": 59,
-        "FURB167": 37,
-        "UP035": 31,
+        "C408": 242,
+        "RUF059": 179,
+        "I001": 91,
+        "BLE001": 88,
+        "FURB167": 54,
+        "UP035": 33,
+        "RUF100": 21,
         "S110": 17,
-        "RUF100": 15,
-        "PLR0402": 15,
-        "PLW1510": 14,
-        "TRY004": 11,
+        "PLR0402": 17,
+        "PLW1510": 16,
+        "TRY004": 14,
         "UP037": 9,
+        "SIM117": 9,
+        "PIE807": 9,
+        "SIM102": 8,
         "RUF022": 8,
-        "PIE807": 8,
-        "RUF012": 5,
-        "SIM102": 4,
+        "RUF012": 8,
+        "ISC004": 6,
         "PYI041": 4,
+        "FLY002": 4,
         "ASYNC221": 3,
-        "UP041": 3,
         "PYI036": 3,
-        "SIM117": 3,
         "RUF015": 3,
-        "FLY002": 3,
         "EXE001": 2,
         "PERF402": 2,
+        "PYI034": 2,
         "RUF046": 2,
         "UP012": 2,
+        "SIM201": 1,
         "SIM113": 1,
         "UP017": 1,
         "SIM115": 1,
@@ -9114,9 +9257,8 @@
         "UP007": 1,
         "PIE810": 1,
         "S112": 1,
-        "PYI034": 1,
-        "FURB192": 1,
-        "ISC004": 1
+        "RUF007": 1,
+        "FURB192": 1
       },
       "issues": [
         {
@@ -9155,6 +9297,118 @@
           "message": "Unused `noqa` directive (non-enabled: `E402`)"
         },
         {
+          "file": "bench_report.py",
+          "line": 22,
+          "column": 51,
+          "rule": "RUF100",
+          "message": "Unused `noqa` directive (non-enabled: `E402`)"
+        },
+        {
+          "file": "bench_report.py",
+          "line": 227,
+          "column": 65,
+          "rule": "RUF100",
+          "message": "Unused `noqa` directive (non-enabled: `E731`)"
+        },
+        {
+          "file": "bench_report.py",
+          "line": 236,
+          "column": 9,
+          "rule": "ISC004",
+          "message": "Unparenthesized implicit string concatenation in collection"
+        },
+        {
+          "file": "bench_report.py",
+          "line": 246,
+          "column": 9,
+          "rule": "ISC004",
+          "message": "Unparenthesized implicit string concatenation in collection"
+        },
+        {
+          "file": "bench_report.py",
+          "line": 253,
+          "column": 9,
+          "rule": "ISC004",
+          "message": "Unparenthesized implicit string concatenation in collection"
+        },
+        {
+          "file": "bench_report.py",
+          "line": 259,
+          "column": 9,
+          "rule": "ISC004",
+          "message": "Unparenthesized implicit string concatenation in collection"
+        },
+        {
+          "file": "bench_report.py",
+          "line": 263,
+          "column": 9,
+          "rule": "ISC004",
+          "message": "Unparenthesized implicit string concatenation in collection"
+        },
+        {
+          "file": "bench_speed.py",
+          "line": 195,
+          "column": 20,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "bench_speed.py",
+          "line": 237,
+          "column": 73,
+          "rule": "RUF100",
+          "message": "Unused `noqa` directive (non-enabled: `E731`)"
+        },
+        {
+          "file": "bench_speed.py",
+          "line": 421,
+          "column": 28,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "bench_speed.py",
+          "line": 546,
+          "column": 42,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "bench_speed.py",
+          "line": 549,
+          "column": 42,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "bench_speed.py",
+          "line": 604,
+          "column": 5,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
+        },
+        {
+          "file": "bench_speed.py",
+          "line": 650,
+          "column": 81,
+          "rule": "RUF100",
+          "message": "Unused `noqa` directive (non-enabled: `E731`)"
+        },
+        {
+          "file": "bench_speed.py",
+          "line": 732,
+          "column": 20,
+          "rule": "PLW1510",
+          "message": "`subprocess.run` without explicit `check` argument"
+        },
+        {
+          "file": "bench_speed.py",
+          "line": 777,
+          "column": 8,
+          "rule": "SIM201",
+          "message": "Use `args.endpoint != \"vad\"` instead of `not args.endpoint == \"vad\"`"
+        },
+        {
           "file": "fill_cask.py",
           "line": 1,
           "column": 1,
@@ -9177,28 +9431,28 @@
         },
         {
           "file": "dmg_brain.py",
-          "line": 316,
+          "line": 392,
           "column": 53,
           "rule": "RUF100",
           "message": "Unused `noqa` directive (non-enabled: `S202`)"
         },
         {
           "file": "dmg_brain.py",
-          "line": 318,
+          "line": 394,
           "column": 30,
           "rule": "PLW1510",
           "message": "`subprocess.run` without explicit `check` argument"
         },
         {
           "file": "dmg_brain.py",
-          "line": 353,
+          "line": 429,
           "column": 15,
           "rule": "PLW1510",
           "message": "`subprocess.run` without explicit `check` argument"
         },
         {
           "file": "dmg_brain.py",
-          "line": 535,
+          "line": 613,
           "column": 11,
           "rule": "PLW1510",
           "message": "`subprocess.run` without explicit `check` argument"
@@ -9268,22 +9522,71 @@
         },
         {
           "file": "executor.py",
-          "line": 61,
+          "line": 65,
           "column": 16,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "executor.py",
-          "line": 141,
+          "line": 145,
           "column": 13,
           "rule": "S110",
           "message": "`try`-`except`-`pass` detected, consider logging the exception"
         },
         {
           "file": "executor.py",
-          "line": 141,
+          "line": 145,
           "column": 20,
+          "rule": "BLE001",
+          "message": "Do not catch blind exception: `Exception`"
+        },
+        {
+          "file": "focus.py",
+          "line": 27,
+          "column": 1,
+          "rule": "UP035",
+          "message": "Import from `collections.abc` instead: `Callable`"
+        },
+        {
+          "file": "focus.py",
+          "line": 40,
+          "column": 57,
+          "rule": "FURB167",
+          "message": "Use of regular expression alias `re.M`"
+        },
+        {
+          "file": "focus.py",
+          "line": 70,
+          "column": 16,
+          "rule": "BLE001",
+          "message": "Do not catch blind exception: `Exception`"
+        },
+        {
+          "file": "focus.py",
+          "line": 80,
+          "column": 16,
+          "rule": "BLE001",
+          "message": "Do not catch blind exception: `Exception`"
+        },
+        {
+          "file": "focus.py",
+          "line": 86,
+          "column": 16,
+          "rule": "BLE001",
+          "message": "Do not catch blind exception: `Exception`"
+        },
+        {
+          "file": "focus.py",
+          "line": 95,
+          "column": 16,
+          "rule": "BLE001",
+          "message": "Do not catch blind exception: `Exception`"
+        },
+        {
+          "file": "focus.py",
+          "line": 111,
+          "column": 16,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
@@ -9296,42 +9599,42 @@
         },
         {
           "file": "interrupt.py",
-          "line": 44,
+          "line": 45,
           "column": 9,
           "rule": "SIM102",
           "message": "Use a single `if` statement instead of nested `if` statements"
         },
         {
           "file": "interrupt.py",
-          "line": 64,
+          "line": 67,
           "column": 20,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "interrupt.py",
-          "line": 75,
+          "line": 78,
           "column": 16,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "interrupt.py",
-          "line": 106,
+          "line": 109,
           "column": 17,
           "rule": "S110",
           "message": "`try`-`except`-`pass` detected, consider logging the exception"
         },
         {
           "file": "interrupt.py",
-          "line": 106,
+          "line": 109,
           "column": 24,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "interrupt.py",
-          "line": 125,
+          "line": 128,
           "column": 24,
           "rule": "UP037",
           "message": "Remove quotes from type annotation"
@@ -9372,15 +9675,29 @@
           "message": "Remove quotes from type annotation"
         },
         {
+          "file": "early.py",
+          "line": 64,
+          "column": 12,
+          "rule": "BLE001",
+          "message": "Do not catch blind exception: `Exception`"
+        },
+        {
+          "file": "early.py",
+          "line": 176,
+          "column": 16,
+          "rule": "BLE001",
+          "message": "Do not catch blind exception: `Exception`"
+        },
+        {
           "file": "local_speech.py",
-          "line": 27,
+          "line": 28,
           "column": 1,
           "rule": "UP035",
           "message": "Import from `collections.abc` instead: `Callable`, `Iterable`"
         },
         {
           "file": "sources.py",
-          "line": 10,
+          "line": 11,
           "column": 1,
           "rule": "UP035",
           "message": "Import from `collections.abc` instead: `AsyncIterator`"
@@ -9394,56 +9711,56 @@
         },
         {
           "file": "voice.py",
-          "line": 102,
+          "line": 106,
           "column": 16,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "voice.py",
-          "line": 127,
+          "line": 132,
           "column": 20,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "voice.py",
-          "line": 193,
+          "line": 224,
           "column": 16,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "bench_live.py",
-          "line": 235,
+          "line": 236,
           "column": 9,
           "rule": "ASYNC221",
           "message": "Async functions should not run processes with blocking methods"
         },
         {
           "file": "bench_live.py",
-          "line": 237,
+          "line": 238,
           "column": 9,
           "rule": "ASYNC221",
           "message": "Async functions should not run processes with blocking methods"
         },
         {
           "file": "bench_live.py",
-          "line": 306,
+          "line": 310,
           "column": 13,
           "rule": "SIM113",
           "message": "Use `enumerate()` for index variable `seq` in `for` loop"
         },
         {
           "file": "bench_live.py",
-          "line": 664,
+          "line": 669,
           "column": 24,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "bench_live.py",
-          "line": 683,
+          "line": 688,
           "column": 9,
           "rule": "ASYNC221",
           "message": "Async functions should not run processes with blocking methods"
@@ -9464,140 +9781,140 @@
         },
         {
           "file": "loop.py",
-          "line": 17,
+          "line": 18,
           "column": 1,
           "rule": "UP035",
           "message": "Import from `collections.abc` instead: `Callable`"
         },
         {
           "file": "loop.py",
-          "line": 49,
+          "line": 57,
           "column": 68,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.I`"
         },
         {
           "file": "loop.py",
-          "line": 329,
+          "line": 529,
           "column": 16,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "loop.py",
-          "line": 339,
+          "line": 542,
           "column": 16,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "loop.py",
-          "line": 360,
+          "line": 563,
           "column": 16,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "loop.py",
-          "line": 621,
+          "line": 904,
           "column": 9,
           "rule": "S110",
           "message": "`try`-`except`-`pass` detected, consider logging the exception"
         },
         {
           "file": "loop.py",
-          "line": 621,
+          "line": 904,
           "column": 16,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `BaseException`"
         },
         {
           "file": "loop.py",
-          "line": 627,
+          "line": 911,
           "column": 13,
           "rule": "S110",
           "message": "`try`-`except`-`pass` detected, consider logging the exception"
         },
         {
           "file": "loop.py",
-          "line": 627,
+          "line": 911,
           "column": 20,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `BaseException`"
         },
         {
           "file": "loop.py",
-          "line": 982,
+          "line": 1552,
           "column": 16,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "loop.py",
-          "line": 990,
+          "line": 1560,
           "column": 20,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "loop.py",
-          "line": 1040,
+          "line": 1635,
           "column": 17,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "loop.py",
-          "line": 1200,
+          "line": 1823,
           "column": 17,
           "rule": "S110",
           "message": "`try`-`except`-`pass` detected, consider logging the exception"
         },
         {
           "file": "loop.py",
-          "line": 1200,
+          "line": 1823,
           "column": 24,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "loop.py",
-          "line": 1476,
+          "line": 2225,
           "column": 20,
           "rule": "RUF059",
           "message": "Unpacked variable `stopped` is never used"
         },
         {
           "file": "loop.py",
-          "line": 1477,
+          "line": 2226,
           "column": 20,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "prompt.py",
-          "line": 15,
+          "line": 16,
           "column": 5,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.I`"
         },
         {
           "file": "prompt.py",
-          "line": 343,
+          "line": 364,
           "column": 9,
           "rule": "PERF402",
           "message": "Use `list` or `list.copy` to create a copy of a list"
         },
         {
           "file": "backends.py",
-          "line": 148,
+          "line": 153,
           "column": 16,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "backends.py",
-          "line": 153,
+          "line": 158,
           "column": 16,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
@@ -9646,210 +9963,224 @@
         },
         {
           "file": "catalog.py",
-          "line": 195,
+          "line": 212,
           "column": 11,
           "rule": "SIM115",
           "message": "Use a context manager for opening files"
         },
         {
           "file": "cli.py",
-          "line": 113,
+          "line": 116,
           "column": 12,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "cli.py",
-          "line": 127,
+          "line": 130,
           "column": 12,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "cli.py",
-          "line": 146,
+          "line": 149,
           "column": 12,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "cli.py",
-          "line": 157,
+          "line": 160,
           "column": 12,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "cli.py",
-          "line": 197,
+          "line": 200,
           "column": 12,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "cli.py",
-          "line": 219,
+          "line": 222,
           "column": 12,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "cli.py",
-          "line": 250,
+          "line": 253,
           "column": 20,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "cli.py",
-          "line": 304,
+          "line": 307,
           "column": 16,
           "rule": "PLW1510",
           "message": "`subprocess.run` without explicit `check` argument"
         },
         {
           "file": "cli.py",
-          "line": 597,
+          "line": 626,
           "column": 12,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "cli.py",
-          "line": 714,
+          "line": 760,
           "column": 12,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "cli.py",
-          "line": 834,
+          "line": 884,
           "column": 20,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "cli.py",
-          "line": 946,
+          "line": 948,
+          "column": 5,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
+        },
+        {
+          "file": "cli.py",
+          "line": 1013,
           "column": 16,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "cli.py",
-          "line": 1047,
+          "line": 1077,
+          "column": 20,
+          "rule": "BLE001",
+          "message": "Do not catch blind exception: `Exception`"
+        },
+        {
+          "file": "cli.py",
+          "line": 1124,
           "column": 13,
           "rule": "PERF402",
           "message": "Use `list` or `list.copy` to create a copy of a list"
         },
         {
           "file": "cli.py",
-          "line": 1103,
+          "line": 1180,
           "column": 12,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "cli.py",
-          "line": 1116,
+          "line": 1193,
           "column": 48,
           "rule": "RUF100",
           "message": "Unused `noqa` directive (non-enabled: `E731`)"
         },
         {
           "file": "cli.py",
-          "line": 1309,
+          "line": 1397,
           "column": 12,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "cli.py",
-          "line": 1320,
+          "line": 1408,
           "column": 5,
           "rule": "I001",
           "message": "Import block is un-sorted or un-formatted"
         },
         {
           "file": "commands.py",
-          "line": 110,
+          "line": 118,
           "column": 45,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.S`"
         },
         {
           "file": "commands.py",
-          "line": 135,
+          "line": 143,
           "column": 13,
           "rule": "FURB188",
           "message": "Prefer `str.removeprefix()` over conditionally replacing with slice."
         },
         {
           "file": "commands.py",
-          "line": 168,
+          "line": 176,
           "column": 26,
           "rule": "UP037",
           "message": "Remove quotes from type annotation"
         },
         {
           "file": "commands.py",
-          "line": 172,
+          "line": 180,
           "column": 23,
           "rule": "UP037",
           "message": "Remove quotes from type annotation"
         },
         {
           "file": "commands.py",
-          "line": 180,
+          "line": 188,
           "column": 27,
           "rule": "UP037",
           "message": "Remove quotes from type annotation"
         },
         {
           "file": "commands.py",
-          "line": 212,
+          "line": 220,
           "column": 10,
           "rule": "UP007",
           "message": "Use `X | Y` for type annotations"
         },
         {
           "file": "commands.py",
-          "line": 359,
+          "line": 367,
           "column": 8,
           "rule": "PIE810",
           "message": "Call `startswith` once with a `tuple`"
         },
         {
           "file": "commands.py",
-          "line": 395,
+          "line": 403,
           "column": 62,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.S`"
         },
         {
           "file": "config.py",
-          "line": 335,
+          "line": 384,
           "column": 9,
           "rule": "TRY004",
           "message": "Prefer `TypeError` exception for invalid type"
         },
         {
           "file": "__init__.py",
-          "line": 21,
+          "line": 23,
           "column": 11,
           "rule": "RUF022",
           "message": "`__all__` is not sorted"
         },
         {
           "file": "base.py",
-          "line": 16,
+          "line": 17,
           "column": 1,
           "rule": "UP035",
           "message": "Import from `collections.abc` instead: `Sequence`"
         },
         {
           "file": "base.py",
-          "line": 20,
+          "line": 21,
           "column": 11,
           "rule": "RUF022",
           "message": "`__all__` is not sorted"
@@ -9860,6 +10191,20 @@
           "column": 1,
           "rule": "UP035",
           "message": "Import from `collections.abc` instead: `Sequence`"
+        },
+        {
+          "file": "jev.py",
+          "line": 37,
+          "column": 9,
+          "rule": "TRY004",
+          "message": "Prefer `TypeError` exception for invalid type"
+        },
+        {
+          "file": "jev.py",
+          "line": 41,
+          "column": 13,
+          "rule": "TRY004",
+          "message": "Prefer `TypeError` exception for invalid type"
         },
         {
           "file": "local.py",
@@ -9947,85 +10292,50 @@
         },
         {
           "file": "elements.py",
-          "line": 147,
+          "line": 164,
           "column": 13,
           "rule": "TRY004",
           "message": "Prefer `TypeError` exception for invalid type"
         },
         {
           "file": "instant.py",
-          "line": 24,
+          "line": 29,
           "column": 1,
           "rule": "I001",
           "message": "Import block is un-sorted or un-formatted"
         },
         {
           "file": "instant.py",
-          "line": 44,
+          "line": 51,
           "column": 110,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.I`"
         },
         {
           "file": "instant.py",
-          "line": 46,
+          "line": 53,
           "column": 63,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.I`"
         },
         {
           "file": "instant.py",
-          "line": 48,
+          "line": 55,
           "column": 102,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.I`"
         },
         {
           "file": "instant.py",
-          "line": 51,
-          "column": 5,
-          "rule": "FURB167",
-          "message": "Use of regular expression alias `re.I`"
-        },
-        {
-          "file": "instant.py",
           "line": 58,
-          "column": 5,
-          "rule": "FURB167",
-          "message": "Use of regular expression alias `re.I`"
-        },
-        {
-          "file": "instant.py",
-          "line": 60,
-          "column": 47,
+          "column": 48,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.I`"
         },
         {
           "file": "instant.py",
           "line": 61,
-          "column": 113,
-          "rule": "FURB167",
-          "message": "Use of regular expression alias `re.I`"
-        },
-        {
-          "file": "instant.py",
-          "line": 62,
-          "column": 89,
-          "rule": "FURB167",
-          "message": "Use of regular expression alias `re.I`"
-        },
-        {
-          "file": "instant.py",
-          "line": 63,
-          "column": 42,
-          "rule": "FURB167",
-          "message": "Use of regular expression alias `re.I`"
-        },
-        {
-          "file": "instant.py",
-          "line": 64,
-          "column": 88,
+          "column": 5,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.I`"
         },
@@ -10038,43 +10348,106 @@
         },
         {
           "file": "instant.py",
-          "line": 92,
-          "column": 51,
+          "line": 70,
+          "column": 47,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.I`"
         },
         {
           "file": "instant.py",
-          "line": 143,
+          "line": 71,
+          "column": 113,
+          "rule": "FURB167",
+          "message": "Use of regular expression alias `re.I`"
+        },
+        {
+          "file": "instant.py",
+          "line": 72,
+          "column": 89,
+          "rule": "FURB167",
+          "message": "Use of regular expression alias `re.I`"
+        },
+        {
+          "file": "instant.py",
+          "line": 73,
+          "column": 42,
+          "rule": "FURB167",
+          "message": "Use of regular expression alias `re.I`"
+        },
+        {
+          "file": "instant.py",
+          "line": 74,
+          "column": 88,
+          "rule": "FURB167",
+          "message": "Use of regular expression alias `re.I`"
+        },
+        {
+          "file": "instant.py",
+          "line": 93,
+          "column": 113,
+          "rule": "FURB167",
+          "message": "Use of regular expression alias `re.I`"
+        },
+        {
+          "file": "instant.py",
+          "line": 157,
+          "column": 5,
+          "rule": "FURB167",
+          "message": "Use of regular expression alias `re.I`"
+        },
+        {
+          "file": "instant.py",
+          "line": 211,
+          "column": 60,
+          "rule": "FURB167",
+          "message": "Use of regular expression alias `re.I`"
+        },
+        {
+          "file": "instant.py",
+          "line": 214,
+          "column": 9,
+          "rule": "SIM102",
+          "message": "Use a single `if` statement instead of nested `if` statements"
+        },
+        {
+          "file": "instant.py",
+          "line": 224,
+          "column": 54,
+          "rule": "FURB167",
+          "message": "Use of regular expression alias `re.S`"
+        },
+        {
+          "file": "instant.py",
+          "line": 255,
           "column": 56,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.I`"
         },
         {
           "file": "instant.py",
-          "line": 144,
-          "column": 65,
+          "line": 256,
+          "column": 64,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.I`"
         },
         {
           "file": "instant.py",
-          "line": 145,
+          "line": 257,
+          "column": 53,
+          "rule": "FURB167",
+          "message": "Use of regular expression alias `re.I`"
+        },
+        {
+          "file": "instant.py",
+          "line": 317,
           "column": 54,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.I`"
         },
         {
           "file": "instant.py",
-          "line": 205,
-          "column": 54,
-          "rule": "FURB167",
-          "message": "Use of regular expression alias `re.I`"
-        },
-        {
-          "file": "instant.py",
-          "line": 206,
-          "column": 60,
+          "line": 318,
+          "column": 59,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.I`"
         },
@@ -10087,35 +10460,35 @@
         },
         {
           "file": "agent.py",
-          "line": 340,
+          "line": 376,
           "column": 13,
           "rule": "S112",
           "message": "`try`-`except`-`continue` detected, consider logging the exception"
         },
         {
           "file": "agent.py",
-          "line": 340,
+          "line": 376,
           "column": 20,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "agent.py",
-          "line": 373,
+          "line": 409,
           "column": 20,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "agent.py",
-          "line": 455,
+          "line": 503,
           "column": 16,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "agent.py",
-          "line": 470,
+          "line": 522,
           "column": 16,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
@@ -10206,14 +10579,14 @@
         },
         {
           "file": "openai.py",
-          "line": 230,
+          "line": 236,
           "column": 13,
           "rule": "S110",
           "message": "`try`-`except`-`pass` detected, consider logging the exception"
         },
         {
           "file": "openai.py",
-          "line": 230,
+          "line": 236,
           "column": 20,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
@@ -10227,14 +10600,14 @@
         },
         {
           "file": "resolve.py",
-          "line": 305,
+          "line": 308,
           "column": 16,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "resolve.py",
-          "line": 359,
+          "line": 363,
           "column": 20,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
@@ -10245,6 +10618,13 @@
           "column": 1,
           "rule": "I001",
           "message": "Import block is un-sorted or un-formatted"
+        },
+        {
+          "file": "open_links.py",
+          "line": 10,
+          "column": 81,
+          "rule": "FURB167",
+          "message": "Use of regular expression alias `re.I`"
         },
         {
           "file": "__init__.py",
@@ -10262,87 +10642,80 @@
         },
         {
           "file": "dexter.py",
-          "line": 126,
+          "line": 127,
           "column": 9,
           "rule": "S110",
           "message": "`try`-`except`-`pass` detected, consider logging the exception"
         },
         {
           "file": "dexter.py",
-          "line": 126,
+          "line": 127,
           "column": 16,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "dexter.py",
-          "line": 271,
+          "line": 274,
           "column": 16,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "dexter.py",
-          "line": 275,
+          "line": 278,
           "column": 16,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "dexter.py",
-          "line": 283,
+          "line": 286,
           "column": 16,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "dexter.py",
-          "line": 288,
+          "line": 291,
           "column": 13,
           "rule": "S110",
           "message": "`try`-`except`-`pass` detected, consider logging the exception"
         },
         {
           "file": "dexter.py",
-          "line": 288,
+          "line": 291,
           "column": 20,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "dexter.py",
-          "line": 325,
+          "line": 328,
           "column": 13,
           "rule": "S110",
           "message": "`try`-`except`-`pass` detected, consider logging the exception"
         },
         {
           "file": "dexter.py",
-          "line": 325,
+          "line": 328,
           "column": 20,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "dexter.py",
-          "line": 361,
+          "line": 364,
           "column": 24,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "dexter.py",
-          "line": 442,
+          "line": 445,
           "column": 28,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
-        },
-        {
-          "file": "dexter.py",
-          "line": 472,
-          "column": 20,
-          "rule": "UP041",
-          "message": "Replace aliased errors with `TimeoutError`"
         },
         {
           "file": "__init__.py",
@@ -10367,17 +10740,24 @@
         },
         {
           "file": "base.py",
-          "line": 23,
+          "line": 28,
           "column": 1,
           "rule": "UP035",
           "message": "Import from `collections.abc` instead: `AsyncIterator`, `Sequence`"
         },
         {
           "file": "base.py",
-          "line": 27,
+          "line": 32,
           "column": 11,
           "rule": "RUF022",
           "message": "`__all__` is not sorted"
+        },
+        {
+          "file": "base.py",
+          "line": 52,
+          "column": 9,
+          "rule": "PYI034",
+          "message": "`__new__` methods in classes like `Delta` usually return `self` at runtime"
         },
         {
           "file": "chatgpt.py",
@@ -10399,20 +10779,6 @@
           "column": 33,
           "rule": "UP037",
           "message": "Remove quotes from type annotation"
-        },
-        {
-          "file": "chatgpt.py",
-          "line": 507,
-          "column": 20,
-          "rule": "UP041",
-          "message": "Replace aliased errors with `TimeoutError`"
-        },
-        {
-          "file": "chatgpt.py",
-          "line": 588,
-          "column": 16,
-          "rule": "UP041",
-          "message": "Replace aliased errors with `TimeoutError`"
         },
         {
           "file": "deepseek.py",
@@ -10521,84 +10887,91 @@
         },
         {
           "file": "gemini_live.py",
-          "line": 307,
+          "line": 319,
           "column": 13,
           "rule": "S110",
           "message": "`try`-`except`-`pass` detected, consider logging the exception"
         },
         {
           "file": "gemini_live.py",
-          "line": 307,
+          "line": 319,
           "column": 20,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "gemini_live.py",
-          "line": 372,
+          "line": 361,
+          "column": 13,
+          "rule": "SIM102",
+          "message": "Use a single `if` statement instead of nested `if` statements"
+        },
+        {
+          "file": "gemini_live.py",
+          "line": 385,
           "column": 13,
           "rule": "S110",
           "message": "`try`-`except`-`pass` detected, consider logging the exception"
         },
         {
           "file": "gemini_live.py",
-          "line": 372,
+          "line": 385,
           "column": 20,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "gemini_live.py",
-          "line": 378,
+          "line": 391,
           "column": 16,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "gemini_live.py",
-          "line": 465,
+          "line": 478,
           "column": 13,
           "rule": "S110",
           "message": "`try`-`except`-`pass` detected, consider logging the exception"
         },
         {
           "file": "gemini_live.py",
-          "line": 465,
+          "line": 478,
           "column": 20,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "gemini_live.py",
-          "line": 516,
+          "line": 529,
           "column": 21,
           "rule": "S110",
           "message": "`try`-`except`-`pass` detected, consider logging the exception"
         },
         {
           "file": "gemini_live.py",
-          "line": 516,
+          "line": 529,
           "column": 28,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `BaseException`"
         },
         {
           "file": "gemini_live.py",
-          "line": 545,
+          "line": 558,
           "column": 17,
           "rule": "SIM102",
           "message": "Use a single `if` statement instead of nested `if` statements"
         },
         {
           "file": "gemini_live.py",
-          "line": 729,
+          "line": 745,
           "column": 17,
           "rule": "S110",
           "message": "`try`-`except`-`pass` detected, consider logging the exception"
         },
         {
           "file": "gemini_live.py",
-          "line": 729,
+          "line": 745,
           "column": 24,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `BaseException`"
@@ -10612,7 +10985,7 @@
         },
         {
           "file": "openai_responses.py",
-          "line": 53,
+          "line": 54,
           "column": 9,
           "rule": "SIM117",
           "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements"
@@ -10654,24 +11027,52 @@
         },
         {
           "file": "redact.py",
-          "line": 69,
-          "column": 98,
-          "rule": "FURB167",
-          "message": "Use of regular expression alias `re.I`"
-        },
-        {
-          "file": "redact.py",
-          "line": 75,
+          "line": 76,
           "column": 13,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.I`"
         },
         {
           "file": "redact.py",
-          "line": 119,
+          "line": 85,
+          "column": 13,
+          "rule": "FURB167",
+          "message": "Use of regular expression alias `re.I`"
+        },
+        {
+          "file": "redact.py",
+          "line": 96,
+          "column": 13,
+          "rule": "FURB167",
+          "message": "Use of regular expression alias `re.I`"
+        },
+        {
+          "file": "redact.py",
+          "line": 142,
           "column": 12,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
+        },
+        {
+          "file": "redact.py",
+          "line": 187,
+          "column": 55,
+          "rule": "FURB167",
+          "message": "Use of regular expression alias `re.I`"
+        },
+        {
+          "file": "redact.py",
+          "line": 193,
+          "column": 5,
+          "rule": "FURB167",
+          "message": "Use of regular expression alias `re.I`"
+        },
+        {
+          "file": "redact.py",
+          "line": 217,
+          "column": 39,
+          "rule": "RUF007",
+          "message": "Prefer `itertools.pairwise()` over `zip()` when iterating over successive pairs"
         },
         {
           "file": "__init__.py",
@@ -10681,78 +11082,113 @@
           "message": "`__all__` is not sorted"
         },
         {
+          "file": "acting.py",
+          "line": 22,
+          "column": 1,
+          "rule": "UP035",
+          "message": "Import from `collections.abc` instead: `Iterator`"
+        },
+        {
           "file": "gate.py",
-          "line": 59,
+          "line": 62,
           "column": 1,
           "rule": "UP035",
           "message": "Import from `collections.abc` instead: `Awaitable`, `Callable`, `Iterable`, `Sequence`"
         },
         {
           "file": "gate.py",
-          "line": 123,
+          "line": 190,
           "column": 5,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.I`"
         },
         {
           "file": "gate.py",
-          "line": 123,
+          "line": 190,
           "column": 12,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.M`"
         },
         {
           "file": "gate.py",
-          "line": 141,
+          "line": 275,
           "column": 5,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.I`"
         },
         {
           "file": "gate.py",
-          "line": 141,
+          "line": 275,
           "column": 12,
           "rule": "FURB167",
           "message": "Use of regular expression alias `re.X`"
         },
         {
           "file": "gate.py",
-          "line": 616,
+          "line": 320,
+          "column": 5,
+          "rule": "FURB167",
+          "message": "Use of regular expression alias `re.I`"
+        },
+        {
+          "file": "gate.py",
+          "line": 320,
+          "column": 12,
+          "rule": "FURB167",
+          "message": "Use of regular expression alias `re.X`"
+        },
+        {
+          "file": "gate.py",
+          "line": 331,
+          "column": 5,
+          "rule": "FURB167",
+          "message": "Use of regular expression alias `re.I`"
+        },
+        {
+          "file": "gate.py",
+          "line": 999,
           "column": 20,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "gate.py",
-          "line": 733,
+          "line": 1162,
+          "column": 9,
+          "rule": "SIM102",
+          "message": "Use a single `if` statement instead of nested `if` statements"
+        },
+        {
+          "file": "gate.py",
+          "line": 1183,
           "column": 24,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "gate.py",
-          "line": 754,
+          "line": 1208,
           "column": 12,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "__init__.py",
-          "line": 57,
+          "line": 119,
           "column": 17,
           "rule": "TRY004",
           "message": "Prefer `TypeError` exception for invalid type"
         },
         {
           "file": "__init__.py",
-          "line": 60,
+          "line": 122,
           "column": 17,
           "rule": "TRY004",
           "message": "Prefer `TypeError` exception for invalid type"
         },
         {
           "file": "__init__.py",
-          "line": 109,
+          "line": 183,
           "column": 16,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
@@ -10766,59 +11202,66 @@
         },
         {
           "file": "dispatch.py",
-          "line": 21,
+          "line": 25,
           "column": 16,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "dispatch.py",
-          "line": 25,
+          "line": 29,
           "column": 12,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "dispatch.py",
-          "line": 46,
+          "line": 50,
           "column": 12,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "dispatch.py",
-          "line": 48,
+          "line": 52,
           "column": 12,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "dispatch.py",
-          "line": 205,
+          "line": 259,
           "column": 16,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "dispatch.py",
-          "line": 225,
+          "line": 279,
           "column": 31,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "dispatch.py",
-          "line": 239,
+          "line": 297,
           "column": 17,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "dispatch.py",
-          "line": 471,
+          "line": 577,
           "column": 16,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "routines.py",
+          "line": 89,
+          "column": 9,
+          "rule": "SIM102",
+          "message": "Use a single `if` statement instead of nested `if` statements"
         },
         {
           "file": "session.py",
@@ -10829,120 +11272,162 @@
         },
         {
           "file": "session.py",
-          "line": 255,
+          "line": 346,
           "column": 21,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "session.py",
-          "line": 312,
+          "line": 404,
           "column": 13,
           "rule": "TRY004",
           "message": "Prefer `TypeError` exception for invalid type"
         },
         {
           "file": "session.py",
-          "line": 457,
+          "line": 466,
           "column": 16,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "session.py",
-          "line": 468,
-          "column": 13,
-          "rule": "TRY004",
-          "message": "Prefer `TypeError` exception for invalid type"
-        },
-        {
-          "file": "session.py",
-          "line": 510,
-          "column": 21,
-          "rule": "TRY004",
-          "message": "Prefer `TypeError` exception for invalid type"
-        },
-        {
-          "file": "session.py",
-          "line": 605,
-          "column": 16,
-          "rule": "C408",
-          "message": "Unnecessary `dict()` call (rewrite as a literal)"
-        },
-        {
-          "file": "session.py",
-          "line": 643,
+          "line": 560,
           "column": 20,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "session.py",
-          "line": 816,
+          "line": 617,
           "column": 16,
           "rule": "BLE001",
           "message": "Do not catch blind exception: `Exception`"
         },
         {
           "file": "session.py",
-          "line": 832,
-          "column": 22,
-          "rule": "RUF012",
-          "message": "Mutable default value for class attribute"
-        },
-        {
-          "file": "session.py",
-          "line": 899,
-          "column": 16,
-          "rule": "BLE001",
-          "message": "Do not catch blind exception: `Exception`"
-        },
-        {
-          "file": "session.py",
-          "line": 933,
-          "column": 24,
-          "rule": "BLE001",
-          "message": "Do not catch blind exception: `Exception`"
-        },
-        {
-          "file": "session.py",
-          "line": 941,
-          "column": 16,
-          "rule": "BLE001",
-          "message": "Do not catch blind exception: `Exception`"
-        },
-        {
-          "file": "session.py",
-          "line": 989,
-          "column": 16,
-          "rule": "BLE001",
-          "message": "Do not catch blind exception: `Exception`"
-        },
-        {
-          "file": "session.py",
-          "line": 1027,
+          "line": 628,
           "column": 13,
           "rule": "TRY004",
           "message": "Prefer `TypeError` exception for invalid type"
         },
         {
           "file": "session.py",
-          "line": 1119,
+          "line": 687,
+          "column": 21,
+          "rule": "TRY004",
+          "message": "Prefer `TypeError` exception for invalid type"
+        },
+        {
+          "file": "session.py",
+          "line": 794,
+          "column": 16,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "session.py",
+          "line": 851,
+          "column": 20,
+          "rule": "BLE001",
+          "message": "Do not catch blind exception: `Exception`"
+        },
+        {
+          "file": "session.py",
+          "line": 1101,
+          "column": 16,
+          "rule": "BLE001",
+          "message": "Do not catch blind exception: `Exception`"
+        },
+        {
+          "file": "session.py",
+          "line": 1117,
+          "column": 22,
+          "rule": "RUF012",
+          "message": "Mutable default value for class attribute"
+        },
+        {
+          "file": "session.py",
+          "line": 1201,
+          "column": 16,
+          "rule": "BLE001",
+          "message": "Do not catch blind exception: `Exception`"
+        },
+        {
+          "file": "session.py",
+          "line": 1266,
+          "column": 24,
+          "rule": "BLE001",
+          "message": "Do not catch blind exception: `Exception`"
+        },
+        {
+          "file": "session.py",
+          "line": 1274,
+          "column": 16,
+          "rule": "BLE001",
+          "message": "Do not catch blind exception: `Exception`"
+        },
+        {
+          "file": "session.py",
+          "line": 1324,
+          "column": 16,
+          "rule": "BLE001",
+          "message": "Do not catch blind exception: `Exception`"
+        },
+        {
+          "file": "session.py",
+          "line": 1385,
+          "column": 13,
+          "rule": "TRY004",
+          "message": "Prefer `TypeError` exception for invalid type"
+        },
+        {
+          "file": "session.py",
+          "line": 1502,
           "column": 24,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "session.py",
-          "line": 1134,
+          "line": 1522,
           "column": 24,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "session.py",
-          "line": 1137,
+          "line": 1525,
           "column": 24,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "routines.py",
+          "line": 3,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
+        },
+        {
+          "file": "routines.py",
+          "line": 61,
+          "column": 34,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "routines.py",
+          "line": 71,
+          "column": 13,
+          "rule": "TRY004",
+          "message": "Prefer `TypeError` exception for invalid type"
+        },
+        {
+          "file": "routines.py",
+          "line": 116,
+          "column": 16,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
@@ -10983,24 +11468,80 @@
         },
         {
           "file": "brain_host.py",
-          "line": 40,
+          "line": 41,
+          "column": 12,
+          "rule": "PLR0402",
+          "message": "Use `from freefall.act import keys` in lieu of alias"
+        },
+        {
+          "file": "brain_host.py",
+          "line": 48,
           "column": 12,
           "rule": "PLR0402",
           "message": "Use `from freefall.act import keys` in lieu of alias"
         },
         {
           "file": "codex_stub.py",
-          "line": 110,
+          "line": 115,
           "column": 64,
           "rule": "FURB192",
           "message": "Prefer `min` over `sorted()` to compute the minimum value in a sequence"
         },
         {
           "file": "test_act.py",
-          "line": 35,
+          "line": 1,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
+        },
+        {
+          "file": "test_act.py",
+          "line": 44,
           "column": 5,
           "rule": "I001",
           "message": "Import block is un-sorted or un-formatted"
+        },
+        {
+          "file": "test_acting_lock.py",
+          "line": 5,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
+        },
+        {
+          "file": "test_acting_lock.py",
+          "line": 33,
+          "column": 5,
+          "rule": "SIM117",
+          "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements"
+        },
+        {
+          "file": "test_acting_lock.py",
+          "line": 51,
+          "column": 9,
+          "rule": "SIM117",
+          "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements"
+        },
+        {
+          "file": "test_acting_lock.py",
+          "line": 70,
+          "column": 5,
+          "rule": "SIM117",
+          "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements"
+        },
+        {
+          "file": "test_acting_lock.py",
+          "line": 107,
+          "column": 5,
+          "rule": "SIM117",
+          "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements"
+        },
+        {
+          "file": "test_acting_lock.py",
+          "line": 150,
+          "column": 5,
+          "rule": "SIM117",
+          "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements"
         },
         {
           "file": "test_app_notes.py",
@@ -11039,7 +11580,7 @@
         },
         {
           "file": "test_audio_cli.py",
-          "line": 34,
+          "line": 35,
           "column": 11,
           "rule": "RUF015",
           "message": "Prefer `next(e for e in events if e.kind == \"end\")` over single element slice"
@@ -11053,28 +11594,49 @@
         },
         {
           "file": "test_background_recovery.py",
-          "line": 49,
+          "line": 52,
           "column": 57,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_background_recovery.py",
-          "line": 327,
+          "line": 366,
           "column": 45,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_background_recovery.py",
-          "line": 333,
+          "line": 372,
           "column": 22,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
+          "file": "test_background_recovery.py",
+          "line": 392,
+          "column": 26,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_background_recovery.py",
+          "line": 422,
+          "column": 18,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_background_recovery.py",
+          "line": 436,
+          "column": 26,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
           "file": "test_bench_client.py",
-          "line": 13,
+          "line": 14,
           "column": 21,
           "rule": "RUF012",
           "message": "Mutable default value for class attribute"
@@ -11101,190 +11663,225 @@
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
+          "file": "test_bench_speed.py",
+          "line": 4,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
+        },
+        {
+          "file": "test_bench_speed.py",
+          "line": 42,
+          "column": 12,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_bench_speed.py",
+          "line": 93,
+          "column": 9,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_bench_speed.py",
+          "line": 104,
+          "column": 9,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
           "file": "test_brain.py",
-          "line": 53,
+          "line": 70,
           "column": 12,
           "rule": "RUF059",
           "message": "Unpacked variable `provider` is never used"
         },
         {
           "file": "test_brain.py",
-          "line": 62,
+          "line": 79,
           "column": 12,
           "rule": "RUF059",
           "message": "Unpacked variable `provider` is never used"
         },
         {
           "file": "test_brain.py",
-          "line": 81,
+          "line": 98,
           "column": 22,
           "rule": "RUF059",
           "message": "Unpacked variable `backend` is never used"
         },
         {
           "file": "test_brain.py",
-          "line": 95,
+          "line": 112,
           "column": 22,
           "rule": "RUF059",
           "message": "Unpacked variable `backend` is never used"
         },
         {
           "file": "test_brain.py",
-          "line": 99,
+          "line": 116,
           "column": 13,
           "rule": "RUF015",
           "message": "Prefer `next(...)` over single element slice"
         },
         {
           "file": "test_brain.py",
-          "line": 105,
+          "line": 122,
           "column": 12,
           "rule": "RUF059",
           "message": "Unpacked variable `provider` is never used"
         },
         {
           "file": "test_brain.py",
-          "line": 114,
+          "line": 131,
           "column": 12,
           "rule": "RUF059",
           "message": "Unpacked variable `provider` is never used"
         },
         {
           "file": "test_brain.py",
-          "line": 114,
-          "column": 22,
-          "rule": "RUF059",
-          "message": "Unpacked variable `backend` is never used"
-        },
-        {
-          "file": "test_brain.py",
-          "line": 130,
+          "line": 152,
           "column": 12,
           "rule": "RUF059",
           "message": "Unpacked variable `provider` is never used"
         },
         {
           "file": "test_brain.py",
-          "line": 130,
+          "line": 152,
           "column": 22,
           "rule": "RUF059",
           "message": "Unpacked variable `backend` is never used"
         },
         {
           "file": "test_brain.py",
-          "line": 139,
+          "line": 161,
           "column": 22,
           "rule": "RUF059",
           "message": "Unpacked variable `backend` is never used"
         },
         {
           "file": "test_brain.py",
-          "line": 145,
+          "line": 167,
           "column": 12,
           "rule": "RUF059",
           "message": "Unpacked variable `provider` is never used"
         },
         {
           "file": "test_brain.py",
-          "line": 145,
+          "line": 167,
           "column": 22,
           "rule": "RUF059",
           "message": "Unpacked variable `backend` is never used"
         },
         {
           "file": "test_brain.py",
-          "line": 153,
+          "line": 175,
           "column": 22,
           "rule": "RUF059",
           "message": "Unpacked variable `backend` is never used"
         },
         {
           "file": "test_brain.py",
-          "line": 182,
+          "line": 204,
           "column": 12,
           "rule": "RUF059",
           "message": "Unpacked variable `provider` is never used"
         },
         {
           "file": "test_brain.py",
-          "line": 192,
+          "line": 215,
           "column": 16,
           "rule": "RUF059",
           "message": "Unpacked variable `provider` is never used"
         },
         {
           "file": "test_brain.py",
-          "line": 192,
+          "line": 215,
           "column": 26,
           "rule": "RUF059",
           "message": "Unpacked variable `backend` is never used"
         },
         {
           "file": "test_brain.py",
-          "line": 192,
+          "line": 215,
           "column": 35,
           "rule": "RUF059",
           "message": "Unpacked variable `decider` is never used"
         },
         {
           "file": "test_brain.py",
-          "line": 227,
+          "line": 250,
           "column": 22,
           "rule": "RUF059",
           "message": "Unpacked variable `backend` is never used"
         },
         {
           "file": "test_brain.py",
-          "line": 279,
+          "line": 303,
           "column": 22,
           "rule": "RUF059",
           "message": "Unpacked variable `backend` is never used"
         },
         {
           "file": "test_brain.py",
-          "line": 289,
+          "line": 313,
           "column": 16,
           "rule": "RUF059",
           "message": "Unpacked variable `provider` is never used"
         },
         {
           "file": "test_brain.py",
-          "line": 298,
+          "line": 322,
           "column": 12,
           "rule": "RUF059",
           "message": "Unpacked variable `provider` is never used"
         },
         {
           "file": "test_brain.py",
-          "line": 348,
+          "line": 372,
           "column": 12,
           "rule": "RUF059",
           "message": "Unpacked variable `provider` is never used"
         },
         {
           "file": "test_brain.py",
-          "line": 383,
+          "line": 407,
           "column": 12,
           "rule": "RUF059",
           "message": "Unpacked variable `provider` is never used"
         },
         {
           "file": "test_brain.py",
-          "line": 383,
+          "line": 407,
           "column": 22,
           "rule": "RUF059",
           "message": "Unpacked variable `backend` is never used"
         },
         {
           "file": "test_brain.py",
-          "line": 423,
+          "line": 447,
           "column": 12,
           "rule": "RUF059",
           "message": "Unpacked variable `provider` is never used"
         },
         {
           "file": "test_brain.py",
-          "line": 423,
+          "line": 447,
+          "column": 22,
+          "rule": "RUF059",
+          "message": "Unpacked variable `backend` is never used"
+        },
+        {
+          "file": "test_brain.py",
+          "line": 469,
+          "column": 25,
+          "rule": "RUF059",
+          "message": "Unpacked variable `decider` is never used"
+        },
+        {
+          "file": "test_brain.py",
+          "line": 487,
           "column": 22,
           "rule": "RUF059",
           "message": "Unpacked variable `backend` is never used"
@@ -11319,17 +11916,486 @@
         },
         {
           "file": "test_chatgpt_provider.py",
-          "line": 670,
+          "line": 748,
           "column": 30,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_chatgpt_provider.py",
-          "line": 707,
+          "line": 785,
           "column": 50,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 11,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 94,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `gate` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 125,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sink` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 125,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `ks` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 133,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sink` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 133,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `ks` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 155,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `ks` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 155,
+          "column": 22,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sent_front` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 163,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sink` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 163,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `ks` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 174,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `ks` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 174,
+          "column": 22,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sent_front` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 183,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sink` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 183,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `ks` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 197,
+          "column": 22,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sent_front` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 213,
+          "column": 22,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sent_front` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 238,
+          "column": 22,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sent_front` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 263,
+          "column": 22,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sent_front` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 290,
+          "column": 24,
+          "rule": "RUF012",
+          "message": "Mutable default value for class attribute"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 299,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `ks` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 299,
+          "column": 22,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sent_front` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 312,
+          "column": 20,
+          "rule": "RUF012",
+          "message": "Mutable default value for class attribute"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 353,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `ks` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 353,
+          "column": 22,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sent_front` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 364,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `ks` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 364,
+          "column": 22,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sent_front` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 378,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `ks` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 378,
+          "column": 22,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sent_front` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 391,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sink` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 391,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `ks` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 401,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `ks` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 401,
+          "column": 22,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sent_front` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 414,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sink` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 414,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `ks` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 414,
+          "column": 22,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sent_front` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 444,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `gate` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 460,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `gate` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 460,
+          "column": 24,
+          "rule": "RUF059",
+          "message": "Unpacked variable `ks` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 536,
+          "column": 22,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sent_front` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 536,
+          "column": 41,
+          "rule": "RUF059",
+          "message": "Unpacked variable `clock` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 547,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `ks` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 560,
+          "column": 24,
+          "rule": "RUF012",
+          "message": "Mutable default value for class attribute"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 583,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sink` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 583,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `ks` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 594,
+          "column": 22,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sent_front` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 605,
+          "column": 22,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sent_front` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 616,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sink` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 616,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `ks` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 625,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sink` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 625,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `ks` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 636,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sink` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 636,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `ks` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 659,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `ks` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 659,
+          "column": 22,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sent_front` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 676,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `ks` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 676,
+          "column": 22,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sent_front` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 693,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sink` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 693,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `ks` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 703,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `ks` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 703,
+          "column": 22,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sent_front` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 718,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `ks` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 718,
+          "column": 22,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sent_front` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 730,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `gate` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 730,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sink` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 730,
+          "column": 24,
+          "rule": "RUF059",
+          "message": "Unpacked variable `ks` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 878,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sink` is never used"
+        },
+        {
+          "file": "test_cli_refocus.py",
+          "line": 878,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `ks` is never used"
         },
         {
           "file": "test_cli_stops_on_refusal.py",
@@ -11340,35 +12406,42 @@
         },
         {
           "file": "test_cli_stops_on_refusal.py",
-          "line": 121,
+          "line": 95,
           "column": 12,
           "rule": "RUF059",
           "message": "Unpacked variable `provider` is never used"
         },
         {
           "file": "test_cli_stops_on_refusal.py",
-          "line": 168,
+          "line": 247,
           "column": 12,
           "rule": "RUF059",
           "message": "Unpacked variable `provider` is never used"
         },
         {
           "file": "test_cli_stops_on_refusal.py",
-          "line": 180,
+          "line": 294,
           "column": 12,
           "rule": "RUF059",
           "message": "Unpacked variable `provider` is never used"
         },
         {
           "file": "test_cli_stops_on_refusal.py",
-          "line": 195,
+          "line": 306,
           "column": 12,
           "rule": "RUF059",
           "message": "Unpacked variable `provider` is never used"
         },
         {
           "file": "test_cli_stops_on_refusal.py",
-          "line": 212,
+          "line": 321,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `provider` is never used"
+        },
+        {
+          "file": "test_cli_stops_on_refusal.py",
+          "line": 338,
           "column": 12,
           "rule": "RUF059",
           "message": "Unpacked variable `provider` is never used"
@@ -11431,14 +12504,14 @@
         },
         {
           "file": "test_coordinates.py",
-          "line": 189,
+          "line": 214,
           "column": 5,
           "rule": "I001",
           "message": "Import block is un-sorted or un-formatted"
         },
         {
           "file": "test_coordinates.py",
-          "line": 230,
+          "line": 255,
           "column": 5,
           "rule": "RUF059",
           "message": "Unpacked variable `brain` is never used"
@@ -11473,57 +12546,50 @@
         },
         {
           "file": "test_draw.py",
-          "line": 301,
+          "line": 302,
           "column": 22,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_draw.py",
-          "line": 325,
+          "line": 326,
           "column": 13,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_draw.py",
-          "line": 334,
+          "line": 335,
           "column": 13,
           "rule": "ISC004",
           "message": "Unparenthesized implicit string concatenation in collection"
         },
         {
           "file": "test_draw.py",
-          "line": 368,
+          "line": 369,
           "column": 76,
           "rule": "RUF059",
           "message": "Unpacked variable `s` is never used"
         },
         {
           "file": "test_draw.py",
-          "line": 385,
+          "line": 386,
           "column": 48,
           "rule": "RUF059",
           "message": "Unpacked variable `s` is never used"
         },
         {
           "file": "test_draw.py",
-          "line": 402,
+          "line": 403,
           "column": 48,
           "rule": "RUF059",
           "message": "Unpacked variable `s` is never used"
         },
         {
           "file": "test_draw.py",
-          "line": 412,
+          "line": 413,
           "column": 30,
-          "rule": "C408",
-          "message": "Unnecessary `dict()` call (rewrite as a literal)"
-        },
-        {
-          "file": "test_draw.py",
-          "line": 441,
-          "column": 9,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
@@ -11550,10 +12616,80 @@
         },
         {
           "file": "test_draw.py",
-          "line": 449,
+          "line": 445,
+          "column": 9,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_draw.py",
+          "line": 450,
           "column": 44,
           "rule": "RUF059",
           "message": "Unpacked variable `ws` is never used"
+        },
+        {
+          "file": "test_drive_draw_and_turns.py",
+          "line": 9,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
+        },
+        {
+          "file": "test_drive_signature_and_stroke_limit.py",
+          "line": 11,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
+        },
+        {
+          "file": "test_drive_signature_and_stroke_limit.py",
+          "line": 171,
+          "column": 15,
+          "rule": "RUF059",
+          "message": "Unpacked variable `backend` is never used"
+        },
+        {
+          "file": "test_early_stt.py",
+          "line": 4,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
+        },
+        {
+          "file": "test_early_stt.py",
+          "line": 100,
+          "column": 49,
+          "rule": "RUF100",
+          "message": "Unused `noqa` directive (non-enabled: `E731`)"
+        },
+        {
+          "file": "test_early_stt.py",
+          "line": 115,
+          "column": 49,
+          "rule": "RUF100",
+          "message": "Unused `noqa` directive (non-enabled: `E731`)"
+        },
+        {
+          "file": "test_egress_allowlist.py",
+          "line": 16,
+          "column": 12,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_element_text.py",
+          "line": 37,
+          "column": 15,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_element_text.py",
+          "line": 39,
+          "column": 34,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_elements.py",
@@ -11564,140 +12700,140 @@
         },
         {
           "file": "test_elements.py",
-          "line": 29,
+          "line": 38,
           "column": 9,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_elements.py",
-          "line": 30,
+          "line": 39,
           "column": 10,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_elements.py",
-          "line": 31,
+          "line": 40,
           "column": 8,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_elements.py",
-          "line": 32,
+          "line": 41,
           "column": 10,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_elements.py",
-          "line": 36,
+          "line": 45,
           "column": 12,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_elements.py",
-          "line": 51,
+          "line": 60,
           "column": 23,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_elements.py",
-          "line": 105,
+          "line": 114,
           "column": 11,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_elements.py",
-          "line": 159,
+          "line": 168,
           "column": 19,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_elements.py",
-          "line": 161,
+          "line": 170,
           "column": 19,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_elements.py",
-          "line": 229,
+          "line": 244,
           "column": 22,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_elements.py",
-          "line": 253,
+          "line": 268,
           "column": 69,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_elements.py",
-          "line": 271,
+          "line": 286,
           "column": 68,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_elements.py",
-          "line": 272,
+          "line": 287,
           "column": 69,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_elements.py",
-          "line": 309,
+          "line": 324,
           "column": 51,
           "rule": "RUF059",
           "message": "Unpacked variable `s` is never used"
         },
         {
           "file": "test_elements.py",
-          "line": 317,
+          "line": 334,
           "column": 69,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_elements.py",
-          "line": 331,
+          "line": 348,
           "column": 51,
           "rule": "RUF059",
           "message": "Unpacked variable `s` is never used"
         },
         {
           "file": "test_elements.py",
-          "line": 338,
+          "line": 355,
           "column": 58,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_elements.py",
-          "line": 342,
+          "line": 359,
           "column": 65,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_elements.py",
-          "line": 380,
+          "line": 397,
           "column": 65,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_elements.py",
-          "line": 389,
+          "line": 406,
           "column": 39,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
@@ -11711,28 +12847,28 @@
         },
         {
           "file": "test_firstrun.py",
-          "line": 240,
+          "line": 243,
           "column": 30,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_firstrun.py",
-          "line": 262,
+          "line": 265,
           "column": 78,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_firstrun.py",
-          "line": 273,
+          "line": 276,
           "column": 12,
           "rule": "RUF059",
           "message": "Unpacked variable `said` is never used"
         },
         {
           "file": "test_firstrun.py",
-          "line": 336,
+          "line": 346,
           "column": 12,
           "rule": "PLR0402",
           "message": "Use `from freefall import server` in lieu of alias"
@@ -11969,6 +13105,34 @@
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
+          "file": "test_gate_parity_fixture.py",
+          "line": 134,
+          "column": 70,
+          "rule": "FURB167",
+          "message": "Use of regular expression alias `re.S`"
+        },
+        {
+          "file": "test_gate_parity_fixture.py",
+          "line": 156,
+          "column": 36,
+          "rule": "FURB167",
+          "message": "Use of regular expression alias `re.I`"
+        },
+        {
+          "file": "test_gate_preview.py",
+          "line": 63,
+          "column": 33,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_gate_quit_close.py",
+          "line": 6,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
+        },
+        {
           "file": "test_gate_round3.py",
           "line": 18,
           "column": 1,
@@ -12067,6 +13231,13 @@
           "message": "Unpacked variable `ran` is never used"
         },
         {
+          "file": "test_gate_self_launch.py",
+          "line": 12,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
+        },
+        {
           "file": "test_gemini_providers.py",
           "line": 6,
           "column": 1,
@@ -12082,10 +13253,17 @@
         },
         {
           "file": "test_gemini_providers.py",
-          "line": 739,
+          "line": 776,
           "column": 19,
           "rule": "UP012",
           "message": "Unnecessary UTF-8 `encoding` argument to `encode`"
+        },
+        {
+          "file": "test_gemini_providers.py",
+          "line": 869,
+          "column": 9,
+          "rule": "SIM117",
+          "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements"
         },
         {
           "file": "test_guide.py",
@@ -12096,56 +13274,56 @@
         },
         {
           "file": "test_guide.py",
-          "line": 227,
+          "line": 235,
           "column": 30,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_guide.py",
-          "line": 292,
+          "line": 300,
           "column": 69,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_guide.py",
-          "line": 297,
+          "line": 305,
           "column": 86,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_guide.py",
-          "line": 308,
+          "line": 316,
           "column": 69,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_guide.py",
-          "line": 340,
+          "line": 348,
           "column": 45,
           "rule": "RUF059",
           "message": "Unpacked variable `ws` is never used"
         },
         {
           "file": "test_guide.py",
-          "line": 354,
+          "line": 362,
           "column": 114,
           "rule": "RUF059",
           "message": "Unpacked variable `ws` is never used"
         },
         {
           "file": "test_guide.py",
-          "line": 368,
+          "line": 376,
           "column": 89,
           "rule": "RUF059",
           "message": "Unpacked variable `ws` is never used"
         },
         {
           "file": "test_guide.py",
-          "line": 376,
+          "line": 384,
           "column": 5,
           "rule": "I001",
           "message": "Import block is un-sorted or un-formatted"
@@ -12170,6 +13348,20 @@
           "column": 1,
           "rule": "I001",
           "message": "Import block is un-sorted or un-formatted"
+        },
+        {
+          "file": "test_inspect_never_aborts.py",
+          "line": 16,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
+        },
+        {
+          "file": "test_inspect_never_aborts.py",
+          "line": 49,
+          "column": 37,
+          "rule": "RUF059",
+          "message": "Unpacked variable `s` is never used"
         },
         {
           "file": "test_install_script.py",
@@ -12376,164 +13568,262 @@
         },
         {
           "file": "test_instant.py",
-          "line": 51,
-          "column": 44,
-          "rule": "C408",
-          "message": "Unnecessary `dict()` call (rewrite as a literal)"
-        },
-        {
-          "file": "test_instant.py",
-          "line": 52,
-          "column": 35,
-          "rule": "C408",
-          "message": "Unnecessary `dict()` call (rewrite as a literal)"
-        },
-        {
-          "file": "test_instant.py",
           "line": 53,
-          "column": 28,
+          "column": 35,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_instant.py",
           "line": 54,
-          "column": 35,
+          "column": 39,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_instant.py",
           "line": 55,
-          "column": 36,
+          "column": 44,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_instant.py",
           "line": 56,
-          "column": 39,
+          "column": 35,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_instant.py",
           "line": 57,
-          "column": 39,
+          "column": 28,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_instant.py",
           "line": 58,
-          "column": 38,
+          "column": 35,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_instant.py",
           "line": 59,
-          "column": 45,
+          "column": 36,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_instant.py",
           "line": 60,
-          "column": 33,
+          "column": 39,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_instant.py",
           "line": 61,
-          "column": 47,
+          "column": 39,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_instant.py",
-          "line": 62,
-          "column": 42,
+          "line": 65,
+          "column": 36,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_instant.py",
-          "line": 63,
+          "line": 66,
+          "column": 35,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_instant.py",
+          "line": 67,
+          "column": 46,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_instant.py",
+          "line": 68,
           "column": 37,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_instant.py",
-          "line": 186,
+          "line": 69,
+          "column": 42,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_instant.py",
+          "line": 70,
+          "column": 39,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_instant.py",
+          "line": 71,
+          "column": 38,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_instant.py",
+          "line": 72,
+          "column": 45,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_instant.py",
+          "line": 73,
+          "column": 33,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_instant.py",
+          "line": 74,
+          "column": 37,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_instant.py",
+          "line": 75,
+          "column": 33,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_instant.py",
+          "line": 76,
+          "column": 34,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_instant.py",
+          "line": 77,
+          "column": 38,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_instant.py",
+          "line": 78,
+          "column": 47,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_instant.py",
+          "line": 79,
+          "column": 42,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_instant.py",
+          "line": 80,
+          "column": 37,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_instant.py",
+          "line": 227,
           "column": 16,
           "rule": "RUF012",
           "message": "Mutable default value for class attribute"
         },
         {
           "file": "test_instant.py",
-          "line": 205,
+          "line": 246,
           "column": 30,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_instant.py",
-          "line": 285,
+          "line": 327,
           "column": 27,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_instant.py",
-          "line": 296,
+          "line": 338,
           "column": 9,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_instant.py",
-          "line": 387,
+          "line": 429,
           "column": 79,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_instant.py",
-          "line": 402,
+          "line": 444,
           "column": 71,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_instant.py",
-          "line": 404,
+          "line": 446,
           "column": 66,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_instant.py",
-          "line": 408,
+          "line": 450,
           "column": 71,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_instant.py",
-          "line": 426,
+          "line": 468,
           "column": 64,
           "rule": "RUF059",
           "message": "Unpacked variable `s` is never used"
         },
         {
           "file": "test_instant.py",
-          "line": 428,
+          "line": 470,
           "column": 55,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_instant_browser_only.py",
+          "line": 8,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
+        },
+        {
+          "file": "test_instant_shortcuts.py",
+          "line": 5,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
         },
         {
           "file": "test_issue264_ptt.py",
@@ -12635,20 +13925,6 @@
         },
         {
           "file": "test_live.py",
-          "line": 26,
-          "column": 5,
-          "rule": "C408",
-          "message": "Unnecessary `dict()` call (rewrite as a literal)"
-        },
-        {
-          "file": "test_live.py",
-          "line": 27,
-          "column": 5,
-          "rule": "C408",
-          "message": "Unnecessary `dict()` call (rewrite as a literal)"
-        },
-        {
-          "file": "test_live.py",
           "line": 28,
           "column": 5,
           "rule": "C408",
@@ -12684,43 +13960,155 @@
         },
         {
           "file": "test_live.py",
-          "line": 54,
+          "line": 33,
+          "column": 5,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_live.py",
+          "line": 34,
+          "column": 5,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_live.py",
+          "line": 56,
           "column": 67,
           "rule": "RUF100",
           "message": "Unused `noqa` directive (non-enabled: `E731`)"
         },
         {
           "file": "test_live.py",
-          "line": 308,
+          "line": 195,
+          "column": 18,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_live.py",
+          "line": 197,
+          "column": 15,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_live.py",
+          "line": 202,
+          "column": 9,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_live.py",
+          "line": 202,
+          "column": 45,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_live.py",
+          "line": 204,
+          "column": 9,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_live.py",
+          "line": 204,
+          "column": 45,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_live.py",
+          "line": 222,
+          "column": 12,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_live.py",
+          "line": 344,
           "column": 20,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_live.py",
-          "line": 309,
+          "line": 345,
           "column": 40,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_live.py",
-          "line": 350,
+          "line": 455,
           "column": 23,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_live.py",
-          "line": 355,
+          "line": 460,
           "column": 23,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_live.py",
-          "line": 357,
+          "line": 462,
           "column": 23,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_live.py",
+          "line": 1045,
+          "column": 32,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_live.py",
+          "line": 1045,
+          "column": 64,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_live.py",
+          "line": 1089,
+          "column": 23,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_live.py",
+          "line": 1090,
+          "column": 44,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_live.py",
+          "line": 1090,
+          "column": 87,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_live.py",
+          "line": 1115,
+          "column": 32,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_live.py",
+          "line": 1115,
+          "column": 64,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
@@ -12754,17 +14142,66 @@
         },
         {
           "file": "test_local_speech.py",
-          "line": 138,
+          "line": 156,
           "column": 9,
           "rule": "SIM102",
           "message": "Use a single `if` statement instead of nested `if` statements"
         },
         {
+          "file": "test_model_errors.py",
+          "line": 5,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
+        },
+        {
+          "file": "test_model_errors.py",
+          "line": 22,
+          "column": 12,
+          "rule": "FLY002",
+          "message": "Consider `\"sk-test-synthetic0123456789abcdef\"` instead of string join"
+        },
+        {
+          "file": "test_mouse_hold.py",
+          "line": 1,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
+        },
+        {
+          "file": "test_nemotron_decider.py",
+          "line": 12,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
+        },
+        {
+          "file": "test_open_links.py",
+          "line": 3,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
+        },
+        {
+          "file": "test_open_links_release_checks.py",
+          "line": 9,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
+        },
+        {
           "file": "test_openai_adapters.py",
-          "line": 146,
+          "line": 204,
           "column": 13,
           "rule": "SIM117",
           "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements"
+        },
+        {
+          "file": "test_owner_token.py",
+          "line": 6,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
         },
         {
           "file": "test_planner_repeats.py",
@@ -12772,6 +14209,13 @@
           "column": 1,
           "rule": "I001",
           "message": "Import block is un-sorted or un-formatted"
+        },
+        {
+          "file": "test_planner_repeats.py",
+          "line": 28,
+          "column": 22,
+          "rule": "RUF059",
+          "message": "Unpacked variable `backend` is never used"
         },
         {
           "file": "test_platform.py",
@@ -12824,70 +14268,77 @@
         },
         {
           "file": "test_pointer.py",
-          "line": 59,
+          "line": 68,
           "column": 17,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_pointer.py",
-          "line": 62,
+          "line": 71,
           "column": 20,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_pointer.py",
-          "line": 63,
+          "line": 72,
           "column": 10,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_pointer.py",
-          "line": 64,
+          "line": 73,
           "column": 13,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_pointer.py",
-          "line": 104,
+          "line": 113,
           "column": 27,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_pointer.py",
-          "line": 145,
+          "line": 154,
           "column": 12,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_pointer.py",
-          "line": 227,
+          "line": 236,
           "column": 19,
           "rule": "RUF015",
           "message": "Prefer `next(d for k, d in fake.seen if k == \"instruction\")` over single element slice"
         },
         {
           "file": "test_pointer.py",
-          "line": 271,
+          "line": 253,
           "column": 38,
           "rule": "RUF059",
           "message": "Unpacked variable `fake` is never used"
         },
         {
           "file": "test_pointer.py",
-          "line": 383,
+          "line": 300,
+          "column": 38,
+          "rule": "RUF059",
+          "message": "Unpacked variable `fake` is never used"
+        },
+        {
+          "file": "test_pointer.py",
+          "line": 412,
           "column": 34,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_pointer.py",
-          "line": 418,
+          "line": 447,
           "column": 42,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
@@ -12907,9 +14358,30 @@
           "message": "Use `from freefall import privacy` in lieu of alias"
         },
         {
+          "file": "test_private_drive_shortcuts.py",
+          "line": 74,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `provider` is never used"
+        },
+        {
           "file": "test_protocol_spec.py",
           "line": 219,
           "column": 21,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_provider_warm.py",
+          "line": 6,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
+        },
+        {
+          "file": "test_provider_warm.py",
+          "line": 89,
+          "column": 73,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
@@ -12956,6 +14428,20 @@
           "message": "Prefer `list` over useless lambda"
         },
         {
+          "file": "test_providers_plus.py",
+          "line": 518,
+          "column": 12,
+          "rule": "PLR0402",
+          "message": "Use `from freefall import config` in lieu of alias"
+        },
+        {
+          "file": "test_python_dash_m.py",
+          "line": 11,
+          "column": 12,
+          "rule": "PLW1510",
+          "message": "`subprocess.run` without explicit `check` argument"
+        },
+        {
           "file": "test_redact.py",
           "line": 162,
           "column": 13,
@@ -12977,6 +14463,34 @@
           "message": "Unpacked variable `seen` is never used"
         },
         {
+          "file": "test_replan_ax.py",
+          "line": 5,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
+        },
+        {
+          "file": "test_replan_ax.py",
+          "line": 25,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `provider` is never used"
+        },
+        {
+          "file": "test_replan_ax.py",
+          "line": 25,
+          "column": 22,
+          "rule": "RUF059",
+          "message": "Unpacked variable `backend` is never used"
+        },
+        {
+          "file": "test_replay.py",
+          "line": 1,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
+        },
+        {
           "file": "test_risk_word_forms.py",
           "line": 11,
           "column": 1,
@@ -12985,10 +14499,269 @@
         },
         {
           "file": "test_risk_word_forms.py",
-          "line": 32,
+          "line": 43,
           "column": 29,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_risk_word_forms.py",
+          "line": 215,
+          "column": 29,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_risk_word_forms.py",
+          "line": 280,
+          "column": 70,
+          "rule": "FURB167",
+          "message": "Use of regular expression alias `re.I`"
+        },
+        {
+          "file": "test_routine_replay_asks_again.py",
+          "line": 9,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
+        },
+        {
+          "file": "test_routine_replay_asks_again.py",
+          "line": 23,
+          "column": 12,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_routine_replay_asks_again.py",
+          "line": 23,
+          "column": 68,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_routine_replay_asks_again.py",
+          "line": 58,
+          "column": 39,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_routine_replay_asks_again.py",
+          "line": 75,
+          "column": 9,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_routine_replay_asks_again.py",
+          "line": 76,
+          "column": 9,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_routine_replay_asks_again.py",
+          "line": 77,
+          "column": 9,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_routine_replay_asks_again.py",
+          "line": 82,
+          "column": 22,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_routine_steps.py",
+          "line": 11,
+          "column": 9,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_routine_steps.py",
+          "line": 12,
+          "column": 10,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_routine_steps.py",
+          "line": 18,
+          "column": 9,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_routine_steps.py",
+          "line": 39,
+          "column": 9,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_routine_steps.py",
+          "line": 40,
+          "column": 9,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_routine_steps.py",
+          "line": 88,
+          "column": 6,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_routine_steps.py",
+          "line": 88,
+          "column": 38,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_routine_steps.py",
+          "line": 88,
+          "column": 68,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_routine_steps.py",
+          "line": 88,
+          "column": 94,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_routine_steps.py",
+          "line": 119,
+          "column": 6,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_routine_steps.py",
+          "line": 119,
+          "column": 27,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_routine_steps.py",
+          "line": 119,
+          "column": 44,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_routine_steps.py",
+          "line": 119,
+          "column": 58,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_routine_steps.py",
+          "line": 119,
+          "column": 72,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_routine_steps.py",
+          "line": 119,
+          "column": 92,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_routine_steps.py",
+          "line": 133,
+          "column": 39,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_routines.py",
+          "line": 3,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
+        },
+        {
+          "file": "test_routines.py",
+          "line": 79,
+          "column": 54,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_routines.py",
+          "line": 97,
+          "column": 13,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_routines.py",
+          "line": 156,
+          "column": 12,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_routines.py",
+          "line": 156,
+          "column": 66,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_routines.py",
+          "line": 257,
+          "column": 20,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_routines.py",
+          "line": 260,
+          "column": 19,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_routines.py",
+          "line": 383,
+          "column": 17,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_routines.py",
+          "line": 384,
+          "column": 17,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_routines.py",
+          "line": 397,
+          "column": 21,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_safety_decider_fallback.py",
+          "line": 19,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
         },
         {
           "file": "test_server.py",
@@ -13006,70 +14779,70 @@
         },
         {
           "file": "test_server.py",
-          "line": 76,
+          "line": 85,
           "column": 18,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_server.py",
-          "line": 93,
+          "line": 102,
           "column": 37,
           "rule": "RUF059",
           "message": "Unpacked variable `s` is never used"
         },
         {
           "file": "test_server.py",
-          "line": 101,
+          "line": 110,
           "column": 54,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_server.py",
-          "line": 211,
+          "line": 220,
           "column": 37,
           "rule": "RUF059",
           "message": "Unpacked variable `s` is never used"
         },
         {
           "file": "test_server.py",
-          "line": 276,
+          "line": 285,
           "column": 5,
           "rule": "I001",
           "message": "Import block is un-sorted or un-formatted"
         },
         {
           "file": "test_server.py",
-          "line": 314,
+          "line": 323,
           "column": 5,
           "rule": "I001",
           "message": "Import block is un-sorted or un-formatted"
         },
         {
           "file": "test_server.py",
-          "line": 352,
+          "line": 361,
           "column": 17,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_server.py",
-          "line": 413,
+          "line": 422,
           "column": 5,
           "rule": "I001",
           "message": "Import block is un-sorted or un-formatted"
         },
         {
           "file": "test_server.py",
-          "line": 474,
+          "line": 486,
           "column": 37,
           "rule": "RUF059",
           "message": "Unpacked variable `s` is never used"
         },
         {
           "file": "test_server.py",
-          "line": 512,
+          "line": 524,
           "column": 5,
           "rule": "I001",
           "message": "Import block is un-sorted or un-formatted"
@@ -13082,11 +14855,214 @@
           "message": "Import block is un-sorted or un-formatted"
         },
         {
+          "file": "test_settle_race.py",
+          "line": 13,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
+        },
+        {
+          "file": "test_settle_race.py",
+          "line": 76,
+          "column": 65,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
+          "file": "test_settle_race.py",
+          "line": 85,
+          "column": 65,
+          "rule": "C408",
+          "message": "Unnecessary `dict()` call (rewrite as a literal)"
+        },
+        {
           "file": "test_speech_model_storage.py",
           "line": 35,
           "column": 55,
           "rule": "PIE807",
           "message": "Prefer `list` over useless lambda"
+        },
+        {
+          "file": "test_stop_before_send.py",
+          "line": 17,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
+        },
+        {
+          "file": "test_stop_before_send.py",
+          "line": 125,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `gate` is never used"
+        },
+        {
+          "file": "test_stop_before_send.py",
+          "line": 137,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `gate` is never used"
+        },
+        {
+          "file": "test_stop_before_send.py",
+          "line": 146,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sink` is never used"
+        },
+        {
+          "file": "test_stop_before_send.py",
+          "line": 167,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `gate` is never used"
+        },
+        {
+          "file": "test_stop_before_send.py",
+          "line": 167,
+          "column": 24,
+          "rule": "RUF059",
+          "message": "Unpacked variable `ks` is never used"
+        },
+        {
+          "file": "test_stop_before_send.py",
+          "line": 182,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `gate` is never used"
+        },
+        {
+          "file": "test_stop_before_send.py",
+          "line": 201,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `gate` is never used"
+        },
+        {
+          "file": "test_stop_before_send.py",
+          "line": 226,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `gate` is never used"
+        },
+        {
+          "file": "test_stop_before_send.py",
+          "line": 240,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `gate` is never used"
+        },
+        {
+          "file": "test_stop_before_send.py",
+          "line": 258,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `gate` is never used"
+        },
+        {
+          "file": "test_stop_before_send.py",
+          "line": 258,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sink` is never used"
+        },
+        {
+          "file": "test_stop_before_send.py",
+          "line": 274,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `gate` is never used"
+        },
+        {
+          "file": "test_stop_before_send.py",
+          "line": 274,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sink` is never used"
+        },
+        {
+          "file": "test_stop_before_send.py",
+          "line": 293,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `gate` is never used"
+        },
+        {
+          "file": "test_stop_before_send.py",
+          "line": 293,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sink` is never used"
+        },
+        {
+          "file": "test_stop_before_send.py",
+          "line": 321,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `gate` is never used"
+        },
+        {
+          "file": "test_stop_before_send.py",
+          "line": 321,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sink` is never used"
+        },
+        {
+          "file": "test_stop_before_send.py",
+          "line": 336,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `gate` is never used"
+        },
+        {
+          "file": "test_stop_before_send.py",
+          "line": 354,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `gate` is never used"
+        },
+        {
+          "file": "test_stop_before_send.py",
+          "line": 386,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sink` is never used"
+        },
+        {
+          "file": "test_stop_before_send.py",
+          "line": 400,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sink` is never used"
+        },
+        {
+          "file": "test_stop_before_send.py",
+          "line": 430,
+          "column": 18,
+          "rule": "RUF059",
+          "message": "Unpacked variable `sink` is never used"
+        },
+        {
+          "file": "test_stop_before_send.py",
+          "line": 500,
+          "column": 12,
+          "rule": "RUF059",
+          "message": "Unpacked variable `gate` is never used"
+        },
+        {
+          "file": "test_stop_before_send.py",
+          "line": 500,
+          "column": 21,
+          "rule": "RUF059",
+          "message": "Unpacked variable `ks` is never used"
+        },
+        {
+          "file": "test_stream_repeats.py",
+          "line": 5,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
         },
         {
           "file": "test_task_failure_messages.py",
@@ -13097,10 +15073,31 @@
         },
         {
           "file": "test_task_failure_messages.py",
-          "line": 85,
+          "line": 86,
           "column": 13,
           "rule": "FLY002",
           "message": "Consider `\"synthetic-proxy-pass\"` instead of string join"
+        },
+        {
+          "file": "test_task_failure_messages.py",
+          "line": 140,
+          "column": 13,
+          "rule": "RUF059",
+          "message": "Unpacked variable `notes` is never used"
+        },
+        {
+          "file": "test_transient_targets.py",
+          "line": 5,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
+        },
+        {
+          "file": "test_unreadable_reply_retry.py",
+          "line": 13,
+          "column": 1,
+          "rule": "I001",
+          "message": "Import block is un-sorted or un-formatted"
         },
         {
           "file": "test_update.py",
@@ -13202,35 +15199,42 @@
         },
         {
           "file": "test_voice_local.py",
-          "line": 481,
+          "line": 379,
+          "column": 54,
+          "rule": "PIE807",
+          "message": "Prefer `list` over useless lambda"
+        },
+        {
+          "file": "test_voice_local.py",
+          "line": 499,
           "column": 5,
           "rule": "I001",
           "message": "Import block is un-sorted or un-formatted"
         },
         {
           "file": "test_voice_local.py",
-          "line": 492,
+          "line": 510,
           "column": 34,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_voice_local.py",
-          "line": 526,
+          "line": 544,
           "column": 46,
           "rule": "C408",
           "message": "Unnecessary `dict()` call (rewrite as a literal)"
         },
         {
           "file": "test_voice_local.py",
-          "line": 548,
+          "line": 566,
           "column": 16,
           "rule": "RUF012",
           "message": "Mutable default value for class attribute"
         },
         {
           "file": "test_voice_local.py",
-          "line": 571,
+          "line": 589,
           "column": 16,
           "rule": "RUF012",
           "message": "Mutable default value for class attribute"
@@ -13285,8 +15289,29 @@
           "message": "Import block is un-sorted or un-formatted"
         },
         {
+          "file": "test_windows_msi_installer.py",
+          "line": 240,
+          "column": 91,
+          "rule": "FURB167",
+          "message": "Use of regular expression alias `re.M`"
+        },
+        {
+          "file": "test_windows_msi_python.py",
+          "line": 64,
+          "column": 65,
+          "rule": "FURB167",
+          "message": "Use of regular expression alias `re.S`"
+        },
+        {
+          "file": "test_windows_msi_python.py",
+          "line": 65,
+          "column": 105,
+          "rule": "FURB167",
+          "message": "Use of regular expression alias `re.S`"
+        },
+        {
           "file": "test_windows_policy.py",
-          "line": 94,
+          "line": 109,
           "column": 5,
           "rule": "I001",
           "message": "Import block is un-sorted or un-formatted"

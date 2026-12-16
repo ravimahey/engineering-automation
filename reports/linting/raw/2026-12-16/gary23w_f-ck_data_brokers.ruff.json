@@ -6,7 +6,7 @@
       "column": 23,
       "row": 1
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/fuck_data_brokers.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/fuck_data_brokers.py",
     "fix": null,
     "location": {
       "column": 1,
@@ -25,7 +25,7 @@
       "column": 116,
       "row": 6
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/cli.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/cli.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -60,7 +60,7 @@
       "column": 165,
       "row": 12
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/cli.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/cli.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -95,7 +95,7 @@
       "column": 146,
       "row": 13
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/cli.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/cli.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -130,7 +130,7 @@
       "column": 110,
       "row": 14
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/cli.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/cli.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -165,7 +165,7 @@
       "column": 108,
       "row": 15
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/cli.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/cli.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -200,7 +200,7 @@
       "column": 92,
       "row": 16
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/cli.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/cli.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -235,7 +235,7 @@
       "column": 174,
       "row": 16
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/cli.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/cli.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -270,7 +270,7 @@
       "column": 306,
       "row": 16
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/cli.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/cli.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -305,7 +305,7 @@
       "column": 238,
       "row": 17
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/cli.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/cli.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -340,7 +340,7 @@
       "column": 364,
       "row": 17
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/cli.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/cli.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -375,7 +375,7 @@
       "column": 455,
       "row": 17
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/cli.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/cli.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -410,7 +410,7 @@
       "column": 91,
       "row": 18
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/cli.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/cli.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -445,7 +445,7 @@
       "column": 171,
       "row": 19
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/cli.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/cli.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -480,7 +480,7 @@
       "column": 210,
       "row": 19
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/cli.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/cli.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -515,7 +515,7 @@
       "column": 184,
       "row": 20
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/cli.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/cli.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -550,7 +550,7 @@
       "column": 192,
       "row": 21
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/cli.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/cli.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -585,7 +585,7 @@
       "column": 301,
       "row": 22
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/cli.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/cli.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -620,7 +620,7 @@
       "column": 148,
       "row": 23
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/cli.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/cli.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -655,7 +655,7 @@
       "column": 75,
       "row": 26
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/cli.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/cli.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -690,7 +690,7 @@
       "column": 215,
       "row": 27
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/cli.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/cli.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -725,7 +725,7 @@
       "column": 94,
       "row": 28
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/cli.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/cli.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -760,7 +760,7 @@
       "column": 124,
       "row": 29
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/cli.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/cli.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -795,7 +795,7 @@
       "column": 206,
       "row": 29
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/cli.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/cli.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -830,7 +830,7 @@
       "column": 130,
       "row": 30
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/cli.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/cli.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -865,7 +865,7 @@
       "column": 281,
       "row": 30
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/cli.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/cli.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -900,7 +900,7 @@
       "column": 160,
       "row": 31
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/cli.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/cli.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -935,7 +935,7 @@
       "column": 148,
       "row": 32
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/cli.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/cli.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -970,7 +970,7 @@
       "column": 228,
       "row": 32
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/cli.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/cli.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -1005,7 +1005,7 @@
       "column": 162,
       "row": 35
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/cli.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/cli.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -1040,7 +1040,7 @@
       "column": 253,
       "row": 35
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/cli.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/cli.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -1075,7 +1075,7 @@
       "column": 337,
       "row": 35
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/cli.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/cli.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -1110,7 +1110,7 @@
       "column": 12,
       "row": 3
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/clock.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/clock.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -1145,7 +1145,7 @@
       "column": 84,
       "row": 80
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/cloudmail.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/cloudmail.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -1180,7 +1180,7 @@
       "column": 180,
       "row": 13
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/commands.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/commands.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -1215,7 +1215,7 @@
       "column": 47,
       "row": 146
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/commands.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/commands.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -1248,9 +1248,9 @@
     "code": "UP032",
     "end_location": {
       "column": 58,
-      "row": 168
+      "row": 169
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/commands.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/commands.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -1258,11 +1258,11 @@
           "content": "f'\\n{label} ({len(matches)} brokers)'",
           "end_location": {
             "column": 58,
-            "row": 168
+            "row": 169
           },
           "location": {
             "column": 11,
-            "row": 168
+            "row": 169
           }
         }
       ],
@@ -1270,11 +1270,11 @@
     },
     "location": {
       "column": 11,
-      "row": 168
+      "row": 169
     },
     "message": "Use f-string instead of `format` call",
     "name": "str-format",
-    "noqa_row": 168,
+    "noqa_row": 169,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/str-format"
   },
@@ -1283,17 +1283,17 @@
     "code": "PLC3002",
     "end_location": {
       "column": 109,
-      "row": 296
+      "row": 297
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/commands.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/commands.py",
     "fix": null,
     "location": {
       "column": 37,
-      "row": 296
+      "row": 297
     },
     "message": "Lambda expression called directly. Execute the expression inline instead.",
     "name": "unnecessary-direct-lambda-call",
-    "noqa_row": 296,
+    "noqa_row": 297,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/unnecessary-direct-lambda-call"
   },
@@ -1302,9 +1302,9 @@
     "code": "SIM210",
     "end_location": {
       "column": 63,
-      "row": 538
+      "row": 541
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/commands.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/commands.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -1312,11 +1312,11 @@
           "content": "bool(off)",
           "end_location": {
             "column": 63,
-            "row": 538
+            "row": 541
           },
           "location": {
             "column": 41,
-            "row": 538
+            "row": 541
           }
         }
       ],
@@ -1324,11 +1324,11 @@
     },
     "location": {
       "column": 41,
-      "row": 538
+      "row": 541
     },
     "message": "Use `bool(...)` instead of `True if ... else False`",
     "name": "if-expr-with-true-false",
-    "noqa_row": 538,
+    "noqa_row": 541,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/if-expr-with-true-false"
   },
@@ -1339,7 +1339,7 @@
       "column": 57,
       "row": 15
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/formcheck.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/formcheck.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -1374,7 +1374,7 @@
       "column": 91,
       "row": 15
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/inbound.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/inbound.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -1409,7 +1409,7 @@
       "column": 24,
       "row": 62
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/inbound.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/inbound.py",
     "fix": null,
     "location": {
       "column": 12,
@@ -1428,7 +1428,7 @@
       "column": 101,
       "row": 62
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/inbound.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/inbound.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -1461,17 +1461,17 @@
     "code": "BLE001",
     "end_location": {
       "column": 21,
-      "row": 125
+      "row": 144
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/inbound.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/inbound.py",
     "fix": null,
     "location": {
       "column": 12,
-      "row": 125
+      "row": 144
     },
     "message": "Do not catch blind exception: `Exception`",
     "name": "catch-exception-or-base-exception",
-    "noqa_row": 125,
+    "noqa_row": 144,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/catch-exception-or-base-exception"
   },
@@ -1480,9 +1480,9 @@
     "code": "FURB167",
     "end_location": {
       "column": 60,
-      "row": 168
+      "row": 187
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/inbound.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/inbound.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -1501,11 +1501,11 @@
           "content": "re.MULTILINE",
           "end_location": {
             "column": 60,
-            "row": 168
+            "row": 187
           },
           "location": {
             "column": 56,
-            "row": 168
+            "row": 187
           }
         }
       ],
@@ -1513,11 +1513,11 @@
     },
     "location": {
       "column": 56,
-      "row": 168
+      "row": 187
     },
     "message": "Use of regular expression alias `re.M`",
     "name": "regex-flag-alias",
-    "noqa_row": 168,
+    "noqa_row": 187,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/regex-flag-alias"
   },
@@ -1526,17 +1526,17 @@
     "code": "BLE001",
     "end_location": {
       "column": 25,
-      "row": 267
+      "row": 291
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/inbound.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/inbound.py",
     "fix": null,
     "location": {
       "column": 16,
-      "row": 267
+      "row": 291
     },
     "message": "Do not catch blind exception: `Exception`",
     "name": "catch-exception-or-base-exception",
-    "noqa_row": 267,
+    "noqa_row": 291,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/catch-exception-or-base-exception"
   },
@@ -1545,17 +1545,17 @@
     "code": "S112",
     "end_location": {
       "column": 37,
-      "row": 308
+      "row": 332
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/inbound.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/inbound.py",
     "fix": null,
     "location": {
       "column": 25,
-      "row": 307
+      "row": 331
     },
     "message": "`try`-`except`-`continue` detected, consider logging the exception",
     "name": "try-except-continue",
-    "noqa_row": 307,
+    "noqa_row": 331,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/try-except-continue"
   },
@@ -1564,17 +1564,17 @@
     "code": "BLE001",
     "end_location": {
       "column": 41,
-      "row": 307
+      "row": 331
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/inbound.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/inbound.py",
     "fix": null,
     "location": {
       "column": 32,
-      "row": 307
+      "row": 331
     },
     "message": "Do not catch blind exception: `Exception`",
     "name": "catch-exception-or-base-exception",
-    "noqa_row": 307,
+    "noqa_row": 331,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/catch-exception-or-base-exception"
   },
@@ -1585,7 +1585,7 @@
       "column": 39,
       "row": 7
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/intro.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/intro.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -1620,7 +1620,7 @@
       "column": 36,
       "row": 130
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/intro.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/intro.py",
     "fix": null,
     "location": {
       "column": 15,
@@ -1639,7 +1639,7 @@
       "column": 33,
       "row": 157
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/intro.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/intro.py",
     "fix": null,
     "location": {
       "column": 23,
@@ -1658,7 +1658,7 @@
       "column": 29,
       "row": 162
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/intro.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/intro.py",
     "fix": null,
     "location": {
       "column": 19,
@@ -1677,7 +1677,7 @@
       "column": 20,
       "row": 3
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/laws.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/laws.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -1710,9 +1710,9 @@
     "code": "ISC004",
     "end_location": {
       "column": 162,
-      "row": 329
+      "row": 334
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/laws.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/laws.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -1720,22 +1720,22 @@
           "content": "(",
           "end_location": {
             "column": 49,
-            "row": 326
+            "row": 331
           },
           "location": {
             "column": 49,
-            "row": 326
+            "row": 331
           }
         },
         {
           "content": ")",
           "end_location": {
             "column": 162,
-            "row": 329
+            "row": 334
           },
           "location": {
             "column": 162,
-            "row": 329
+            "row": 334
           }
         }
       ],
@@ -1743,11 +1743,11 @@
     },
     "location": {
       "column": 49,
-      "row": 326
+      "row": 331
     },
     "message": "Unparenthesized implicit string concatenation in collection",
     "name": "implicit-string-concatenation-in-collection-literal",
-    "noqa_row": 326,
+    "noqa_row": 331,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
   },
@@ -1756,9 +1756,9 @@
     "code": "ISC004",
     "end_location": {
       "column": 142,
-      "row": 354
+      "row": 360
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/laws.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/laws.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -1766,22 +1766,22 @@
           "content": "(",
           "end_location": {
             "column": 18,
-            "row": 352
+            "row": 358
           },
           "location": {
             "column": 18,
-            "row": 352
+            "row": 358
           }
         },
         {
           "content": ")",
           "end_location": {
             "column": 142,
-            "row": 354
+            "row": 360
           },
           "location": {
             "column": 142,
-            "row": 354
+            "row": 360
           }
         }
       ],
@@ -1789,11 +1789,11 @@
     },
     "location": {
       "column": 18,
-      "row": 352
+      "row": 358
     },
     "message": "Unparenthesized implicit string concatenation in collection",
     "name": "implicit-string-concatenation-in-collection-literal",
-    "noqa_row": 352,
+    "noqa_row": 358,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
   },
@@ -1804,7 +1804,7 @@
       "column": 57,
       "row": 9
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/mailsettings.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/mailsettings.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -1839,7 +1839,7 @@
       "column": 150,
       "row": 7
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/mcp_server.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/mcp_server.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -1874,7 +1874,7 @@
       "column": 122,
       "row": 20
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/mcp_server.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/mcp_server.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -1920,7 +1920,7 @@
       "column": 110,
       "row": 25
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/mcp_server.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/mcp_server.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -1966,7 +1966,7 @@
       "column": 256,
       "row": 34
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/mcp_server.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/mcp_server.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -2012,7 +2012,7 @@
       "column": 177,
       "row": 42
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/mcp_server.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/mcp_server.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -2056,17 +2056,17 @@
     "code": "BLE001",
     "end_location": {
       "column": 25,
-      "row": 169
+      "row": 171
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/mcp_server.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/mcp_server.py",
     "fix": null,
     "location": {
       "column": 16,
-      "row": 169
+      "row": 171
     },
     "message": "Do not catch blind exception: `Exception`",
     "name": "catch-exception-or-base-exception",
-    "noqa_row": 169,
+    "noqa_row": 171,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/catch-exception-or-base-exception"
   },
@@ -2075,17 +2075,17 @@
     "code": "BLE001",
     "end_location": {
       "column": 21,
-      "row": 182
+      "row": 184
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/mcp_server.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/mcp_server.py",
     "fix": null,
     "location": {
       "column": 12,
-      "row": 182
+      "row": 184
     },
     "message": "Do not catch blind exception: `Exception`",
     "name": "catch-exception-or-base-exception",
-    "noqa_row": 182,
+    "noqa_row": 184,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/catch-exception-or-base-exception"
   },
@@ -2096,7 +2096,7 @@
       "column": 72,
       "row": 3
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/menu.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/menu.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -2131,7 +2131,7 @@
       "column": 27,
       "row": 54
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/menu.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/menu.py",
     "fix": null,
     "location": {
       "column": 21,
@@ -2150,7 +2150,7 @@
       "column": 35,
       "row": 55
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/menu.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/menu.py",
     "fix": null,
     "location": {
       "column": 29,
@@ -2169,7 +2169,7 @@
       "column": 53,
       "row": 58
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/menu.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/menu.py",
     "fix": null,
     "location": {
       "column": 47,
@@ -2188,7 +2188,7 @@
       "column": 55,
       "row": 11
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/outbound.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/outbound.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -2223,7 +2223,7 @@
       "column": 78,
       "row": 37
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/outbound.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/outbound.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -2269,7 +2269,7 @@
       "column": 63,
       "row": 12
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/registry.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/registry.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -2304,7 +2304,7 @@
       "column": 25,
       "row": 198
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/registry.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/registry.py",
     "fix": null,
     "location": {
       "column": 16,
@@ -2323,7 +2323,7 @@
       "column": 131,
       "row": 6
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/replies.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/replies.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -2355,10 +2355,10 @@
     "cell": null,
     "code": "ISC004",
     "end_location": {
-      "column": 154,
-      "row": 28
+      "column": 209,
+      "row": 29
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/replies.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/replies.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -2376,12 +2376,12 @@
         {
           "content": ")",
           "end_location": {
-            "column": 154,
-            "row": 28
+            "column": 209,
+            "row": 29
           },
           "location": {
-            "column": 154,
-            "row": 28
+            "column": 209,
+            "row": 29
           }
         }
       ],
@@ -2402,9 +2402,9 @@
     "code": "ISC004",
     "end_location": {
       "column": 118,
-      "row": 33
+      "row": 34
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/replies.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/replies.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -2412,22 +2412,22 @@
           "content": "(",
           "end_location": {
             "column": 19,
-            "row": 30
+            "row": 31
           },
           "location": {
             "column": 19,
-            "row": 30
+            "row": 31
           }
         },
         {
           "content": ")",
           "end_location": {
             "column": 118,
-            "row": 33
+            "row": 34
           },
           "location": {
             "column": 118,
-            "row": 33
+            "row": 34
           }
         }
       ],
@@ -2435,11 +2435,11 @@
     },
     "location": {
       "column": 19,
-      "row": 30
+      "row": 31
     },
     "message": "Unparenthesized implicit string concatenation in collection",
     "name": "implicit-string-concatenation-in-collection-literal",
-    "noqa_row": 30,
+    "noqa_row": 31,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
   },
@@ -2448,9 +2448,9 @@
     "code": "ISC004",
     "end_location": {
       "column": 159,
-      "row": 46
+      "row": 52
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/replies.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/replies.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -2458,22 +2458,22 @@
           "content": "(",
           "end_location": {
             "column": 19,
-            "row": 38
+            "row": 39
           },
           "location": {
             "column": 19,
-            "row": 38
+            "row": 39
           }
         },
         {
           "content": ")",
           "end_location": {
             "column": 159,
-            "row": 46
+            "row": 52
           },
           "location": {
             "column": 159,
-            "row": 46
+            "row": 52
           }
         }
       ],
@@ -2481,11 +2481,57 @@
     },
     "location": {
       "column": 19,
-      "row": 38
+      "row": 39
     },
     "message": "Unparenthesized implicit string concatenation in collection",
     "name": "implicit-string-concatenation-in-collection-literal",
-    "noqa_row": 38,
+    "noqa_row": 39,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
+  },
+  {
+    "cell": null,
+    "code": "ISC004",
+    "end_location": {
+      "column": 157,
+      "row": 57
+    },
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/replies.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "(",
+          "end_location": {
+            "column": 15,
+            "row": 55
+          },
+          "location": {
+            "column": 15,
+            "row": 55
+          }
+        },
+        {
+          "content": ")",
+          "end_location": {
+            "column": 157,
+            "row": 57
+          },
+          "location": {
+            "column": 157,
+            "row": 57
+          }
+        }
+      ],
+      "message": "Did you forget a comma?"
+    },
+    "location": {
+      "column": 15,
+      "row": 55
+    },
+    "message": "Unparenthesized implicit string concatenation in collection",
+    "name": "implicit-string-concatenation-in-collection-literal",
+    "noqa_row": 55,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
   },
@@ -2494,9 +2540,9 @@
     "code": "ISC004",
     "end_location": {
       "column": 246,
-      "row": 54
+      "row": 64
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/replies.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/replies.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -2504,22 +2550,22 @@
           "content": "(",
           "end_location": {
             "column": 18,
-            "row": 53
+            "row": 63
           },
           "location": {
             "column": 18,
-            "row": 53
+            "row": 63
           }
         },
         {
           "content": ")",
           "end_location": {
             "column": 246,
-            "row": 54
+            "row": 64
           },
           "location": {
             "column": 246,
-            "row": 54
+            "row": 64
           }
         }
       ],
@@ -2527,11 +2573,11 @@
     },
     "location": {
       "column": 18,
-      "row": 53
+      "row": 63
     },
     "message": "Unparenthesized implicit string concatenation in collection",
     "name": "implicit-string-concatenation-in-collection-literal",
-    "noqa_row": 53,
+    "noqa_row": 63,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
   },
@@ -2540,9 +2586,9 @@
     "code": "ISC004",
     "end_location": {
       "column": 140,
-      "row": 66
+      "row": 76
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/replies.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/replies.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -2550,22 +2596,22 @@
           "content": "(",
           "end_location": {
             "column": 19,
-            "row": 64
+            "row": 74
           },
           "location": {
             "column": 19,
-            "row": 64
+            "row": 74
           }
         },
         {
           "content": ")",
           "end_location": {
             "column": 140,
-            "row": 66
+            "row": 76
           },
           "location": {
             "column": 140,
-            "row": 66
+            "row": 76
           }
         }
       ],
@@ -2573,11 +2619,11 @@
     },
     "location": {
       "column": 19,
-      "row": 64
+      "row": 74
     },
     "message": "Unparenthesized implicit string concatenation in collection",
     "name": "implicit-string-concatenation-in-collection-literal",
-    "noqa_row": 64,
+    "noqa_row": 74,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
   },
@@ -2586,9 +2632,9 @@
     "code": "SIM905",
     "end_location": {
       "column": 84,
-      "row": 223
+      "row": 246
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/replies.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/replies.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -2596,11 +2642,11 @@
           "content": "['a', 'an', 'the', 'and', 'or', 'but', 'of', 'to', 'in', 'on', 'at', 'for', 'from', 'by', 'with', 'as', 'is', 'are', 'was', 'were', 'be', 'been', 'being', 'has', 'have', 'had', 'do', 'does', 'did', 'will', 'would', 'can', 'could', 'shall', 'should', 'may', 'might', 'must', 'this', 'that', 'these', 'those', 'it', 'its', 'we', 'us', 'our', 'ours', 'you', 'your', 'yours', 'i', 'me', 'my', 'they', 'them', 'their', 'he', 'she', 'his', 'her', 'not', 'no', 'yes', 'please', 'thank', 'thanks', 'kindly', 'regards', 'dear', 'hello', 'hi', 'team', 'support', 'privacy', 'customer', 'service', 'department', 'request', 'requests', 'requested', 'email', 'e-mail', 'mail', 'message', 'letter', 'inquiry', 'enquiry', 'ticket', 'case', 'reference', 'response', 'reply', 'data', 'information', 'personal', 'details', 'record', 'records', 'account', 'file', \"your's\", 'received', 'receive', 'receipt', 'contact', 'contacted', 'contacting', 'about', 'regarding', 'concerning', 'further', 'additional', 'any', 'all', 'some', 'more', 'other', 'time', 'now', 'today', 'soon', 'here', 'there', 'so', 'if', 'when', 'which', 'who', 'what', 'process', 'processed', 'processing', 'review', 'reviewed', 'handle', 'handled']",
           "end_location": {
             "column": 84,
-            "row": 223
+            "row": 246
           },
           "location": {
             "column": 22,
-            "row": 217
+            "row": 240
           }
         }
       ],
@@ -2608,11 +2654,11 @@
     },
     "location": {
       "column": 22,
-      "row": 217
+      "row": 240
     },
     "message": "Consider using a list literal instead of `str.split`",
     "name": "split-static-string",
-    "noqa_row": 223,
+    "noqa_row": 246,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/split-static-string"
   },
@@ -2621,9 +2667,9 @@
     "code": "FURB167",
     "end_location": {
       "column": 78,
-      "row": 292
+      "row": 320
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/replies.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/replies.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -2642,11 +2688,11 @@
           "content": "re.IGNORECASE",
           "end_location": {
             "column": 78,
-            "row": 292
+            "row": 320
           },
           "location": {
             "column": 74,
-            "row": 292
+            "row": 320
           }
         }
       ],
@@ -2654,11 +2700,11 @@
     },
     "location": {
       "column": 74,
-      "row": 292
+      "row": 320
     },
     "message": "Use of regular expression alias `re.I`",
     "name": "regex-flag-alias",
-    "noqa_row": 292,
+    "noqa_row": 320,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/regex-flag-alias"
   },
@@ -2667,9 +2713,9 @@
     "code": "FURB167",
     "end_location": {
       "column": 112,
-      "row": 294
+      "row": 322
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/replies.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/replies.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -2688,11 +2734,11 @@
           "content": "re.IGNORECASE",
           "end_location": {
             "column": 112,
-            "row": 294
+            "row": 322
           },
           "location": {
             "column": 108,
-            "row": 294
+            "row": 322
           }
         }
       ],
@@ -2700,11 +2746,11 @@
     },
     "location": {
       "column": 108,
-      "row": 294
+      "row": 322
     },
     "message": "Use of regular expression alias `re.I`",
     "name": "regex-flag-alias",
-    "noqa_row": 294,
+    "noqa_row": 322,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/regex-flag-alias"
   },
@@ -2713,9 +2759,9 @@
     "code": "FURB167",
     "end_location": {
       "column": 109,
-      "row": 402
+      "row": 430
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/replies.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/replies.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -2734,11 +2780,11 @@
           "content": "re.IGNORECASE",
           "end_location": {
             "column": 109,
-            "row": 402
+            "row": 430
           },
           "location": {
             "column": 105,
-            "row": 402
+            "row": 430
           }
         }
       ],
@@ -2746,11 +2792,11 @@
     },
     "location": {
       "column": 105,
-      "row": 402
+      "row": 430
     },
     "message": "Use of regular expression alias `re.I`",
     "name": "regex-flag-alias",
-    "noqa_row": 402,
+    "noqa_row": 430,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/regex-flag-alias"
   },
@@ -2759,9 +2805,9 @@
     "code": "FURB167",
     "end_location": {
       "column": 132,
-      "row": 449
+      "row": 477
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/replies.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/replies.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -2780,11 +2826,11 @@
           "content": "re.IGNORECASE",
           "end_location": {
             "column": 132,
-            "row": 449
+            "row": 477
           },
           "location": {
             "column": 128,
-            "row": 449
+            "row": 477
           }
         }
       ],
@@ -2792,11 +2838,11 @@
     },
     "location": {
       "column": 128,
-      "row": 449
+      "row": 477
     },
     "message": "Use of regular expression alias `re.I`",
     "name": "regex-flag-alias",
-    "noqa_row": 449,
+    "noqa_row": 477,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/regex-flag-alias"
   },
@@ -2805,9 +2851,9 @@
     "code": "FURB167",
     "end_location": {
       "column": 111,
-      "row": 489
+      "row": 517
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/replies.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/replies.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -2826,11 +2872,11 @@
           "content": "re.IGNORECASE",
           "end_location": {
             "column": 111,
-            "row": 489
+            "row": 517
           },
           "location": {
             "column": 107,
-            "row": 489
+            "row": 517
           }
         }
       ],
@@ -2838,11 +2884,11 @@
     },
     "location": {
       "column": 107,
-      "row": 489
+      "row": 517
     },
     "message": "Use of regular expression alias `re.I`",
     "name": "regex-flag-alias",
-    "noqa_row": 489,
+    "noqa_row": 517,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/regex-flag-alias"
   },
@@ -2853,7 +2899,7 @@
       "column": 93,
       "row": 6
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/roster.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/roster.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -2886,17 +2932,17 @@
     "code": "S110",
     "end_location": {
       "column": 17,
-      "row": 88
+      "row": 99
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/roster.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/roster.py",
     "fix": null,
     "location": {
       "column": 9,
-      "row": 87
+      "row": 98
     },
     "message": "`try`-`except`-`pass` detected, consider logging the exception",
     "name": "try-except-pass",
-    "noqa_row": 87,
+    "noqa_row": 98,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/try-except-pass"
   },
@@ -2905,17 +2951,17 @@
     "code": "BLE001",
     "end_location": {
       "column": 25,
-      "row": 87
+      "row": 98
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/roster.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/roster.py",
     "fix": null,
     "location": {
       "column": 16,
-      "row": 87
+      "row": 98
     },
     "message": "Do not catch blind exception: `Exception`",
     "name": "catch-exception-or-base-exception",
-    "noqa_row": 87,
+    "noqa_row": 98,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/catch-exception-or-base-exception"
   },
@@ -2926,7 +2972,7 @@
       "column": 28,
       "row": 14
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/storage.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/storage.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -2961,7 +3007,7 @@
       "column": 22,
       "row": 158
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/storage.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/storage.py",
     "fix": null,
     "location": {
       "column": 18,
@@ -2980,7 +3026,7 @@
       "column": 174,
       "row": 6
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/tracker.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/tracker.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -3013,17 +3059,17 @@
     "code": "B023",
     "end_location": {
       "column": 83,
-      "row": 125
+      "row": 128
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/tracker.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/tracker.py",
     "fix": null,
     "location": {
       "column": 80,
-      "row": 125
+      "row": 128
     },
     "message": "Function definition does not bind loop variable `ref`",
     "name": "function-uses-loop-variable",
-    "noqa_row": 125,
+    "noqa_row": 128,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/function-uses-loop-variable"
   },
@@ -3032,31 +3078,12 @@
     "code": "BLE001",
     "end_location": {
       "column": 21,
-      "row": 331
+      "row": 341
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/tracker.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/tracker.py",
     "fix": null,
     "location": {
       "column": 12,
-      "row": 331
-    },
-    "message": "Do not catch blind exception: `Exception`",
-    "name": "catch-exception-or-base-exception",
-    "noqa_row": 331,
-    "severity": "error",
-    "url": "https://docs.astral.sh/ruff/rules/catch-exception-or-base-exception"
-  },
-  {
-    "cell": null,
-    "code": "BLE001",
-    "end_location": {
-      "column": 25,
-      "row": 341
-    },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/tracker.py",
-    "fix": null,
-    "location": {
-      "column": 16,
       "row": 341
     },
     "message": "Do not catch blind exception: `Exception`",
@@ -3067,12 +3094,31 @@
   },
   {
     "cell": null,
+    "code": "BLE001",
+    "end_location": {
+      "column": 25,
+      "row": 353
+    },
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/tracker.py",
+    "fix": null,
+    "location": {
+      "column": 16,
+      "row": 353
+    },
+    "message": "Do not catch blind exception: `Exception`",
+    "name": "catch-exception-or-base-exception",
+    "noqa_row": 353,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/catch-exception-or-base-exception"
+  },
+  {
+    "cell": null,
     "code": "UP022",
     "end_location": {
       "column": 104,
       "row": 28
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/src/fuck_data_brokers/vault.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/src/fuck_data_brokers/vault.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -3118,7 +3164,7 @@
       "column": 73,
       "row": 11
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/support.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/support.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -3153,7 +3199,7 @@
       "column": 51,
       "row": 11
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_agent_intro.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_agent_intro.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -3188,7 +3234,7 @@
       "column": 29,
       "row": 11
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_avoid_apps.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_avoid_apps.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -3223,7 +3269,7 @@
       "column": 39,
       "row": 12
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_broker_list.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_broker_list.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -3258,7 +3304,7 @@
       "column": 29,
       "row": 13
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_cli.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_cli.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -3293,7 +3339,7 @@
       "column": 29,
       "row": 20
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_cloudmail.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_cloudmail.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -3328,7 +3374,7 @@
       "column": 130,
       "row": 69
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_cloudmail.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_cloudmail.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -3363,7 +3409,7 @@
       "column": 132,
       "row": 154
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_cloudmail.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_cloudmail.py",
     "fix": null,
     "location": {
       "column": 125,
@@ -3382,7 +3428,7 @@
       "column": 106,
       "row": 158
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_cloudmail.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_cloudmail.py",
     "fix": null,
     "location": {
       "column": 21,
@@ -3401,7 +3447,7 @@
       "column": 29,
       "row": 11
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_form_problem.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_form_problem.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -3436,7 +3482,7 @@
       "column": 29,
       "row": 13
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_formcheck.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_formcheck.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -3471,7 +3517,7 @@
       "column": 103,
       "row": 118
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_formcheck.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_formcheck.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -3517,7 +3563,7 @@
       "column": 139,
       "row": 119
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_formcheck.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_formcheck.py",
     "fix": null,
     "location": {
       "column": 135,
@@ -3536,7 +3582,7 @@
       "column": 141,
       "row": 139
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_formcheck.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_formcheck.py",
     "fix": null,
     "location": {
       "column": 135,
@@ -3555,7 +3601,7 @@
       "column": 121,
       "row": 207
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_formcheck.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_formcheck.py",
     "fix": null,
     "location": {
       "column": 118,
@@ -3574,7 +3620,7 @@
       "column": 49,
       "row": 252
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_formcheck.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_formcheck.py",
     "fix": null,
     "location": {
       "column": 9,
@@ -3593,7 +3639,7 @@
       "column": 49,
       "row": 255
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_formcheck.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_formcheck.py",
     "fix": null,
     "location": {
       "column": 9,
@@ -3612,7 +3658,7 @@
       "column": 29,
       "row": 16
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_hardening.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_hardening.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -3647,7 +3693,7 @@
       "column": 64,
       "row": 73
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_hardening.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_hardening.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -3682,7 +3728,7 @@
       "column": 64,
       "row": 101
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_hardening.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_hardening.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -3717,7 +3763,7 @@
       "column": 59,
       "row": 142
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_hardening.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_hardening.py",
     "fix": null,
     "location": {
       "column": 9,
@@ -3731,12 +3777,47 @@
   },
   {
     "cell": null,
+    "code": "RUF059",
+    "end_location": {
+      "column": 23,
+      "row": 191
+    },
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_inbox.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "_calls",
+          "end_location": {
+            "column": 23,
+            "row": 191
+          },
+          "location": {
+            "column": 18,
+            "row": 191
+          }
+        }
+      ],
+      "message": "Prefix it with an underscore or any other dummy variable pattern"
+    },
+    "location": {
+      "column": 18,
+      "row": 191
+    },
+    "message": "Unpacked variable `calls` is never used",
+    "name": "unused-unpacked-variable",
+    "noqa_row": 191,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unused-unpacked-variable"
+  },
+  {
+    "cell": null,
     "code": "PLW1510",
     "end_location": {
       "column": 26,
       "row": 23
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_launcher.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_launcher.py",
     "fix": {
       "applicability": "displayonly",
       "edits": [
@@ -3771,7 +3852,7 @@
       "column": 69,
       "row": 38
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_letters.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_letters.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -3817,7 +3898,7 @@
       "column": 72,
       "row": 49
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_letters.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_letters.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -3852,7 +3933,7 @@
       "column": 84,
       "row": 221
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_letters.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_letters.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -3898,7 +3979,7 @@
       "column": 84,
       "row": 242
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_letters.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_letters.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -3942,9 +4023,9 @@
     "code": "UP017",
     "end_location": {
       "column": 89,
-      "row": 305
+      "row": 321
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_letters.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_letters.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -3963,11 +4044,11 @@
           "content": "datetime.UTC",
           "end_location": {
             "column": 89,
-            "row": 305
+            "row": 321
           },
           "location": {
             "column": 68,
-            "row": 305
+            "row": 321
           }
         }
       ],
@@ -3975,11 +4056,11 @@
     },
     "location": {
       "column": 68,
-      "row": 305
+      "row": 321
     },
     "message": "Use `datetime.UTC` alias",
     "name": "datetime-timezone-utc",
-    "noqa_row": 305,
+    "noqa_row": 321,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/datetime-timezone-utc"
   },
@@ -3990,7 +4071,7 @@
       "column": 29,
       "row": 15
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_mailsettings.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_mailsettings.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -4025,7 +4106,7 @@
       "column": 69,
       "row": 84
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_navigation.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_navigation.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -4060,7 +4141,7 @@
       "column": 24,
       "row": 84
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_navigation.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_navigation.py",
     "fix": null,
     "location": {
       "column": 17,
@@ -4079,7 +4160,7 @@
       "column": 130,
       "row": 86
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_navigation.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_navigation.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -4114,7 +4195,7 @@
       "column": 61,
       "row": 26
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_partial_confirmations.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_partial_confirmations.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -4149,7 +4230,7 @@
       "column": 29,
       "row": 12
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_password.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_password.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -4184,7 +4265,7 @@
       "column": 29,
       "row": 11
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_profile.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_profile.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -4219,7 +4300,7 @@
       "column": 28,
       "row": 123
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_profile.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_profile.py",
     "fix": null,
     "location": {
       "column": 21,
@@ -4238,7 +4319,7 @@
       "column": 40,
       "row": 124
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_profile.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_profile.py",
     "fix": null,
     "location": {
       "column": 33,
@@ -4257,7 +4338,7 @@
       "column": 29,
       "row": 11
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_replies.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_replies.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -4292,7 +4373,7 @@
       "column": 132,
       "row": 245
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_replies.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_replies.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -4336,9 +4417,9 @@
     "code": "ISC004",
     "end_location": {
       "column": 151,
-      "row": 738
+      "row": 777
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_replies.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_replies.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -4346,22 +4427,22 @@
           "content": "(",
           "end_location": {
             "column": 13,
-            "row": 737
+            "row": 776
           },
           "location": {
             "column": 13,
-            "row": 737
+            "row": 776
           }
         },
         {
           "content": ")",
           "end_location": {
             "column": 151,
-            "row": 738
+            "row": 777
           },
           "location": {
             "column": 151,
-            "row": 738
+            "row": 777
           }
         }
       ],
@@ -4369,11 +4450,11 @@
     },
     "location": {
       "column": 13,
-      "row": 737
+      "row": 776
     },
     "message": "Unparenthesized implicit string concatenation in collection",
     "name": "implicit-string-concatenation-in-collection-literal",
-    "noqa_row": 737,
+    "noqa_row": 776,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
   },
@@ -4382,9 +4463,9 @@
     "code": "ISC004",
     "end_location": {
       "column": 162,
-      "row": 743
+      "row": 782
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_replies.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_replies.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -4392,22 +4473,22 @@
           "content": "(",
           "end_location": {
             "column": 13,
-            "row": 742
+            "row": 781
           },
           "location": {
             "column": 13,
-            "row": 742
+            "row": 781
           }
         },
         {
           "content": ")",
           "end_location": {
             "column": 162,
-            "row": 743
+            "row": 782
           },
           "location": {
             "column": 162,
-            "row": 743
+            "row": 782
           }
         }
       ],
@@ -4415,11 +4496,11 @@
     },
     "location": {
       "column": 13,
-      "row": 742
+      "row": 781
     },
     "message": "Unparenthesized implicit string concatenation in collection",
     "name": "implicit-string-concatenation-in-collection-literal",
-    "noqa_row": 742,
+    "noqa_row": 781,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
   },
@@ -4428,9 +4509,9 @@
     "code": "ISC004",
     "end_location": {
       "column": 134,
-      "row": 745
+      "row": 784
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_replies.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_replies.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -4438,22 +4519,22 @@
           "content": "(",
           "end_location": {
             "column": 13,
-            "row": 744
+            "row": 783
           },
           "location": {
             "column": 13,
-            "row": 744
+            "row": 783
           }
         },
         {
           "content": ")",
           "end_location": {
             "column": 134,
-            "row": 745
+            "row": 784
           },
           "location": {
             "column": 134,
-            "row": 745
+            "row": 784
           }
         }
       ],
@@ -4461,11 +4542,11 @@
     },
     "location": {
       "column": 13,
-      "row": 744
+      "row": 783
     },
     "message": "Unparenthesized implicit string concatenation in collection",
     "name": "implicit-string-concatenation-in-collection-literal",
-    "noqa_row": 744,
+    "noqa_row": 783,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
   },
@@ -4474,9 +4555,9 @@
     "code": "ISC004",
     "end_location": {
       "column": 115,
-      "row": 752
+      "row": 791
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_replies.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_replies.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -4484,22 +4565,22 @@
           "content": "(",
           "end_location": {
             "column": 22,
-            "row": 751
+            "row": 790
           },
           "location": {
             "column": 22,
-            "row": 751
+            "row": 790
           }
         },
         {
           "content": ")",
           "end_location": {
             "column": 115,
-            "row": 752
+            "row": 791
           },
           "location": {
             "column": 115,
-            "row": 752
+            "row": 791
           }
         }
       ],
@@ -4507,11 +4588,11 @@
     },
     "location": {
       "column": 22,
-      "row": 751
+      "row": 790
     },
     "message": "Unparenthesized implicit string concatenation in collection",
     "name": "implicit-string-concatenation-in-collection-literal",
-    "noqa_row": 751,
+    "noqa_row": 790,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
   },
@@ -4520,9 +4601,9 @@
     "code": "ISC004",
     "end_location": {
       "column": 131,
-      "row": 754
+      "row": 793
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_replies.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_replies.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -4530,22 +4611,22 @@
           "content": "(",
           "end_location": {
             "column": 22,
-            "row": 753
+            "row": 792
           },
           "location": {
             "column": 22,
-            "row": 753
+            "row": 792
           }
         },
         {
           "content": ")",
           "end_location": {
             "column": 131,
-            "row": 754
+            "row": 793
           },
           "location": {
             "column": 131,
-            "row": 754
+            "row": 793
           }
         }
       ],
@@ -4553,11 +4634,11 @@
     },
     "location": {
       "column": 22,
-      "row": 753
+      "row": 792
     },
     "message": "Unparenthesized implicit string concatenation in collection",
     "name": "implicit-string-concatenation-in-collection-literal",
-    "noqa_row": 753,
+    "noqa_row": 792,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
   },
@@ -4566,9 +4647,9 @@
     "code": "ISC004",
     "end_location": {
       "column": 115,
-      "row": 760
+      "row": 799
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_replies.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_replies.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -4576,22 +4657,22 @@
           "content": "(",
           "end_location": {
             "column": 22,
-            "row": 759
+            "row": 798
           },
           "location": {
             "column": 22,
-            "row": 759
+            "row": 798
           }
         },
         {
           "content": ")",
           "end_location": {
             "column": 115,
-            "row": 760
+            "row": 799
           },
           "location": {
             "column": 115,
-            "row": 760
+            "row": 799
           }
         }
       ],
@@ -4599,11 +4680,11 @@
     },
     "location": {
       "column": 22,
-      "row": 759
+      "row": 798
     },
     "message": "Unparenthesized implicit string concatenation in collection",
     "name": "implicit-string-concatenation-in-collection-literal",
-    "noqa_row": 759,
+    "noqa_row": 798,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
   },
@@ -4612,9 +4693,9 @@
     "code": "ISC004",
     "end_location": {
       "column": 77,
-      "row": 763
+      "row": 802
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_replies.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_replies.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -4622,22 +4703,22 @@
           "content": "(",
           "end_location": {
             "column": 22,
-            "row": 762
+            "row": 801
           },
           "location": {
             "column": 22,
-            "row": 762
+            "row": 801
           }
         },
         {
           "content": ")",
           "end_location": {
             "column": 77,
-            "row": 763
+            "row": 802
           },
           "location": {
             "column": 77,
-            "row": 763
+            "row": 802
           }
         }
       ],
@@ -4645,11 +4726,11 @@
     },
     "location": {
       "column": 22,
-      "row": 762
+      "row": 801
     },
     "message": "Unparenthesized implicit string concatenation in collection",
     "name": "implicit-string-concatenation-in-collection-literal",
-    "noqa_row": 762,
+    "noqa_row": 801,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
   },
@@ -4658,9 +4739,9 @@
     "code": "ISC004",
     "end_location": {
       "column": 131,
-      "row": 765
+      "row": 804
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_replies.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_replies.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -4668,22 +4749,22 @@
           "content": "(",
           "end_location": {
             "column": 22,
-            "row": 764
+            "row": 803
           },
           "location": {
             "column": 22,
-            "row": 764
+            "row": 803
           }
         },
         {
           "content": ")",
           "end_location": {
             "column": 131,
-            "row": 765
+            "row": 804
           },
           "location": {
             "column": 131,
-            "row": 765
+            "row": 804
           }
         }
       ],
@@ -4691,11 +4772,11 @@
     },
     "location": {
       "column": 22,
-      "row": 764
+      "row": 803
     },
     "message": "Unparenthesized implicit string concatenation in collection",
     "name": "implicit-string-concatenation-in-collection-literal",
-    "noqa_row": 764,
+    "noqa_row": 803,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
   },
@@ -4704,9 +4785,9 @@
     "code": "ISC004",
     "end_location": {
       "column": 168,
-      "row": 771
+      "row": 810
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_replies.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_replies.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -4714,22 +4795,22 @@
           "content": "(",
           "end_location": {
             "column": 22,
-            "row": 770
+            "row": 809
           },
           "location": {
             "column": 22,
-            "row": 770
+            "row": 809
           }
         },
         {
           "content": ")",
           "end_location": {
             "column": 168,
-            "row": 771
+            "row": 810
           },
           "location": {
             "column": 168,
-            "row": 771
+            "row": 810
           }
         }
       ],
@@ -4737,11 +4818,11 @@
     },
     "location": {
       "column": 22,
-      "row": 770
+      "row": 809
     },
     "message": "Unparenthesized implicit string concatenation in collection",
     "name": "implicit-string-concatenation-in-collection-literal",
-    "noqa_row": 770,
+    "noqa_row": 809,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
   },
@@ -4750,9 +4831,9 @@
     "code": "ISC004",
     "end_location": {
       "column": 63,
-      "row": 773
+      "row": 812
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_replies.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_replies.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -4760,22 +4841,22 @@
           "content": "(",
           "end_location": {
             "column": 22,
-            "row": 772
+            "row": 811
           },
           "location": {
             "column": 22,
-            "row": 772
+            "row": 811
           }
         },
         {
           "content": ")",
           "end_location": {
             "column": 63,
-            "row": 773
+            "row": 812
           },
           "location": {
             "column": 63,
-            "row": 773
+            "row": 812
           }
         }
       ],
@@ -4783,11 +4864,11 @@
     },
     "location": {
       "column": 22,
-      "row": 772
+      "row": 811
     },
     "message": "Unparenthesized implicit string concatenation in collection",
     "name": "implicit-string-concatenation-in-collection-literal",
-    "noqa_row": 772,
+    "noqa_row": 811,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
   },
@@ -4796,9 +4877,9 @@
     "code": "ISC004",
     "end_location": {
       "column": 174,
-      "row": 778
+      "row": 817
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_replies.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_replies.py",
     "fix": {
       "applicability": "unsafe",
       "edits": [
@@ -4806,22 +4887,22 @@
           "content": "(",
           "end_location": {
             "column": 22,
-            "row": 777
+            "row": 816
           },
           "location": {
             "column": 22,
-            "row": 777
+            "row": 816
           }
         },
         {
           "content": ")",
           "end_location": {
             "column": 174,
-            "row": 778
+            "row": 817
           },
           "location": {
             "column": 174,
-            "row": 778
+            "row": 817
           }
         }
       ],
@@ -4829,11 +4910,471 @@
     },
     "location": {
       "column": 22,
-      "row": 777
+      "row": 816
     },
     "message": "Unparenthesized implicit string concatenation in collection",
     "name": "implicit-string-concatenation-in-collection-literal",
-    "noqa_row": 777,
+    "noqa_row": 816,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
+  },
+  {
+    "cell": null,
+    "code": "ISC004",
+    "end_location": {
+      "column": 47,
+      "row": 894
+    },
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_replies.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "(",
+          "end_location": {
+            "column": 14,
+            "row": 892
+          },
+          "location": {
+            "column": 14,
+            "row": 892
+          }
+        },
+        {
+          "content": ")",
+          "end_location": {
+            "column": 47,
+            "row": 894
+          },
+          "location": {
+            "column": 47,
+            "row": 894
+          }
+        }
+      ],
+      "message": "Did you forget a comma?"
+    },
+    "location": {
+      "column": 14,
+      "row": 892
+    },
+    "message": "Unparenthesized implicit string concatenation in collection",
+    "name": "implicit-string-concatenation-in-collection-literal",
+    "noqa_row": 892,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
+  },
+  {
+    "cell": null,
+    "code": "ISC004",
+    "end_location": {
+      "column": 83,
+      "row": 896
+    },
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_replies.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "(",
+          "end_location": {
+            "column": 14,
+            "row": 895
+          },
+          "location": {
+            "column": 14,
+            "row": 895
+          }
+        },
+        {
+          "content": ")",
+          "end_location": {
+            "column": 83,
+            "row": 896
+          },
+          "location": {
+            "column": 83,
+            "row": 896
+          }
+        }
+      ],
+      "message": "Did you forget a comma?"
+    },
+    "location": {
+      "column": 14,
+      "row": 895
+    },
+    "message": "Unparenthesized implicit string concatenation in collection",
+    "name": "implicit-string-concatenation-in-collection-literal",
+    "noqa_row": 895,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
+  },
+  {
+    "cell": null,
+    "code": "ISC004",
+    "end_location": {
+      "column": 39,
+      "row": 898
+    },
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_replies.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "(",
+          "end_location": {
+            "column": 14,
+            "row": 897
+          },
+          "location": {
+            "column": 14,
+            "row": 897
+          }
+        },
+        {
+          "content": ")",
+          "end_location": {
+            "column": 39,
+            "row": 898
+          },
+          "location": {
+            "column": 39,
+            "row": 898
+          }
+        }
+      ],
+      "message": "Did you forget a comma?"
+    },
+    "location": {
+      "column": 14,
+      "row": 897
+    },
+    "message": "Unparenthesized implicit string concatenation in collection",
+    "name": "implicit-string-concatenation-in-collection-literal",
+    "noqa_row": 897,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
+  },
+  {
+    "cell": null,
+    "code": "ISC004",
+    "end_location": {
+      "column": 32,
+      "row": 900
+    },
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_replies.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "(",
+          "end_location": {
+            "column": 14,
+            "row": 899
+          },
+          "location": {
+            "column": 14,
+            "row": 899
+          }
+        },
+        {
+          "content": ")",
+          "end_location": {
+            "column": 32,
+            "row": 900
+          },
+          "location": {
+            "column": 32,
+            "row": 900
+          }
+        }
+      ],
+      "message": "Did you forget a comma?"
+    },
+    "location": {
+      "column": 14,
+      "row": 899
+    },
+    "message": "Unparenthesized implicit string concatenation in collection",
+    "name": "implicit-string-concatenation-in-collection-literal",
+    "noqa_row": 899,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
+  },
+  {
+    "cell": null,
+    "code": "ISC004",
+    "end_location": {
+      "column": 92,
+      "row": 902
+    },
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_replies.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "(",
+          "end_location": {
+            "column": 14,
+            "row": 901
+          },
+          "location": {
+            "column": 14,
+            "row": 901
+          }
+        },
+        {
+          "content": ")",
+          "end_location": {
+            "column": 92,
+            "row": 902
+          },
+          "location": {
+            "column": 92,
+            "row": 902
+          }
+        }
+      ],
+      "message": "Did you forget a comma?"
+    },
+    "location": {
+      "column": 14,
+      "row": 901
+    },
+    "message": "Unparenthesized implicit string concatenation in collection",
+    "name": "implicit-string-concatenation-in-collection-literal",
+    "noqa_row": 901,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
+  },
+  {
+    "cell": null,
+    "code": "ISC004",
+    "end_location": {
+      "column": 133,
+      "row": 904
+    },
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_replies.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "(",
+          "end_location": {
+            "column": 14,
+            "row": 903
+          },
+          "location": {
+            "column": 14,
+            "row": 903
+          }
+        },
+        {
+          "content": ")",
+          "end_location": {
+            "column": 133,
+            "row": 904
+          },
+          "location": {
+            "column": 133,
+            "row": 904
+          }
+        }
+      ],
+      "message": "Did you forget a comma?"
+    },
+    "location": {
+      "column": 14,
+      "row": 903
+    },
+    "message": "Unparenthesized implicit string concatenation in collection",
+    "name": "implicit-string-concatenation-in-collection-literal",
+    "noqa_row": 903,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
+  },
+  {
+    "cell": null,
+    "code": "ISC004",
+    "end_location": {
+      "column": 53,
+      "row": 907
+    },
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_replies.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "(",
+          "end_location": {
+            "column": 14,
+            "row": 906
+          },
+          "location": {
+            "column": 14,
+            "row": 906
+          }
+        },
+        {
+          "content": ")",
+          "end_location": {
+            "column": 53,
+            "row": 907
+          },
+          "location": {
+            "column": 53,
+            "row": 907
+          }
+        }
+      ],
+      "message": "Did you forget a comma?"
+    },
+    "location": {
+      "column": 14,
+      "row": 906
+    },
+    "message": "Unparenthesized implicit string concatenation in collection",
+    "name": "implicit-string-concatenation-in-collection-literal",
+    "noqa_row": 906,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
+  },
+  {
+    "cell": null,
+    "code": "ISC004",
+    "end_location": {
+      "column": 109,
+      "row": 909
+    },
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_replies.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "(",
+          "end_location": {
+            "column": 14,
+            "row": 908
+          },
+          "location": {
+            "column": 14,
+            "row": 908
+          }
+        },
+        {
+          "content": ")",
+          "end_location": {
+            "column": 109,
+            "row": 909
+          },
+          "location": {
+            "column": 109,
+            "row": 909
+          }
+        }
+      ],
+      "message": "Did you forget a comma?"
+    },
+    "location": {
+      "column": 14,
+      "row": 908
+    },
+    "message": "Unparenthesized implicit string concatenation in collection",
+    "name": "implicit-string-concatenation-in-collection-literal",
+    "noqa_row": 908,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
+  },
+  {
+    "cell": null,
+    "code": "ISC004",
+    "end_location": {
+      "column": 101,
+      "row": 911
+    },
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_replies.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "(",
+          "end_location": {
+            "column": 14,
+            "row": 910
+          },
+          "location": {
+            "column": 14,
+            "row": 910
+          }
+        },
+        {
+          "content": ")",
+          "end_location": {
+            "column": 101,
+            "row": 911
+          },
+          "location": {
+            "column": 101,
+            "row": 911
+          }
+        }
+      ],
+      "message": "Did you forget a comma?"
+    },
+    "location": {
+      "column": 14,
+      "row": 910
+    },
+    "message": "Unparenthesized implicit string concatenation in collection",
+    "name": "implicit-string-concatenation-in-collection-literal",
+    "noqa_row": 910,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
+  },
+  {
+    "cell": null,
+    "code": "ISC004",
+    "end_location": {
+      "column": 33,
+      "row": 920
+    },
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_replies.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "(",
+          "end_location": {
+            "column": 14,
+            "row": 919
+          },
+          "location": {
+            "column": 14,
+            "row": 919
+          }
+        },
+        {
+          "content": ")",
+          "end_location": {
+            "column": 33,
+            "row": 920
+          },
+          "location": {
+            "column": 33,
+            "row": 920
+          }
+        }
+      ],
+      "message": "Did you forget a comma?"
+    },
+    "location": {
+      "column": 14,
+      "row": 919
+    },
+    "message": "Unparenthesized implicit string concatenation in collection",
+    "name": "implicit-string-concatenation-in-collection-literal",
+    "noqa_row": 919,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/implicit-string-concatenation-in-collection-literal"
   },
@@ -4844,7 +5385,7 @@
       "column": 39,
       "row": 11
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_reply_only.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_reply_only.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -4879,7 +5420,7 @@
       "column": 36,
       "row": 15
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_repository.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_repository.py",
     "fix": {
       "applicability": "displayonly",
       "edits": [
@@ -4914,7 +5455,7 @@
       "column": 29,
       "row": 14
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_requests.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_requests.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -4949,7 +5490,7 @@
       "column": 29,
       "row": 21
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_safekeeping.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_safekeeping.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -4984,7 +5525,7 @@
       "column": 26,
       "row": 29
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_safekeeping.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_safekeeping.py",
     "fix": {
       "applicability": "displayonly",
       "edits": [
@@ -5019,7 +5560,7 @@
       "column": 66,
       "row": 107
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_safekeeping.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_safekeeping.py",
     "fix": null,
     "location": {
       "column": 9,
@@ -5038,7 +5579,7 @@
       "column": 48,
       "row": 159
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_safekeeping.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_safekeeping.py",
     "fix": null,
     "location": {
       "column": 9,
@@ -5057,7 +5598,7 @@
       "column": 48,
       "row": 162
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_safekeeping.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_safekeeping.py",
     "fix": null,
     "location": {
       "column": 9,
@@ -5076,7 +5617,7 @@
       "column": 39,
       "row": 14
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_sending.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_sending.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -5111,7 +5652,7 @@
       "column": 55,
       "row": 50
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_sending.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_sending.py",
     "fix": null,
     "location": {
       "column": 13,
@@ -5128,17 +5669,17 @@
     "code": "B023",
     "end_location": {
       "column": 73,
-      "row": 95
+      "row": 96
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_sending.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_sending.py",
     "fix": null,
     "location": {
       "column": 68,
-      "row": 95
+      "row": 96
     },
     "message": "Function definition does not bind loop variable `asked`",
     "name": "function-uses-loop-variable",
-    "noqa_row": 96,
+    "noqa_row": 97,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/function-uses-loop-variable"
   },
@@ -5147,17 +5688,17 @@
     "code": "B023",
     "end_location": {
       "column": 104,
-      "row": 95
+      "row": 96
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_sending.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_sending.py",
     "fix": null,
     "location": {
       "column": 97,
-      "row": 95
+      "row": 96
     },
     "message": "Function definition does not bind loop variable `answers`",
     "name": "function-uses-loop-variable",
-    "noqa_row": 96,
+    "noqa_row": 97,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/function-uses-loop-variable"
   },
@@ -5166,17 +5707,17 @@
     "code": "B023",
     "end_location": {
       "column": 79,
-      "row": 96
+      "row": 97
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_sending.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_sending.py",
     "fix": null,
     "location": {
       "column": 74,
-      "row": 96
+      "row": 97
     },
     "message": "Function definition does not bind loop variable `asked`",
     "name": "function-uses-loop-variable",
-    "noqa_row": 96,
+    "noqa_row": 97,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/function-uses-loop-variable"
   },
@@ -5185,17 +5726,17 @@
     "code": "B023",
     "end_location": {
       "column": 73,
-      "row": 118
+      "row": 119
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_sending.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_sending.py",
     "fix": null,
     "location": {
       "column": 68,
-      "row": 118
+      "row": 119
     },
     "message": "Function definition does not bind loop variable `asked`",
     "name": "function-uses-loop-variable",
-    "noqa_row": 119,
+    "noqa_row": 120,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/function-uses-loop-variable"
   },
@@ -5204,17 +5745,17 @@
     "code": "B023",
     "end_location": {
       "column": 104,
-      "row": 118
+      "row": 119
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_sending.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_sending.py",
     "fix": null,
     "location": {
       "column": 97,
-      "row": 118
+      "row": 119
     },
     "message": "Function definition does not bind loop variable `answers`",
     "name": "function-uses-loop-variable",
-    "noqa_row": 119,
+    "noqa_row": 120,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/function-uses-loop-variable"
   },
@@ -5223,17 +5764,17 @@
     "code": "B023",
     "end_location": {
       "column": 79,
-      "row": 119
+      "row": 120
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_sending.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_sending.py",
     "fix": null,
     "location": {
       "column": 74,
-      "row": 119
+      "row": 120
     },
     "message": "Function definition does not bind loop variable `asked`",
     "name": "function-uses-loop-variable",
-    "noqa_row": 119,
+    "noqa_row": 120,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/function-uses-loop-variable"
   },
@@ -5242,9 +5783,9 @@
     "code": "I001",
     "end_location": {
       "column": 29,
-      "row": 264
+      "row": 265
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_sending.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_sending.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -5252,11 +5793,11 @@
           "content": "        import smtplib\n        import time\n",
           "end_location": {
             "column": 1,
-            "row": 265
+            "row": 266
           },
           "location": {
             "column": 1,
-            "row": 264
+            "row": 265
           }
         }
       ],
@@ -5264,11 +5805,11 @@
     },
     "location": {
       "column": 9,
-      "row": 264
+      "row": 265
     },
     "message": "Import block is un-sorted or un-formatted",
     "name": "unsorted-imports",
-    "noqa_row": 264,
+    "noqa_row": 265,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
   },
@@ -5277,9 +5818,9 @@
     "code": "I001",
     "end_location": {
       "column": 29,
-      "row": 287
+      "row": 288
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_sending.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_sending.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -5287,11 +5828,11 @@
           "content": "        import smtplib\n        import time\n",
           "end_location": {
             "column": 1,
-            "row": 288
+            "row": 289
           },
           "location": {
             "column": 1,
-            "row": 287
+            "row": 288
           }
         }
       ],
@@ -5299,11 +5840,11 @@
     },
     "location": {
       "column": 9,
-      "row": 287
+      "row": 288
     },
     "message": "Import block is un-sorted or un-formatted",
     "name": "unsorted-imports",
-    "noqa_row": 287,
+    "noqa_row": 288,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
   },
@@ -5312,9 +5853,9 @@
     "code": "UP012",
     "end_location": {
       "column": 153,
-      "row": 301
+      "row": 302
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_sending.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_sending.py",
     "fix": {
       "applicability": "safe",
       "edits": [
@@ -5322,11 +5863,11 @@
           "content": "b'Spamschutz: Der Versand ist auf 50 E-Mails pro Stunde begrenzt.'",
           "end_location": {
             "column": 153,
-            "row": 301
+            "row": 302
           },
           "location": {
             "column": 79,
-            "row": 301
+            "row": 302
           }
         }
       ],
@@ -5334,11 +5875,11 @@
     },
     "location": {
       "column": 79,
-      "row": 301
+      "row": 302
     },
     "message": "Unnecessary call to `encode` as UTF-8",
     "name": "unnecessary-encode-utf8",
-    "noqa_row": 301,
+    "noqa_row": 302,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/unnecessary-encode-utf8"
   },
@@ -5347,17 +5888,17 @@
     "code": "SIM117",
     "end_location": {
       "column": 60,
-      "row": 306
+      "row": 307
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_sending.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_sending.py",
     "fix": null,
     "location": {
       "column": 9,
-      "row": 305
+      "row": 306
     },
     "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements",
     "name": "multiple-with-statements",
-    "noqa_row": 305,
+    "noqa_row": 306,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/multiple-with-statements"
   },
@@ -5366,17 +5907,17 @@
     "code": "SIM117",
     "end_location": {
       "column": 60,
-      "row": 325
+      "row": 326
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_sending.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_sending.py",
     "fix": null,
     "location": {
       "column": 9,
-      "row": 324
+      "row": 325
     },
     "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements",
     "name": "multiple-with-statements",
-    "noqa_row": 324,
+    "noqa_row": 325,
     "severity": "error",
     "url": "https://docs.astral.sh/ruff/rules/multiple-with-statements"
   },
@@ -5387,7 +5928,7 @@
       "column": 29,
       "row": 12
     },
-    "filename": "/tmp/tmp.lpT3oJMgYc/src/tests/test_simplelogin.py",
+    "filename": "/tmp/tmp.YiE0QPq1Da/src/tests/test_simplelogin.py",
     "fix": {
       "applicability": "safe",
       "edits": [

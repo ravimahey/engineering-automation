@@ -8,9 +8,9 @@ Static lint scan (ruff 0.17.7, `check --isolated`, default rules) of public repo
 | :--- | ---: | :--- | ---: |
 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | 549 | `UP031` (361), `RUF059` (34), `RUF100` (29) | 35 |
 | [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG) | 1 | `I001` (1) | 1 |
-| [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 164 | `I001` (36), `C408` (30), `ISC004` (24) | 42 |
-| [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | 563 | `I001` (168), `RUF059` (126), `PLW1510` (57) | 178 |
-| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 597 | `C408` (164), `RUF059` (82), `BLE001` (78) | 128 |
+| [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 176 | `I001` (36), `ISC004` (35), `C408` (30) | 43 |
+| [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | 571 | `I001` (170), `RUF059` (128), `PLW1510` (61) | 181 |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 866 | `C408` (242), `RUF059` (179), `I001` (91) | 174 |
 
 ## Details
 
@@ -267,33 +267,33 @@ _349 more issues not shown in Markdown; see the JSON report._
 | `cloudmail.py` | 80 | `FURB162` | Unnecessary timezone replacement with zero offset |
 | `commands.py` | 3 | `I001` | Import block is un-sorted or un-formatted |
 | `commands.py` | 146 | `UP032` | Use f-string instead of `format` call |
-| `commands.py` | 168 | `UP032` | Use f-string instead of `format` call |
-| `commands.py` | 296 | `PLC3002` | Lambda expression called directly. Execute the expression inline instead. |
-| `commands.py` | 538 | `SIM210` | Use `bool(...)` instead of `True if ... else False` |
+| `commands.py` | 169 | `UP032` | Use f-string instead of `format` call |
+| `commands.py` | 297 | `PLC3002` | Lambda expression called directly. Execute the expression inline instead. |
+| `commands.py` | 541 | `SIM210` | Use `bool(...)` instead of `True if ... else False` |
 | `formcheck.py` | 3 | `I001` | Import block is un-sorted or un-formatted |
 | `inbound.py` | 3 | `I001` | Import block is un-sorted or un-formatted |
 | `inbound.py` | 62 | `UP031` | Use format specifiers instead of percent format |
 | `inbound.py` | 62 | `SIM905` | Consider using a list literal instead of `str.split` |
-| `inbound.py` | 125 | `BLE001` | Do not catch blind exception: `Exception` |
-| `inbound.py` | 168 | `FURB167` | Use of regular expression alias `re.M` |
-| `inbound.py` | 267 | `BLE001` | Do not catch blind exception: `Exception` |
-| `inbound.py` | 307 | `S112` | `try`-`except`-`continue` detected, consider logging the exception |
-| `inbound.py` | 307 | `BLE001` | Do not catch blind exception: `Exception` |
+| `inbound.py` | 144 | `BLE001` | Do not catch blind exception: `Exception` |
+| `inbound.py` | 187 | `FURB167` | Use of regular expression alias `re.M` |
+| `inbound.py` | 291 | `BLE001` | Do not catch blind exception: `Exception` |
+| `inbound.py` | 331 | `S112` | `try`-`except`-`continue` detected, consider logging the exception |
+| `inbound.py` | 331 | `BLE001` | Do not catch blind exception: `Exception` |
 | `intro.py` | 3 | `I001` | Import block is un-sorted or un-formatted |
 | `intro.py` | 130 | `UP031` | Use format specifiers instead of percent format |
 | `intro.py` | 157 | `UP031` | Use format specifiers instead of percent format |
 | `intro.py` | 162 | `UP031` | Use format specifiers instead of percent format |
 | `laws.py` | 3 | `I001` | Import block is un-sorted or un-formatted |
-| `laws.py` | 326 | `ISC004` | Unparenthesized implicit string concatenation in collection |
-| `laws.py` | 352 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `laws.py` | 331 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `laws.py` | 358 | `ISC004` | Unparenthesized implicit string concatenation in collection |
 | `mailsettings.py` | 3 | `I001` | Import block is un-sorted or un-formatted |
 | `mcp_server.py` | 3 | `I001` | Import block is un-sorted or un-formatted |
 | `mcp_server.py` | 18 | `ISC004` | Unparenthesized implicit string concatenation in collection |
 | `mcp_server.py` | 23 | `ISC004` | Unparenthesized implicit string concatenation in collection |
 | `mcp_server.py` | 32 | `ISC004` | Unparenthesized implicit string concatenation in collection |
 | `mcp_server.py` | 41 | `ISC004` | Unparenthesized implicit string concatenation in collection |
-| `mcp_server.py` | 169 | `BLE001` | Do not catch blind exception: `Exception` |
-| `mcp_server.py` | 182 | `BLE001` | Do not catch blind exception: `Exception` |
+| `mcp_server.py` | 171 | `BLE001` | Do not catch blind exception: `Exception` |
+| `mcp_server.py` | 184 | `BLE001` | Do not catch blind exception: `Exception` |
 | `menu.py` | 3 | `I001` | Import block is un-sorted or un-formatted |
 | `menu.py` | 54 | `B023` | Function definition does not bind loop variable `number` |
 | `menu.py` | 55 | `B023` | Function definition does not bind loop variable `number` |
@@ -304,25 +304,26 @@ _349 more issues not shown in Markdown; see the JSON report._
 | `registry.py` | 198 | `BLE001` | Do not catch blind exception: `Exception` |
 | `replies.py` | 3 | `I001` | Import block is un-sorted or un-formatted |
 | `replies.py` | 27 | `ISC004` | Unparenthesized implicit string concatenation in collection |
-| `replies.py` | 30 | `ISC004` | Unparenthesized implicit string concatenation in collection |
-| `replies.py` | 38 | `ISC004` | Unparenthesized implicit string concatenation in collection |
-| `replies.py` | 53 | `ISC004` | Unparenthesized implicit string concatenation in collection |
-| `replies.py` | 64 | `ISC004` | Unparenthesized implicit string concatenation in collection |
-| `replies.py` | 217 | `SIM905` | Consider using a list literal instead of `str.split` |
-| `replies.py` | 292 | `FURB167` | Use of regular expression alias `re.I` |
-| `replies.py` | 294 | `FURB167` | Use of regular expression alias `re.I` |
-| `replies.py` | 402 | `FURB167` | Use of regular expression alias `re.I` |
-| `replies.py` | 449 | `FURB167` | Use of regular expression alias `re.I` |
-| `replies.py` | 489 | `FURB167` | Use of regular expression alias `re.I` |
+| `replies.py` | 31 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `replies.py` | 39 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `replies.py` | 55 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `replies.py` | 63 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `replies.py` | 74 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `replies.py` | 240 | `SIM905` | Consider using a list literal instead of `str.split` |
+| `replies.py` | 320 | `FURB167` | Use of regular expression alias `re.I` |
+| `replies.py` | 322 | `FURB167` | Use of regular expression alias `re.I` |
+| `replies.py` | 430 | `FURB167` | Use of regular expression alias `re.I` |
+| `replies.py` | 477 | `FURB167` | Use of regular expression alias `re.I` |
+| `replies.py` | 517 | `FURB167` | Use of regular expression alias `re.I` |
 | `roster.py` | 3 | `I001` | Import block is un-sorted or un-formatted |
-| `roster.py` | 87 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `roster.py` | 87 | `BLE001` | Do not catch blind exception: `Exception` |
+| `roster.py` | 98 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
+| `roster.py` | 98 | `BLE001` | Do not catch blind exception: `Exception` |
 | `storage.py` | 3 | `I001` | Import block is un-sorted or un-formatted |
 | `storage.py` | 158 | `SIM115` | Use a context manager for opening files |
 | `tracker.py` | 3 | `I001` | Import block is un-sorted or un-formatted |
-| `tracker.py` | 125 | `B023` | Function definition does not bind loop variable `ref` |
-| `tracker.py` | 331 | `BLE001` | Do not catch blind exception: `Exception` |
+| `tracker.py` | 128 | `B023` | Function definition does not bind loop variable `ref` |
 | `tracker.py` | 341 | `BLE001` | Do not catch blind exception: `Exception` |
+| `tracker.py` | 353 | `BLE001` | Do not catch blind exception: `Exception` |
 | `vault.py` | 27 | `UP022` | Prefer `capture_output` over sending `stdout` and `stderr` to `PIPE` |
 | `support.py` | 3 | `I001` | Import block is un-sorted or un-formatted |
 | `test_agent_intro.py` | 1 | `I001` | Import block is un-sorted or un-formatted |
@@ -345,12 +346,13 @@ _349 more issues not shown in Markdown; see the JSON report._
 | `test_hardening.py` | 73 | `PIE807` | Prefer `dict` over useless lambda |
 | `test_hardening.py` | 101 | `PIE807` | Prefer `dict` over useless lambda |
 | `test_hardening.py` | 138 | `SIM117` | Use a single `with` statement with multiple contexts instead of nested `with` statements |
+| `test_inbox.py` | 191 | `RUF059` | Unpacked variable `calls` is never used |
 | `test_launcher.py` | 23 | `PLW1510` | `subprocess.run` without explicit `check` argument |
 | `test_letters.py` | 38 | `C401` | Unnecessary generator (rewrite as a set comprehension) |
 | `test_letters.py` | 49 | `UP012` | Unnecessary UTF-8 `encoding` argument to `encode` |
 | `test_letters.py` | 221 | `UP017` | Use `datetime.UTC` alias |
 | `test_letters.py` | 242 | `UP017` | Use `datetime.UTC` alias |
-| `test_letters.py` | 305 | `UP017` | Use `datetime.UTC` alias |
+| `test_letters.py` | 321 | `UP017` | Use `datetime.UTC` alias |
 | `test_mailsettings.py` | 3 | `I001` | Import block is un-sorted or un-formatted |
 | `test_navigation.py` | 84 | `UP020` | Use builtin `open` |
 | `test_navigation.py` | 84 | `SIM115` | Use a context manager for opening files |
@@ -362,17 +364,27 @@ _349 more issues not shown in Markdown; see the JSON report._
 | `test_profile.py` | 124 | `B023` | Function definition does not bind loop variable `answers` |
 | `test_replies.py` | 3 | `I001` | Import block is un-sorted or un-formatted |
 | `test_replies.py` | 244 | `ISC004` | Unparenthesized implicit string concatenation in collection |
-| `test_replies.py` | 737 | `ISC004` | Unparenthesized implicit string concatenation in collection |
-| `test_replies.py` | 742 | `ISC004` | Unparenthesized implicit string concatenation in collection |
-| `test_replies.py` | 744 | `ISC004` | Unparenthesized implicit string concatenation in collection |
-| `test_replies.py` | 751 | `ISC004` | Unparenthesized implicit string concatenation in collection |
-| `test_replies.py` | 753 | `ISC004` | Unparenthesized implicit string concatenation in collection |
-| `test_replies.py` | 759 | `ISC004` | Unparenthesized implicit string concatenation in collection |
-| `test_replies.py` | 762 | `ISC004` | Unparenthesized implicit string concatenation in collection |
-| `test_replies.py` | 764 | `ISC004` | Unparenthesized implicit string concatenation in collection |
-| `test_replies.py` | 770 | `ISC004` | Unparenthesized implicit string concatenation in collection |
-| `test_replies.py` | 772 | `ISC004` | Unparenthesized implicit string concatenation in collection |
-| `test_replies.py` | 777 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `test_replies.py` | 776 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `test_replies.py` | 781 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `test_replies.py` | 783 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `test_replies.py` | 790 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `test_replies.py` | 792 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `test_replies.py` | 798 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `test_replies.py` | 801 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `test_replies.py` | 803 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `test_replies.py` | 809 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `test_replies.py` | 811 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `test_replies.py` | 816 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `test_replies.py` | 892 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `test_replies.py` | 895 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `test_replies.py` | 897 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `test_replies.py` | 899 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `test_replies.py` | 901 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `test_replies.py` | 903 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `test_replies.py` | 906 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `test_replies.py` | 908 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `test_replies.py` | 910 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `test_replies.py` | 919 | `ISC004` | Unparenthesized implicit string concatenation in collection |
 | `test_reply_only.py` | 3 | `I001` | Import block is un-sorted or un-formatted |
 | `test_repository.py` | 15 | `PLW1510` | `subprocess.run` without explicit `check` argument |
 | `test_requests.py` | 3 | `I001` | Import block is un-sorted or un-formatted |
@@ -383,17 +395,17 @@ _349 more issues not shown in Markdown; see the JSON report._
 | `test_safekeeping.py` | 161 | `SIM117` | Use a single `with` statement with multiple contexts instead of nested `with` statements |
 | `test_sending.py` | 3 | `I001` | Import block is un-sorted or un-formatted |
 | `test_sending.py` | 48 | `SIM117` | Use a single `with` statement with multiple contexts instead of nested `with` statements |
-| `test_sending.py` | 95 | `B023` | Function definition does not bind loop variable `asked` |
-| `test_sending.py` | 95 | `B023` | Function definition does not bind loop variable `answers` |
 | `test_sending.py` | 96 | `B023` | Function definition does not bind loop variable `asked` |
-| `test_sending.py` | 118 | `B023` | Function definition does not bind loop variable `asked` |
-| `test_sending.py` | 118 | `B023` | Function definition does not bind loop variable `answers` |
+| `test_sending.py` | 96 | `B023` | Function definition does not bind loop variable `answers` |
+| `test_sending.py` | 97 | `B023` | Function definition does not bind loop variable `asked` |
 | `test_sending.py` | 119 | `B023` | Function definition does not bind loop variable `asked` |
-| `test_sending.py` | 264 | `I001` | Import block is un-sorted or un-formatted |
-| `test_sending.py` | 287 | `I001` | Import block is un-sorted or un-formatted |
-| `test_sending.py` | 301 | `UP012` | Unnecessary call to `encode` as UTF-8 |
-| `test_sending.py` | 305 | `SIM117` | Use a single `with` statement with multiple contexts instead of nested `with` statements |
-| `test_sending.py` | 324 | `SIM117` | Use a single `with` statement with multiple contexts instead of nested `with` statements |
+| `test_sending.py` | 119 | `B023` | Function definition does not bind loop variable `answers` |
+| `test_sending.py` | 120 | `B023` | Function definition does not bind loop variable `asked` |
+| `test_sending.py` | 265 | `I001` | Import block is un-sorted or un-formatted |
+| `test_sending.py` | 288 | `I001` | Import block is un-sorted or un-formatted |
+| `test_sending.py` | 302 | `UP012` | Unnecessary call to `encode` as UTF-8 |
+| `test_sending.py` | 306 | `SIM117` | Use a single `with` statement with multiple contexts instead of nested `with` statements |
+| `test_sending.py` | 325 | `SIM117` | Use a single `with` statement with multiple contexts instead of nested `with` statements |
 | `test_simplelogin.py` | 3 | `I001` | Import block is un-sorted or un-formatted |
 
 ### microsoft/FreeHand
@@ -415,22 +427,21 @@ _349 more issues not shown in Markdown; see the JSON report._
 | `acp.py` | 18 | `UP035` | Import from `collections.abc` instead: `Callable` |
 | `acp.py` | 279 | `BLE001` | Do not catch blind exception: `Exception` |
 | `acp_mcp.py` | 22 | `UP035` | Import from `collections.abc` instead: `Callable` |
-| `acp_mcp.py` | 38 | `TRY004` | Prefer `TypeError` exception for invalid type |
-| `acp_mcp.py` | 48 | `TRY004` | Prefer `TypeError` exception for invalid type |
-| `acp_mcp.py` | 89 | `TRY004` | Prefer `TypeError` exception for invalid type |
-| `acp_mcp.py` | 108 | `TRY004` | Prefer `TypeError` exception for invalid type |
-| `acp_mcp.py` | 132 | `PYI034` | `__enter__` methods in classes like `Remote` usually return `self` at runtime |
-| `acp_mcp.py` | 135 | `PYI036` | Star-args in `__exit__` should be annotated with `object` |
-| `acp_mcp.py` | 268 | `UP041` | Replace aliased errors with `TimeoutError` |
-| `acp_mcp.py` | 289 | `BLE001` | Do not catch blind exception: `Exception` |
-| `acp_mcp.py` | 322 | `BLE001` | Do not catch blind exception: `Exception` |
-| `acp_mcp.py` | 331 | `BLE001` | Do not catch blind exception: `Exception` |
-| `cli.py` | 116 | `ISC004` | Unparenthesized implicit string concatenation in collection |
-| `cli.py` | 345 | `UP031` | Use format specifiers instead of percent format |
-| `cli.py` | 734 | `I001` | Import block is un-sorted or un-formatted |
-| `cli.py` | 756 | `I001` | Import block is un-sorted or un-formatted |
-| `cli.py` | 1031 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `cli.py` | 1144 | `PLW1510` | `subprocess.run` without explicit `check` argument |
+| `acp_mcp.py` | 39 | `TRY004` | Prefer `TypeError` exception for invalid type |
+| `acp_mcp.py` | 49 | `TRY004` | Prefer `TypeError` exception for invalid type |
+| `acp_mcp.py` | 90 | `TRY004` | Prefer `TypeError` exception for invalid type |
+| `acp_mcp.py` | 109 | `TRY004` | Prefer `TypeError` exception for invalid type |
+| `acp_mcp.py` | 133 | `PYI034` | `__enter__` methods in classes like `Remote` usually return `self` at runtime |
+| `acp_mcp.py` | 136 | `PYI036` | Star-args in `__exit__` should be annotated with `object` |
+| `acp_mcp.py` | 269 | `UP041` | Replace aliased errors with `TimeoutError` |
+| `acp_mcp.py` | 290 | `BLE001` | Do not catch blind exception: `Exception` |
+| `acp_mcp.py` | 323 | `BLE001` | Do not catch blind exception: `Exception` |
+| `acp_mcp.py` | 332 | `BLE001` | Do not catch blind exception: `Exception` |
+| `cli.py` | 117 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `cli.py` | 346 | `UP031` | Use format specifiers instead of percent format |
+| `cli.py` | 758 | `I001` | Import block is un-sorted or un-formatted |
+| `cli.py` | 1033 | `PLW1510` | `subprocess.run` without explicit `check` argument |
+| `cli.py` | 1153 | `PLW1510` | `subprocess.run` without explicit `check` argument |
 | `connections.py` | 2 | `I001` | Import block is un-sorted or un-formatted |
 | `connections.py` | 351 | `BLE001` | Do not catch blind exception: `Exception` |
 | `control.py` | 20 | `UP035` | Import from `collections.abc` instead: `Callable` |
@@ -443,6 +454,7 @@ _349 more issues not shown in Markdown; see the JSON report._
 | `export.py` | 15 | `UP035` | Import from `collections.abc` instead: `Iterator` |
 | `export.py` | 49 | `PIE808` | Unnecessary `start` argument in `range` |
 | `export.py` | 271 | `PIE810` | Call `startswith` once with a `tuple` |
+| `gitflow.py` | 3 | `I001` | Import block is un-sorted or un-formatted |
 | `hooks.py` | 82 | `PLW1510` | `subprocess.run` without explicit `check` argument |
 | `html_preview.py` | 2 | `I001` | Import block is un-sorted or un-formatted |
 | `inputs.py` | 12 | `UP035` | Import from `collections.abc` instead: `Iterable` |
@@ -466,9 +478,9 @@ _349 more issues not shown in Markdown; see the JSON report._
 | `mcp.py` | 237 | `UP037` | Remove quotes from type annotation |
 | `mcp.py` | 249 | `PYI036` | Star-args in `__exit__` should be annotated with `object` |
 | `mcp.py` | 391 | `UP041` | Replace aliased errors with `TimeoutError` |
-| `mcp.py` | 476 | `PYI034` | `__enter__` methods in classes like `PersistentClient` usually return `self` at runtime |
-| `mcp.py` | 476 | `UP037` | Remove quotes from type annotation |
-| `mcp.py` | 480 | `PYI036` | Star-args in `__exit__` should be annotated with `object` |
+| `mcp.py` | 477 | `PYI034` | `__enter__` methods in classes like `PersistentClient` usually return `self` at runtime |
+| `mcp.py` | 477 | `UP037` | Remove quotes from type annotation |
+| `mcp.py` | 481 | `PYI036` | Star-args in `__exit__` should be annotated with `object` |
 | `modelicons.py` | 68 | `RUF100` | Unused `noqa` directive (non-enabled: `E731`) |
 | `modelmetadata.py` | 2 | `I001` | Import block is un-sorted or un-formatted |
 | `agent.py` | 46 | `UP035` | Import from `collections.abc` instead: `Callable`, `Iterator` |
@@ -481,25 +493,25 @@ _349 more issues not shown in Markdown; see the JSON report._
 | `agent.py` | 67 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
 | `agent.py` | 68 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
 | `agent.py` | 69 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `agent.py` | 373 | `FURB167` | Use of regular expression alias `re.I` |
-| `agent.py` | 568 | `FURB167` | Use of regular expression alias `re.I` |
-| `agent.py` | 570 | `FURB167` | Use of regular expression alias `re.I` |
-| `agent.py` | 582 | `FURB167` | Use of regular expression alias `re.I` |
-| `agent.py` | 640 | `FURB167` | Use of regular expression alias `re.I` |
-| `agent.py` | 640 | `FURB167` | Use of regular expression alias `re.S` |
-| `agent.py` | 784 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `agent.py` | 799 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `agent.py` | 815 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `agent.py` | 823 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `agent.py` | 905 | `TRY004` | Prefer `TypeError` exception for invalid type |
-| `agent.py` | 1341 | `SIM102` | Use a single `if` statement instead of nested `if` statements |
-| `agent.py` | 1570 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `agent.py` | 1582 | `FURB188` | Prefer `str.removeprefix()` over conditionally replacing with slice. |
-| `agent.py` | 1759 | `FURB167` | Use of regular expression alias `re.I` |
-| `agent.py` | 1782 | `FURB167` | Use of regular expression alias `re.I` |
-| `agent.py` | 1797 | `FURB167` | Use of regular expression alias `re.I` |
-| `agent.py` | 1812 | `FURB167` | Use of regular expression alias `re.I` |
-| `agent.py` | 1921 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
+| `agent.py` | 380 | `FURB167` | Use of regular expression alias `re.I` |
+| `agent.py` | 575 | `FURB167` | Use of regular expression alias `re.I` |
+| `agent.py` | 577 | `FURB167` | Use of regular expression alias `re.I` |
+| `agent.py` | 589 | `FURB167` | Use of regular expression alias `re.I` |
+| `agent.py` | 647 | `FURB167` | Use of regular expression alias `re.I` |
+| `agent.py` | 647 | `FURB167` | Use of regular expression alias `re.S` |
+| `agent.py` | 795 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
+| `agent.py` | 810 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
+| `agent.py` | 826 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
+| `agent.py` | 834 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
+| `agent.py` | 916 | `TRY004` | Prefer `TypeError` exception for invalid type |
+| `agent.py` | 1353 | `SIM102` | Use a single `if` statement instead of nested `if` statements |
+| `agent.py` | 1596 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
+| `agent.py` | 1608 | `FURB188` | Prefer `str.removeprefix()` over conditionally replacing with slice. |
+| `agent.py` | 1855 | `FURB167` | Use of regular expression alias `re.I` |
+| `agent.py` | 1878 | `FURB167` | Use of regular expression alias `re.I` |
+| `agent.py` | 1893 | `FURB167` | Use of regular expression alias `re.I` |
+| `agent.py` | 1908 | `FURB167` | Use of regular expression alias `re.I` |
+| `agent.py` | 2017 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
 | `auth.py` | 28 | `UP035` | Import from `collections.abc` instead: `Callable`, `Iterator` |
 | `calltrace.py` | 33 | `UP035` | Import from `collections.abc` instead: `Iterator` |
 | `calltrace.py` | 135 | `SIM115` | Use a context manager for opening files |
@@ -512,21 +524,21 @@ _349 more issues not shown in Markdown; see the JSON report._
 | `imagefiles.py` | 11 | `UP035` | Import from `collections.abc` instead: `Callable` |
 | `imagefiles.py` | 74 | `SIM115` | Use a context manager for opening files |
 | `progress.py` | 5 | `UP035` | Import from `collections.abc` instead: `Callable` |
-| `providers.py` | 40 | `UP035` | Import from `collections.abc` instead: `Callable`, `Iterator` |
-| `providers.py` | 43 | `I001` | Import block is un-sorted or un-formatted |
-| `providers.py` | 46 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
+| `providers.py` | 41 | `UP035` | Import from `collections.abc` instead: `Callable`, `Iterator` |
+| `providers.py` | 44 | `I001` | Import block is un-sorted or un-formatted |
 | `providers.py` | 47 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
 | `providers.py` | 48 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
-| `providers.py` | 93 | `FURB188` | Prefer `str.removeprefix()` over conditionally replacing with slice. |
-| `providers.py` | 539 | `PYI034` | `__enter__` methods in classes like `_SocketTracker` usually return `self` at runtime |
-| `providers.py` | 545 | `PYI036` | Star-args in `__exit__` should be annotated with `object` |
-| `providers.py` | 612 | `PYI034` | `__enter__` methods in classes like `_StallWatch` usually return `self` at runtime |
-| `providers.py` | 615 | `PYI036` | The first argument in `__exit__` should be annotated with `object` or `type[BaseException] \| None` |
-| `providers.py` | 615 | `PYI036` | The second argument in `__exit__` should be annotated with `object` or `BaseException \| None` |
-| `providers.py` | 615 | `PYI036` | The third argument in `__exit__` should be annotated with `object` or `types.TracebackType \| None` |
-| `providers.py` | 698 | `SIM117` | Use a single `with` statement with multiple contexts instead of nested `with` statements |
-| `providers.py` | 724 | `FURB167` | Use of regular expression alias `re.I` |
-| `providers.py` | 1557 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
+| `providers.py` | 49 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
+| `providers.py` | 94 | `FURB188` | Prefer `str.removeprefix()` over conditionally replacing with slice. |
+| `providers.py` | 540 | `PYI034` | `__enter__` methods in classes like `_SocketTracker` usually return `self` at runtime |
+| `providers.py` | 546 | `PYI036` | Star-args in `__exit__` should be annotated with `object` |
+| `providers.py` | 613 | `PYI034` | `__enter__` methods in classes like `_StallWatch` usually return `self` at runtime |
+| `providers.py` | 616 | `PYI036` | The first argument in `__exit__` should be annotated with `object` or `type[BaseException] \| None` |
+| `providers.py` | 616 | `PYI036` | The second argument in `__exit__` should be annotated with `object` or `BaseException \| None` |
+| `providers.py` | 616 | `PYI036` | The third argument in `__exit__` should be annotated with `object` or `types.TracebackType \| None` |
+| `providers.py` | 699 | `SIM117` | Use a single `with` statement with multiple contexts instead of nested `with` statements |
+| `providers.py` | 725 | `FURB167` | Use of regular expression alias `re.I` |
+| `providers.py` | 1559 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
 | `wsclient.py` | 16 | `UP035` | Import from `collections.abc` instead: `Callable` |
 | `wsclient.py` | 63 | `UP012` | Unnecessary UTF-8 `encoding` argument to `encode` |
 | `server.py` | 15 | `I001` | Import block is un-sorted or un-formatted |
@@ -535,15 +547,15 @@ _349 more issues not shown in Markdown; see the JSON report._
 | `server.py` | 631 | `BLE001` | Do not catch blind exception: `Exception` |
 | `server.py` | 695 | `PLW1510` | `subprocess.run` without explicit `check` argument |
 | `session.py` | 17 | `UP035` | Import from `collections.abc` instead: `Iterator` |
-| `session.py` | 213 | `FURB188` | Prefer `str.removesuffix()` over conditionally replacing with slice. |
-| `session.py` | 839 | `FURB167` | Use of regular expression alias `re.I` |
-| `session.py` | 854 | `ISC004` | Unparenthesized implicit string concatenation in collection |
-| `session.py` | 944 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `snapshots.py` | 158 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `snapshots.py` | 202 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `snapshots.py` | 215 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `snapshots.py` | 365 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `snapshots.py` | 388 | `PLW1510` | `subprocess.run` without explicit `check` argument |
+| `session.py` | 214 | `FURB188` | Prefer `str.removesuffix()` over conditionally replacing with slice. |
+| `session.py` | 840 | `FURB167` | Use of regular expression alias `re.I` |
+| `session.py` | 855 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `session.py` | 945 | `PLW1510` | `subprocess.run` without explicit `check` argument |
+| `snapshots.py` | 160 | `PLW1510` | `subprocess.run` without explicit `check` argument |
+| `snapshots.py` | 204 | `PLW1510` | `subprocess.run` without explicit `check` argument |
+| `snapshots.py` | 217 | `PLW1510` | `subprocess.run` without explicit `check` argument |
+| `snapshots.py` | 367 | `PLW1510` | `subprocess.run` without explicit `check` argument |
+| `snapshots.py` | 390 | `PLW1510` | `subprocess.run` without explicit `check` argument |
 | `stats.py` | 14 | `UP035` | Import from `collections.abc` instead: `Iterable` |
 | `style.py` | 84 | `PIE810` | Call `endswith` once with a `tuple` |
 | `style.py` | 140 | `UP037` | Remove quotes from type annotation |
@@ -578,8 +590,10 @@ _349 more issues not shown in Markdown; see the JSON report._
 | `ui.py` | 3281 | `RUF012` | Mutable default value for class attribute |
 | `usercommands.py` | 21 | `ISC004` | Unparenthesized implicit string concatenation in collection |
 | `usercommands.py` | 26 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `workbench.py` | 2 | `I001` | Import block is un-sorted or un-formatted |
 | `workbench.py` | 79 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `workbench.py` | 362 | `I001` | Import block is un-sorted or un-formatted |
+| `workbench.py` | 106 | `PLW1510` | `subprocess.run` without explicit `check` argument |
+| `workbench.py` | 444 | `I001` | Import block is un-sorted or un-formatted |
 | `workbench_state.py` | 8 | `UP035` | Import from `collections.abc` instead: `Iterator` |
 | `acp_sdk_smoke.py` | 6 | `I001` | Import block is un-sorted or un-formatted |
 | `acp_sdk_smoke.py` | 27 | `SIM102` | Use a single `if` statement instead of nested `if` statements |
@@ -598,10 +612,8 @@ _349 more issues not shown in Markdown; see the JSON report._
 | `test_bedrock.py` | 2 | `I001` | Import block is un-sorted or un-formatted |
 | `test_brand_assets.py` | 2 | `I001` | Import block is un-sorted or un-formatted |
 | `test_browser_driver.py` | 2 | `I001` | Import block is un-sorted or un-formatted |
-| `test_browser_harness.py` | 2 | `I001` | Import block is un-sorted or un-formatted |
-| `test_calltrace.py` | 2 | `I001` | Import block is un-sorted or un-formatted |
 
-_363 more issues not shown in Markdown; see the JSON report._
+_371 more issues not shown in Markdown; see the JSON report._
 
 ### walidboulanouar/freefall
 
@@ -612,13 +624,29 @@ _363 more issues not shown in Markdown; see the JSON report._
 | `bench_pointer.py` | 115 | `C408` | Unnecessary `dict()` call (rewrite as a literal) |
 | `frame_guard.py` | 12 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
 | `frame_guard.py` | 14 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
+| `bench_report.py` | 22 | `RUF100` | Unused `noqa` directive (non-enabled: `E402`) |
+| `bench_report.py` | 227 | `RUF100` | Unused `noqa` directive (non-enabled: `E731`) |
+| `bench_report.py` | 236 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `bench_report.py` | 246 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `bench_report.py` | 253 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `bench_report.py` | 259 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `bench_report.py` | 263 | `ISC004` | Unparenthesized implicit string concatenation in collection |
+| `bench_speed.py` | 195 | `C408` | Unnecessary `dict()` call (rewrite as a literal) |
+| `bench_speed.py` | 237 | `RUF100` | Unused `noqa` directive (non-enabled: `E731`) |
+| `bench_speed.py` | 421 | `C408` | Unnecessary `dict()` call (rewrite as a literal) |
+| `bench_speed.py` | 546 | `C408` | Unnecessary `dict()` call (rewrite as a literal) |
+| `bench_speed.py` | 549 | `C408` | Unnecessary `dict()` call (rewrite as a literal) |
+| `bench_speed.py` | 604 | `I001` | Import block is un-sorted or un-formatted |
+| `bench_speed.py` | 650 | `RUF100` | Unused `noqa` directive (non-enabled: `E731`) |
+| `bench_speed.py` | 732 | `PLW1510` | `subprocess.run` without explicit `check` argument |
+| `bench_speed.py` | 777 | `SIM201` | Use `args.endpoint != "vad"` instead of `not args.endpoint == "vad"` |
 | `fill_cask.py` | 1 | `EXE001` | Shebang is present but file is not executable |
 | `fill_cask.py` | 24 | `FURB167` | Use of regular expression alias `re.M` |
 | `gate.py` | 1 | `EXE001` | Shebang is present but file is not executable |
-| `dmg_brain.py` | 316 | `RUF100` | Unused `noqa` directive (non-enabled: `S202`) |
-| `dmg_brain.py` | 318 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `dmg_brain.py` | 353 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `dmg_brain.py` | 535 | `PLW1510` | `subprocess.run` without explicit `check` argument |
+| `dmg_brain.py` | 392 | `RUF100` | Unused `noqa` directive (non-enabled: `S202`) |
+| `dmg_brain.py` | 394 | `PLW1510` | `subprocess.run` without explicit `check` argument |
+| `dmg_brain.py` | 429 | `PLW1510` | `subprocess.run` without explicit `check` argument |
+| `dmg_brain.py` | 613 | `PLW1510` | `subprocess.run` without explicit `check` argument |
 | `accounts.py` | 31 | `UP035` | Import from `collections.abc` instead: `Callable` |
 | `ax.py` | 33 | `BLE001` | Do not catch blind exception: `Exception` |
 | `ax.py` | 60 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
@@ -628,91 +656,104 @@ _363 more issues not shown in Markdown; see the JSON report._
 | `ax.py` | 97 | `BLE001` | Do not catch blind exception: `Exception` |
 | `ax.py` | 106 | `BLE001` | Do not catch blind exception: `Exception` |
 | `executor.py` | 8 | `UP035` | Import from `collections.abc` instead: `Callable` |
-| `executor.py` | 61 | `BLE001` | Do not catch blind exception: `Exception` |
-| `executor.py` | 141 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `executor.py` | 141 | `BLE001` | Do not catch blind exception: `Exception` |
+| `executor.py` | 65 | `BLE001` | Do not catch blind exception: `Exception` |
+| `executor.py` | 145 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
+| `executor.py` | 145 | `BLE001` | Do not catch blind exception: `Exception` |
+| `focus.py` | 27 | `UP035` | Import from `collections.abc` instead: `Callable` |
+| `focus.py` | 40 | `FURB167` | Use of regular expression alias `re.M` |
+| `focus.py` | 70 | `BLE001` | Do not catch blind exception: `Exception` |
+| `focus.py` | 80 | `BLE001` | Do not catch blind exception: `Exception` |
+| `focus.py` | 86 | `BLE001` | Do not catch blind exception: `Exception` |
+| `focus.py` | 95 | `BLE001` | Do not catch blind exception: `Exception` |
+| `focus.py` | 111 | `BLE001` | Do not catch blind exception: `Exception` |
 | `interrupt.py` | 14 | `UP035` | Import from `collections.abc` instead: `Callable` |
-| `interrupt.py` | 44 | `SIM102` | Use a single `if` statement instead of nested `if` statements |
-| `interrupt.py` | 64 | `BLE001` | Do not catch blind exception: `Exception` |
-| `interrupt.py` | 75 | `BLE001` | Do not catch blind exception: `Exception` |
-| `interrupt.py` | 106 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `interrupt.py` | 106 | `BLE001` | Do not catch blind exception: `Exception` |
-| `interrupt.py` | 125 | `UP037` | Remove quotes from type annotation |
+| `interrupt.py` | 45 | `SIM102` | Use a single `if` statement instead of nested `if` statements |
+| `interrupt.py` | 67 | `BLE001` | Do not catch blind exception: `Exception` |
+| `interrupt.py` | 78 | `BLE001` | Do not catch blind exception: `Exception` |
+| `interrupt.py` | 109 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
+| `interrupt.py` | 109 | `BLE001` | Do not catch blind exception: `Exception` |
+| `interrupt.py` | 128 | `UP037` | Remove quotes from type annotation |
 | `interrupt_win.py` | 128 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
 | `interrupt_win.py` | 128 | `BLE001` | Do not catch blind exception: `Exception` |
 | `interrupt_win.py` | 139 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
 | `interrupt_win.py` | 139 | `BLE001` | Do not catch blind exception: `Exception` |
 | `mapping.py` | 29 | `UP037` | Remove quotes from type annotation |
-| `local_speech.py` | 27 | `UP035` | Import from `collections.abc` instead: `Callable`, `Iterable` |
-| `sources.py` | 10 | `UP035` | Import from `collections.abc` instead: `AsyncIterator` |
+| `early.py` | 64 | `BLE001` | Do not catch blind exception: `Exception` |
+| `early.py` | 176 | `BLE001` | Do not catch blind exception: `Exception` |
+| `local_speech.py` | 28 | `UP035` | Import from `collections.abc` instead: `Callable`, `Iterable` |
+| `sources.py` | 11 | `UP035` | Import from `collections.abc` instead: `AsyncIterator` |
 | `voice.py` | 17 | `UP035` | Import from `collections.abc` instead: `AsyncIterator`, `Awaitable`, `Callable` |
-| `voice.py` | 102 | `BLE001` | Do not catch blind exception: `Exception` |
-| `voice.py` | 127 | `BLE001` | Do not catch blind exception: `Exception` |
-| `voice.py` | 193 | `BLE001` | Do not catch blind exception: `Exception` |
-| `bench_live.py` | 235 | `ASYNC221` | Async functions should not run processes with blocking methods |
-| `bench_live.py` | 237 | `ASYNC221` | Async functions should not run processes with blocking methods |
-| `bench_live.py` | 306 | `SIM113` | Use `enumerate()` for index variable `seq` in `for` loop |
-| `bench_live.py` | 664 | `BLE001` | Do not catch blind exception: `Exception` |
-| `bench_live.py` | 683 | `ASYNC221` | Async functions should not run processes with blocking methods |
+| `voice.py` | 106 | `BLE001` | Do not catch blind exception: `Exception` |
+| `voice.py` | 132 | `BLE001` | Do not catch blind exception: `Exception` |
+| `voice.py` | 224 | `BLE001` | Do not catch blind exception: `Exception` |
+| `bench_live.py` | 236 | `ASYNC221` | Async functions should not run processes with blocking methods |
+| `bench_live.py` | 238 | `ASYNC221` | Async functions should not run processes with blocking methods |
+| `bench_live.py` | 310 | `SIM113` | Use `enumerate()` for index variable `seq` in `for` loop |
+| `bench_live.py` | 669 | `BLE001` | Do not catch blind exception: `Exception` |
+| `bench_live.py` | 688 | `ASYNC221` | Async functions should not run processes with blocking methods |
 | `__init__.py` | 6 | `RUF022` | `__all__` is not sorted |
 | `loop.py` | 10 | `I001` | Import block is un-sorted or un-formatted |
-| `loop.py` | 17 | `UP035` | Import from `collections.abc` instead: `Callable` |
-| `loop.py` | 49 | `FURB167` | Use of regular expression alias `re.I` |
-| `loop.py` | 329 | `BLE001` | Do not catch blind exception: `Exception` |
-| `loop.py` | 339 | `BLE001` | Do not catch blind exception: `Exception` |
-| `loop.py` | 360 | `BLE001` | Do not catch blind exception: `Exception` |
-| `loop.py` | 621 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `loop.py` | 621 | `BLE001` | Do not catch blind exception: `BaseException` |
-| `loop.py` | 627 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `loop.py` | 627 | `BLE001` | Do not catch blind exception: `BaseException` |
-| `loop.py` | 982 | `BLE001` | Do not catch blind exception: `Exception` |
-| `loop.py` | 990 | `BLE001` | Do not catch blind exception: `Exception` |
-| `loop.py` | 1040 | `C408` | Unnecessary `dict()` call (rewrite as a literal) |
-| `loop.py` | 1200 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `loop.py` | 1200 | `BLE001` | Do not catch blind exception: `Exception` |
-| `loop.py` | 1476 | `RUF059` | Unpacked variable `stopped` is never used |
-| `loop.py` | 1477 | `BLE001` | Do not catch blind exception: `Exception` |
-| `prompt.py` | 15 | `FURB167` | Use of regular expression alias `re.I` |
-| `prompt.py` | 343 | `PERF402` | Use `list` or `list.copy` to create a copy of a list |
-| `backends.py` | 148 | `BLE001` | Do not catch blind exception: `Exception` |
+| `loop.py` | 18 | `UP035` | Import from `collections.abc` instead: `Callable` |
+| `loop.py` | 57 | `FURB167` | Use of regular expression alias `re.I` |
+| `loop.py` | 529 | `BLE001` | Do not catch blind exception: `Exception` |
+| `loop.py` | 542 | `BLE001` | Do not catch blind exception: `Exception` |
+| `loop.py` | 563 | `BLE001` | Do not catch blind exception: `Exception` |
+| `loop.py` | 904 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
+| `loop.py` | 904 | `BLE001` | Do not catch blind exception: `BaseException` |
+| `loop.py` | 911 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
+| `loop.py` | 911 | `BLE001` | Do not catch blind exception: `BaseException` |
+| `loop.py` | 1552 | `BLE001` | Do not catch blind exception: `Exception` |
+| `loop.py` | 1560 | `BLE001` | Do not catch blind exception: `Exception` |
+| `loop.py` | 1635 | `C408` | Unnecessary `dict()` call (rewrite as a literal) |
+| `loop.py` | 1823 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
+| `loop.py` | 1823 | `BLE001` | Do not catch blind exception: `Exception` |
+| `loop.py` | 2225 | `RUF059` | Unpacked variable `stopped` is never used |
+| `loop.py` | 2226 | `BLE001` | Do not catch blind exception: `Exception` |
+| `prompt.py` | 16 | `FURB167` | Use of regular expression alias `re.I` |
+| `prompt.py` | 364 | `PERF402` | Use `list` or `list.copy` to create a copy of a list |
 | `backends.py` | 153 | `BLE001` | Do not catch blind exception: `Exception` |
+| `backends.py` | 158 | `BLE001` | Do not catch blind exception: `Exception` |
 | `capturer.py` | 7 | `UP035` | Import from `collections.abc` instead: `Callable` |
 | `capturer.py` | 89 | `BLE001` | Do not catch blind exception: `Exception` |
 | `capturer.py` | 99 | `UP037` | Remove quotes from type annotation |
 | `displays.py` | 11 | `RUF100` | Unused `noqa` directive (non-enabled: `N813`) |
 | `catalog.py` | 26 | `UP035` | Import from `collections.abc` instead: `Callable` |
 | `catalog.py` | 66 | `UP017` | Use `datetime.UTC` alias |
-| `catalog.py` | 195 | `SIM115` | Use a context manager for opening files |
-| `cli.py` | 113 | `BLE001` | Do not catch blind exception: `Exception` |
-| `cli.py` | 127 | `BLE001` | Do not catch blind exception: `Exception` |
-| `cli.py` | 146 | `BLE001` | Do not catch blind exception: `Exception` |
-| `cli.py` | 157 | `BLE001` | Do not catch blind exception: `Exception` |
-| `cli.py` | 197 | `BLE001` | Do not catch blind exception: `Exception` |
-| `cli.py` | 219 | `BLE001` | Do not catch blind exception: `Exception` |
-| `cli.py` | 250 | `BLE001` | Do not catch blind exception: `Exception` |
-| `cli.py` | 304 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `cli.py` | 597 | `BLE001` | Do not catch blind exception: `Exception` |
-| `cli.py` | 714 | `BLE001` | Do not catch blind exception: `Exception` |
-| `cli.py` | 834 | `BLE001` | Do not catch blind exception: `Exception` |
-| `cli.py` | 946 | `BLE001` | Do not catch blind exception: `Exception` |
-| `cli.py` | 1047 | `PERF402` | Use `list` or `list.copy` to create a copy of a list |
-| `cli.py` | 1103 | `BLE001` | Do not catch blind exception: `Exception` |
-| `cli.py` | 1116 | `RUF100` | Unused `noqa` directive (non-enabled: `E731`) |
-| `cli.py` | 1309 | `BLE001` | Do not catch blind exception: `Exception` |
-| `cli.py` | 1320 | `I001` | Import block is un-sorted or un-formatted |
-| `commands.py` | 110 | `FURB167` | Use of regular expression alias `re.S` |
-| `commands.py` | 135 | `FURB188` | Prefer `str.removeprefix()` over conditionally replacing with slice. |
-| `commands.py` | 168 | `UP037` | Remove quotes from type annotation |
-| `commands.py` | 172 | `UP037` | Remove quotes from type annotation |
+| `catalog.py` | 212 | `SIM115` | Use a context manager for opening files |
+| `cli.py` | 116 | `BLE001` | Do not catch blind exception: `Exception` |
+| `cli.py` | 130 | `BLE001` | Do not catch blind exception: `Exception` |
+| `cli.py` | 149 | `BLE001` | Do not catch blind exception: `Exception` |
+| `cli.py` | 160 | `BLE001` | Do not catch blind exception: `Exception` |
+| `cli.py` | 200 | `BLE001` | Do not catch blind exception: `Exception` |
+| `cli.py` | 222 | `BLE001` | Do not catch blind exception: `Exception` |
+| `cli.py` | 253 | `BLE001` | Do not catch blind exception: `Exception` |
+| `cli.py` | 307 | `PLW1510` | `subprocess.run` without explicit `check` argument |
+| `cli.py` | 626 | `BLE001` | Do not catch blind exception: `Exception` |
+| `cli.py` | 760 | `BLE001` | Do not catch blind exception: `Exception` |
+| `cli.py` | 884 | `BLE001` | Do not catch blind exception: `Exception` |
+| `cli.py` | 948 | `I001` | Import block is un-sorted or un-formatted |
+| `cli.py` | 1013 | `BLE001` | Do not catch blind exception: `Exception` |
+| `cli.py` | 1077 | `BLE001` | Do not catch blind exception: `Exception` |
+| `cli.py` | 1124 | `PERF402` | Use `list` or `list.copy` to create a copy of a list |
+| `cli.py` | 1180 | `BLE001` | Do not catch blind exception: `Exception` |
+| `cli.py` | 1193 | `RUF100` | Unused `noqa` directive (non-enabled: `E731`) |
+| `cli.py` | 1397 | `BLE001` | Do not catch blind exception: `Exception` |
+| `cli.py` | 1408 | `I001` | Import block is un-sorted or un-formatted |
+| `commands.py` | 118 | `FURB167` | Use of regular expression alias `re.S` |
+| `commands.py` | 143 | `FURB188` | Prefer `str.removeprefix()` over conditionally replacing with slice. |
+| `commands.py` | 176 | `UP037` | Remove quotes from type annotation |
 | `commands.py` | 180 | `UP037` | Remove quotes from type annotation |
-| `commands.py` | 212 | `UP007` | Use `X \| Y` for type annotations |
-| `commands.py` | 359 | `PIE810` | Call `startswith` once with a `tuple` |
-| `commands.py` | 395 | `FURB167` | Use of regular expression alias `re.S` |
-| `config.py` | 335 | `TRY004` | Prefer `TypeError` exception for invalid type |
-| `__init__.py` | 21 | `RUF022` | `__all__` is not sorted |
-| `base.py` | 16 | `UP035` | Import from `collections.abc` instead: `Sequence` |
-| `base.py` | 20 | `RUF022` | `__all__` is not sorted |
+| `commands.py` | 188 | `UP037` | Remove quotes from type annotation |
+| `commands.py` | 220 | `UP007` | Use `X \| Y` for type annotations |
+| `commands.py` | 367 | `PIE810` | Call `startswith` once with a `tuple` |
+| `commands.py` | 403 | `FURB167` | Use of regular expression alias `re.S` |
+| `config.py` | 384 | `TRY004` | Prefer `TypeError` exception for invalid type |
+| `__init__.py` | 23 | `RUF022` | `__all__` is not sorted |
+| `base.py` | 17 | `UP035` | Import from `collections.abc` instead: `Sequence` |
+| `base.py` | 21 | `RUF022` | `__all__` is not sorted |
 | `fake.py` | 6 | `UP035` | Import from `collections.abc` instead: `Sequence` |
+| `jev.py` | 37 | `TRY004` | Prefer `TypeError` exception for invalid type |
+| `jev.py` | 41 | `TRY004` | Prefer `TypeError` exception for invalid type |
 | `local.py` | 7 | `I001` | Import block is un-sorted or un-formatted |
 | `local.py` | 12 | `UP035` | Import from `collections.abc` instead: `Sequence` |
 | `local.py` | 34 | `FURB167` | Use of regular expression alias `re.I` |
@@ -725,31 +766,35 @@ _363 more issues not shown in Markdown; see the JSON report._
 | `structured.py` | 49 | `TRY004` | Prefer `TypeError` exception for invalid type |
 | `structured.py` | 55 | `TRY004` | Prefer `TypeError` exception for invalid type |
 | `draw.py` | 389 | `SIM102` | Use a single `if` statement instead of nested `if` statements |
-| `elements.py` | 147 | `TRY004` | Prefer `TypeError` exception for invalid type |
-| `instant.py` | 24 | `I001` | Import block is un-sorted or un-formatted |
-| `instant.py` | 44 | `FURB167` | Use of regular expression alias `re.I` |
-| `instant.py` | 46 | `FURB167` | Use of regular expression alias `re.I` |
-| `instant.py` | 48 | `FURB167` | Use of regular expression alias `re.I` |
+| `elements.py` | 164 | `TRY004` | Prefer `TypeError` exception for invalid type |
+| `instant.py` | 29 | `I001` | Import block is un-sorted or un-formatted |
 | `instant.py` | 51 | `FURB167` | Use of regular expression alias `re.I` |
+| `instant.py` | 53 | `FURB167` | Use of regular expression alias `re.I` |
+| `instant.py` | 55 | `FURB167` | Use of regular expression alias `re.I` |
 | `instant.py` | 58 | `FURB167` | Use of regular expression alias `re.I` |
-| `instant.py` | 60 | `FURB167` | Use of regular expression alias `re.I` |
 | `instant.py` | 61 | `FURB167` | Use of regular expression alias `re.I` |
-| `instant.py` | 62 | `FURB167` | Use of regular expression alias `re.I` |
-| `instant.py` | 63 | `FURB167` | Use of regular expression alias `re.I` |
-| `instant.py` | 64 | `FURB167` | Use of regular expression alias `re.I` |
 | `instant.py` | 68 | `FURB167` | Use of regular expression alias `re.I` |
-| `instant.py` | 92 | `FURB167` | Use of regular expression alias `re.I` |
-| `instant.py` | 143 | `FURB167` | Use of regular expression alias `re.I` |
-| `instant.py` | 144 | `FURB167` | Use of regular expression alias `re.I` |
-| `instant.py` | 145 | `FURB167` | Use of regular expression alias `re.I` |
-| `instant.py` | 205 | `FURB167` | Use of regular expression alias `re.I` |
-| `instant.py` | 206 | `FURB167` | Use of regular expression alias `re.I` |
+| `instant.py` | 70 | `FURB167` | Use of regular expression alias `re.I` |
+| `instant.py` | 71 | `FURB167` | Use of regular expression alias `re.I` |
+| `instant.py` | 72 | `FURB167` | Use of regular expression alias `re.I` |
+| `instant.py` | 73 | `FURB167` | Use of regular expression alias `re.I` |
+| `instant.py` | 74 | `FURB167` | Use of regular expression alias `re.I` |
+| `instant.py` | 93 | `FURB167` | Use of regular expression alias `re.I` |
+| `instant.py` | 157 | `FURB167` | Use of regular expression alias `re.I` |
+| `instant.py` | 211 | `FURB167` | Use of regular expression alias `re.I` |
+| `instant.py` | 214 | `SIM102` | Use a single `if` statement instead of nested `if` statements |
+| `instant.py` | 224 | `FURB167` | Use of regular expression alias `re.S` |
+| `instant.py` | 255 | `FURB167` | Use of regular expression alias `re.I` |
+| `instant.py` | 256 | `FURB167` | Use of regular expression alias `re.I` |
+| `instant.py` | 257 | `FURB167` | Use of regular expression alias `re.I` |
+| `instant.py` | 317 | `FURB167` | Use of regular expression alias `re.I` |
+| `instant.py` | 318 | `FURB167` | Use of regular expression alias `re.I` |
 | `__init__.py` | 13 | `RUF022` | `__all__` is not sorted |
-| `agent.py` | 340 | `S112` | `try`-`except`-`continue` detected, consider logging the exception |
-| `agent.py` | 340 | `BLE001` | Do not catch blind exception: `Exception` |
-| `agent.py` | 373 | `BLE001` | Do not catch blind exception: `Exception` |
-| `agent.py` | 455 | `BLE001` | Do not catch blind exception: `Exception` |
-| `agent.py` | 470 | `BLE001` | Do not catch blind exception: `Exception` |
+| `agent.py` | 376 | `S112` | `try`-`except`-`continue` detected, consider logging the exception |
+| `agent.py` | 376 | `BLE001` | Do not catch blind exception: `Exception` |
+| `agent.py` | 409 | `BLE001` | Do not catch blind exception: `Exception` |
+| `agent.py` | 503 | `BLE001` | Do not catch blind exception: `Exception` |
+| `agent.py` | 522 | `BLE001` | Do not catch blind exception: `Exception` |
 | `base.py` | 12 | `UP035` | Import from `collections.abc` instead: `AsyncIterator`, `Sequence` |
 | `base.py` | 19 | `C408` | Unnecessary `dict()` call (rewrite as a literal) |
 | `base.py` | 20 | `C408` | Unnecessary `dict()` call (rewrite as a literal) |
@@ -762,51 +807,18 @@ _363 more issues not shown in Markdown; see the JSON report._
 | `fake.py` | 17 | `UP035` | Import from `collections.abc` instead: `AsyncIterator`, `Sequence` |
 | `gemini.py` | 13 | `UP035` | Import from `collections.abc` instead: `AsyncIterator`, `Sequence` |
 | `openai.py` | 16 | `UP035` | Import from `collections.abc` instead: `AsyncIterator`, `Sequence` |
-| `openai.py` | 230 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `openai.py` | 230 | `BLE001` | Do not catch blind exception: `Exception` |
+| `openai.py` | 236 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
+| `openai.py` | 236 | `BLE001` | Do not catch blind exception: `Exception` |
 | `resolve.py` | 19 | `UP035` | Import from `collections.abc` instead: `Awaitable`, `Callable` |
-| `resolve.py` | 305 | `BLE001` | Do not catch blind exception: `Exception` |
-| `resolve.py` | 359 | `BLE001` | Do not catch blind exception: `Exception` |
+| `resolve.py` | 308 | `BLE001` | Do not catch blind exception: `Exception` |
+| `resolve.py` | 363 | `BLE001` | Do not catch blind exception: `Exception` |
 | `__init__.py` | 3 | `I001` | Import block is un-sorted or un-formatted |
+| `open_links.py` | 10 | `FURB167` | Use of regular expression alias `re.I` |
 | `__init__.py` | 13 | `I001` | Import block is un-sorted or un-formatted |
 | `__init__.py` | 21 | `RUF022` | `__all__` is not sorted |
-| `dexter.py` | 126 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `dexter.py` | 126 | `BLE001` | Do not catch blind exception: `Exception` |
-| `dexter.py` | 271 | `BLE001` | Do not catch blind exception: `Exception` |
-| `dexter.py` | 275 | `BLE001` | Do not catch blind exception: `Exception` |
-| `dexter.py` | 283 | `BLE001` | Do not catch blind exception: `Exception` |
-| `dexter.py` | 288 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `dexter.py` | 288 | `BLE001` | Do not catch blind exception: `Exception` |
-| `dexter.py` | 325 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
-| `dexter.py` | 325 | `BLE001` | Do not catch blind exception: `Exception` |
-| `dexter.py` | 361 | `BLE001` | Do not catch blind exception: `Exception` |
-| `dexter.py` | 442 | `BLE001` | Do not catch blind exception: `Exception` |
-| `dexter.py` | 472 | `UP041` | Replace aliased errors with `TimeoutError` |
-| `__init__.py` | 12 | `RUF022` | `__all__` is not sorted |
-| `_http.py` | 7 | `UP035` | Import from `collections.abc` instead: `AsyncIterator` |
-| `anthropic.py` | 5 | `UP035` | Import from `collections.abc` instead: `AsyncIterator`, `Sequence` |
-| `base.py` | 23 | `UP035` | Import from `collections.abc` instead: `AsyncIterator`, `Sequence` |
-| `base.py` | 27 | `RUF022` | `__all__` is not sorted |
-| `chatgpt.py` | 47 | `UP035` | Import from `collections.abc` instead: `AsyncIterator`, `Callable`, `Sequence` |
-| `chatgpt.py` | 283 | `PLW1510` | `subprocess.run` without explicit `check` argument |
-| `chatgpt.py` | 378 | `UP037` | Remove quotes from type annotation |
-| `chatgpt.py` | 507 | `UP041` | Replace aliased errors with `TimeoutError` |
-| `chatgpt.py` | 588 | `UP041` | Replace aliased errors with `TimeoutError` |
-| `deepseek.py` | 8 | `UP035` | Import from `collections.abc` instead: `Sequence` |
-| `fake.py` | 7 | `UP035` | Import from `collections.abc` instead: `AsyncIterator`, `Sequence` |
-| `gemini.py` | 6 | `UP035` | Import from `collections.abc` instead: `AsyncIterator`, `Sequence` |
-| `gemini_computer_use.py` | 16 | `UP035` | Import from `collections.abc` instead: `AsyncIterator`, `Mapping`, `Sequence` |
-| `gemini_computer_use.py` | 86 | `PYI041` | Use `float` instead of `int \| float` |
-| `gemini_computer_use.py` | 97 | `PYI041` | Use `float` instead of `int \| float` |
-| `gemini_computer_use.py` | 97 | `PYI041` | Use `float` instead of `int \| float` |
-| `gemini_computer_use.py` | 102 | `PYI041` | Use `float` instead of `int \| float` |
-| `gemini_computer_use.py` | 109 | `RUF046` | Value being cast to `int` is already an integer |
-| `gemini_computer_use.py` | 317 | `RUF046` | Value being cast to `int` is already an integer |
-| `gemini_live.py` | 20 | `UP035` | Import from `collections.abc` instead: `AsyncIterator`, `Callable`, `Mapping`, `Sequence` |
-| `gemini_live.py` | 243 | `PYI034` | `__aenter__` methods in classes like `GeminiLiveSession` usually return `self` at runtime |
-| `gemini_live.py` | 247 | `PYI036` | The first argument in `__aexit__` should be annotated with `object` or `type[BaseException] \| None` |
-| `gemini_live.py` | 247 | `PYI036` | The second argument in `__aexit__` should be annotated with `object` or `BaseException \| None` |
-| `gemini_live.py` | 247 | `PYI036` | The third argument in `__aexit__` should be annotated with `object` or `types.TracebackType \| None` |
+| `dexter.py` | 127 | `S110` | `try`-`except`-`pass` detected, consider logging the exception |
+| `dexter.py` | 127 | `BLE001` | Do not catch blind exception: `Exception` |
+| `dexter.py` | 274 | `BLE001` | Do not catch blind exception: `Exception` |
 
-_397 more issues not shown in Markdown; see the JSON report._
+_666 more issues not shown in Markdown; see the JSON report._
 

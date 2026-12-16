@@ -6,7 +6,7 @@
       "column": 50,
       "row": 12
     },
-    "filename": "/tmp/tmp.tuU7JQiz9I/src/infer_hf.py",
+    "filename": "/tmp/tmp.dG5Yoa0Efo/src/infer_hf.py",
     "fix": {
       "applicability": "safe",
       "edits": [
