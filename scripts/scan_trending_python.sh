@@ -1,7 +1,9 @@
 #!/usr/bin/env bash
 # Scan trending public Python repos and write the day's reports.
 #
-# Usage: scan_trending_python.sh <count> <report_dir>
+# Usage: scan_trending_python.sh <count> <report_dir> <repos_file>
+# repos_file lists owner/name per line, written by trending_discovery.py.
+# Nothing is selected here: discovery decides what is trending.
 # Writes into <report_dir>:
 #   <date>-trending-python.{md,html,json}   reports
 #   raw/<date>/<key>.ruff.json, .name       raw ruff output per repo (kept)
@@ -13,7 +15,12 @@ DIR="$(cd "$(dirname "$0")" && pwd)"
 DATE="$(date -u +%F)"
 RAW="$REPORT_DIR/raw/$DATE"
 
-REPOS="$(bash "$DIR/select_trending_python.sh" "$COUNT")"
+REPOS_FILE="${3:?usage: <count> <report_dir> <repos_file>}"
+if [ ! -f "$REPOS_FILE" ]; then
+  echo "Repos file not found: $REPOS_FILE" >&2
+  exit 1
+fi
+REPOS="$(head -n "$COUNT" "$REPOS_FILE")"
 if [ -z "$REPOS" ]; then
   echo "No repos selected; nothing to scan." >&2
   exit 1
