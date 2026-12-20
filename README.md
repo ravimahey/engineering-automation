@@ -2,12 +2,13 @@
 
 **Discover. Scan. Secure. Every Day.**
 
-TrendSentry finds the most-starred Python repositories created in the last 30 days, scans them for code quality and security issues, and publishes the results as committed reports and a GitHub Pages dashboard. Scheduled GitHub Actions run the whole pipeline each day. The repository is `ravimahey/engineering-automation`.
+TrendSentry discovers repositories on GitHub, scans them with Ruff, Bandit and Semgrep (OWASP rule pack), and publishes the results as committed reports and a GitHub Pages dashboard. The repository is `ravimahey/engineering-automation`.
 
 **Live dashboard:** https://ravimahey.github.io/engineering-automation/
 
-[![Trending Python Lint Scan](https://github.com/ravimahey/engineering-automation/actions/workflows/trending-lint.yml/badge.svg)](https://github.com/ravimahey/engineering-automation/actions/workflows/trending-lint.yml)
-[![Trending Python Security Scan](https://github.com/ravimahey/engineering-automation/actions/workflows/security-scan.yml/badge.svg)](https://github.com/ravimahey/engineering-automation/actions/workflows/security-scan.yml)
+> **Status: trending discovery is built but switched off.** Reading `github.com/trending` is disabled in `config/discovery.json` until the scraping question below is decided. While it is off, the daily run records "disabled" and scans nothing. See [Trending source and GitHub's terms](#trending-source-and-githubs-terms).
+
+[![Trending Discovery and Scans](https://github.com/ravimahey/engineering-automation/actions/workflows/trending.yml/badge.svg)](https://github.com/ravimahey/engineering-automation/actions/workflows/trending.yml)
 [![Daily Engineering Maintenance](https://github.com/ravimahey/engineering-automation/actions/workflows/daily-maintenance.yml/badge.svg)](https://github.com/ravimahey/engineering-automation/actions/workflows/daily-maintenance.yml)
 ![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-automation-2088FF?logo=githubactions&logoColor=white)
@@ -23,10 +24,12 @@ TrendSentry finds the most-starred Python repositories created in the last 30 da
 
 - [What is TrendSentry?](#what-is-trendsentry)
 - [How it works](#how-it-works)
-- [Daily scanning pipeline](#daily-scanning-pipeline)
+- [Discovery](#discovery)
+- [Trending source and GitHub's terms](#trending-source-and-githubs-terms)
 - [Code quality analysis (Ruff)](#code-quality-analysis-ruff)
 - [Security analysis (Bandit and Semgrep)](#security-analysis-bandit-and-semgrep)
-- [Daily reports](#daily-reports)
+- [Reports](#reports)
+- [Trending history](#trending-history)
 - [Live dashboard](#live-dashboard)
 - [GitHub Actions automation](#github-actions-automation)
 - [Repository structure](#repository-structure)
@@ -41,195 +44,261 @@ TrendSentry finds the most-starred Python repositories created in the last 30 da
 
 ## What is TrendSentry?
 
-- **Daily trending discovery.** Each run selects the most-starred recent Python repositories from a GitHub search. This is a star-count proxy, not GitHub's trending page.
-- **Code quality analysis.** [Ruff](https://docs.astral.sh/ruff/) checks each repository with its default rules.
-- **Security scanning.** [Bandit](https://bandit.readthedocs.io/) and [Semgrep](https://semgrep.dev/) (OWASP rule pack) flag potential security issues.
-- **Daily reports.** Each run commits Markdown, HTML and JSON reports, plus the raw scanner output.
-- **Historical record.** Reports are kept by date in the repository and listed on the dashboard. Days are not compared or trended.
-- **GitHub Pages dashboard.** The latest lint and security summaries, with links to every day's reports.
+- **Discovery.** One discovery step per run produces a list of repositories for a language and period. Each repository's source is recorded: `github-trending` or `github-search`.
+- **Trending history.** Each successful trending day is kept, with the repositories that are new, still listed, or gone since the previous day, and their rank changes.
+- **Scanning.** The Ruff, Bandit and Semgrep scanners read the same discovered list. Nothing from a scanned repository is installed or run.
+- **Reports.** Markdown, HTML and JSON reports, plus raw scanner output, committed to the repository.
+- **Dashboard.** GitHub Pages shows the discovered list, labelled by source, with lint and security counts for the same day.
 
-A third workflow, **Daily Engineering Maintenance**, checks this repository itself: validation, a secret-pattern scan, a dependency check and the test suite.
+The separate **Daily Engineering Maintenance** workflow checks this repository itself: validation, a secret-pattern scan, a dependency check and tests.
 
 ---
 
 ## How it works
 
-The lint scan and the security scan are separate scheduled workflows. Each one runs discovery and selection on its own, then does its own scan. The diagram shows the shared steps.
-
 ```mermaid
 flowchart TD
-    S["GitHub Actions scheduler<br/>lint 05:00 UTC, security 06:00 UTC"] --> D["Daily trending discovery<br/>gh search: Python, created in last 30 days, over 100 stars"]
-    D --> X["Exclusions<br/>scripts/lint_exclude.txt"]
-    X --> R["Repository selection<br/>top N by stars, default N = 5"]
-    R --> C["Shallow clone, read only<br/>nothing installed or run"]
-    C --> L["Ruff 0.17.7 lint scan"]
-    C --> B["Bandit 1.9.4 and Semgrep 1.189.0<br/>p/owasp-top-ten"]
-    L --> LF["Lint findings"]
-    B --> SF["Security findings"]
-    LF --> RG["Report generator<br/>lint_trending_report.py and lint_security_report.py"]
-    SF --> RG
-    RG --> F["Markdown, HTML and JSON reports"]
-    F --> G["Workflow commits reports and docs/ to main"]
-    G --> P["build_site.py writes docs/<br/>GitHub Pages dashboard"]
+    S["GitHub Actions schedule<br/>06:00 UTC daily"] --> D["Discover job<br/>trending_discovery.py"]
+    D --> T{"Source"}
+    T -->|"trending: enabled in config"| TR["github.com/trending/python?since=daily<br/>rows, ranks, stars, stars gained"]
+    T -->|"search: labelled NOT trending"| SR["GitHub Search API<br/>recent, most-starred"]
+    TR --> X["Exclusions and language filter"]
+    SR --> X
+    X --> M["Metadata from the REST API<br/>created and updated dates"]
+    M --> A["Artifact: snapshot, history, today.repos"]
+    A --> L["Lint job: Ruff 0.17.7"]
+    A --> B["Security job: Bandit 1.9.4 and Semgrep 1.189.0"]
+    L --> P["Publish job: one commit<br/>reports, history, docs/"]
+    B --> P
+    P --> G["GitHub Pages dashboard"]
 ```
+
+The lint and security jobs run only when discovery found repositories and the language is Python.
 
 ---
 
-## Daily scanning pipeline
+## Discovery
 
-### Discovery and selection
+`scripts/trending_discovery.py` is the single discovery module. Run it as:
 
-GitHub does not provide an official public API for its trending page, and TrendSentry does not use one. `scripts/select_trending_python.sh` runs this search through the `gh` CLI:
+```bash
+python scripts/trending_discovery.py --source trending --language python --period daily --count 5
+```
 
-| Filter | Value |
+| Option | Values | Default |
+| :--- | :--- | :--- |
+| `--source` | `trending`, `search` | `trending` |
+| `--language` | any GitHub language slug, or empty for all languages | `python` |
+| `--period` | `daily`, `weekly`, `monthly` (trending only) | `daily` |
+| `--count` | 1 to 25 in the workflow | 5 |
+| `--date` | `YYYY-MM-DD` | today, UTC |
+
+### Discovery categories
+
+| Category | Status |
 | :--- | :--- |
-| Language | `python` |
-| Created | after the date 30 days ago |
-| Stars | more than 100 |
-| Archived | excluded |
-| Sort | stars, descending |
+| Daily GitHub Trending | Implemented. Off until the trending source is enabled. |
+| Weekly GitHub Trending | Implemented, same switch as daily. Use `--period weekly`. |
+| Monthly GitHub Trending | Implemented, same switch as daily. Use `--period monthly`. |
+| Recently created, most-starred repositories | Implemented as the `search` source. Labelled as not trending. |
+| Fastest-growing repositories | **Not implemented.** No reliable source is wired in. |
 
-The script requests three times the number of repositories needed, removes excluded repositories, and keeps the first N. It applies no other ranking.
+### How trending rows are read
+With the trending source enabled, the script reads `https://github.com/trending/<language>?since=<period>`. GitHub has no official API for this page, so the script parses the HTML rows. From each row it takes:
 
-**What this is:** a list of popular Python repositories created recently.
-**What it is not:** GitHub's trending list, which uses a ranking GitHub does not publish.
+- full name, URL and description
+- language
+- total stars and forks
+- the rank, which is the row's position on the page
+- stars gained in the window (`stars today`, `stars this week`, `stars this month`)
 
-### Exclusions
+Repositories are then filtered:
+1. Repositories in `scripts/lint_exclude.txt` are removed.
+2. Rows whose language does not match the requested language are removed.
+3. The first `--count` remaining rows are kept, in their original rank order.
 
-`scripts/lint_exclude.txt` lists repositories to skip, one `owner/name` per line. Lines starting with `#` are comments. Both scans use the same selection script, so the list applies to both. It currently excludes `Hut-hzf/ung220z-tool`, whose description is a device credential-extraction tool.
+Created and updated dates come from the GitHub REST API (`repos/{owner}/{name}`). If that lookup fails, the repository is kept with `metadata_error` set and the date fields null.
 
-### Volume
+### Failure handling
+- **Timeouts and retries.** Requests time out after 20 seconds and retry up to 3 times on 429, 5xx and network errors. `Retry-After` is honoured up to 60 seconds. Other HTTP errors, such as 404, fail at once.
+- **Unavailable source.** The snapshot status becomes `unavailable` with the error. The script does not switch to search results.
+- **Layout change.** If the page no longer matches the expected structure, the status is `unavailable` with "layout not recognised". It is not reported as an empty list.
+- **Disabled.** With the switch off, the status is `disabled`. No network request is made.
+- **Empty.** A recognised page with no matching rows gives status `empty`.
+- **Rate limits.** API calls retry once after a 60-second wait when the error looks like a rate limit.
 
-Five repositories per run by default. The workflows pass the `repo_count` input, which defaults to 5. The 30-day window is not passed by the workflows, so scheduled runs always use 30 days.
+### Discovery output
 
-### Languages
+Each run writes to `reports/discovery/`:
 
-Python only. Repositories in other languages are not scanned, because building or installing them would run their code. Discovery filters on the `python` language label, which GitHub assigns from the repository's code.
+| File | Contents |
+| :--- | :--- |
+| `<date>-<language>-<period>-trending.json` or `...-search.json` | Snapshot: status, error, and one record per repository |
+| `today.repos` | `owner/name` per line, in rank order. The scanners read this file. |
+| `history/<language>-<period>.json` | Day-by-day trending history. Trending snapshots only. |
 
-### Duplicates
+Each repository record holds: `rank`, `full_name`, `url`, `description`, `language`, `stars`, `forks`, `created_at`, `updated_at`, `trending_period`, `discovery_date` (UTC), `discovery_source`, `source_label`, `stars_gained`, `stars_gained_window`, `metadata_error`.
 
-TrendSentry does not record which repositories were scanned on earlier days. A repository can be selected and scanned again on later days. Each day's reports are separate files.
+`stars_gained` is `null` for search results, because search has no daily growth figure.
+
+### Dates and time zone
+Everything is computed in UTC. The schedule runs at 06:00 UTC so the UTC day has finished. This assumes GitHub's "today" list changes at UTC midnight. GitHub does not document the exact cut-off, so this is an assumption.
+
+---
+
+## Trending source and GitHub's terms
+
+Reading `github.com/trending` is the only way to get GitHub's actual trending list, and it is the reason this upgrade exists. Before it is switched on, the terms should be decided:
+
+- **robots.txt.** `https://github.com/robots.txt` does not disallow `/trending` for all user agents.
+- **Acceptable use policy.** GitHub's [acceptable use policy](https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies) describes scraping as extracting information "via an automated process, such as a bot or webcrawler". It lists two permitted uses of information from the service, whether scraped or not: research with open-access publication, and archiving.
+- **Assessment.** A scheduled dashboard does not clearly fall under either permitted use. The policy does not explicitly forbid it either, and the decision is yours.
+
+**Options:**
+1. **Keep trending off.** The pipeline stays in place, and only the `search` source runs, when someone starts it manually.
+2. **Enable trending.** Set `trending_html.enabled` to `true` in `config/discovery.json`. Requests are one per run, with a descriptive User-Agent.
+3. **Use a different source.** GitHub Archive publishes hourly public event data, including star events, which could compute daily star counts without scraping. It has not been measured or built. The data volume would need checking before it is used.
 
 ---
 
 ## Code quality analysis (Ruff)
 
-`scripts/lint_repo.sh` clones each repository with `git clone --depth 1` and runs:
+`scripts/lint_repo.sh` shallow-clones each repository (`git clone --depth 1`) and runs:
 
 ```bash
 ruff check --isolated --output-format json .
 ```
 
-- **Version:** Ruff 0.17.7, pinned in `trending-lint.yml`.
-- **Configuration:** `--isolated` ignores the scanned repository's own Ruff settings. Every repository is checked with the same default rules.
-- **Findings:** each has a file, line, column, rule code and message. The reports group findings by repository and rule.
-- **Output:** the raw JSON is saved per repository, and the reports are built from it.
+- **Version:** Ruff 0.17.7, pinned in `trending.yml`.
+- **Configuration:** `--isolated` ignores the scanned repository's Ruff settings, so every repository is checked with the same default rules.
+- **Findings:** each has a file, line, column, rule code and message.
 
-Ruff reports style and correctness issues, such as unused imports (`F401`). It does not report vulnerabilities.
+Ruff reports style and correctness issues such as unused imports (`F401`). It does not report vulnerabilities.
 
 ---
 
 ## Security analysis (Bandit and Semgrep)
 
-`scripts/security_repo.sh` shallow-clones each repository and runs two tools:
+`scripts/security_repo.sh` shallow-clones each repository and runs:
 
 | Tool | Version | Command | Scope |
 | :--- | :--- | :--- | :--- |
 | Bandit | 1.9.4 | `bandit -r . -f json -q` | Bandit's full test set |
-| Semgrep | 1.189.0 | `semgrep scan --config p/owasp-top-ten --json --metrics=off --quiet` | The `p/owasp-top-ten` rule pack only |
+| Semgrep | 1.189.0 | `semgrep scan --config p/owasp-top-ten --json --metrics=off --quiet` | The OWASP Top 10 rule pack only |
 
-- **OWASP.** Semgrep runs only the OWASP Top 10 rule pack. The OWASP column is filled only when a rule carries OWASP metadata. Many rows leave it empty, and this has not been checked rule by rule.
-- **CWE.** Bandit reports a CWE ID for most of its tests. Semgrep reports one when the rule provides it.
+- **OWASP.** Semgrep runs only the `p/owasp-top-ten` pack. The OWASP column is filled only when a rule carries OWASP metadata. Many rows leave it empty, and this has not been checked rule by rule.
+- **CWE.** Bandit gives a CWE ID for most tests. Semgrep gives one when the rule provides it.
 - **Severity.** Bandit's HIGH, MEDIUM and LOW are kept. Semgrep's ERROR, WARNING and INFO map to HIGH, MEDIUM and LOW.
 
-In the current reports, Bandit's most frequent rules are `B101` (`assert` used, 6,109 results), `B603` and `B404` (subprocess use), `B607`, `B310` and `B105` (hardcoded password strings). Many of these appear in test code.
+In the current reports, the most frequent Bandit rules are `B101` (`assert` used, about 6,100 results), `B603` and `B404` (subprocess), `B607`, `B310` and `B105` (hardcoded password strings). Many are in test code.
 
-### What the findings mean
-
-Static analysis reads code without running it. **Each finding is a potential issue that needs human review.** It is not a confirmed vulnerability. Many findings are false positives or are in test code. The reports show severity counts so the High findings can be reviewed first.
+**These are potential issues for human review, not confirmed vulnerabilities.** Static analysis reads code without running it, and many findings are false positives or are in test code.
 
 ---
 
-## Daily reports
+## Reports
 
-Each run writes these files to the repository.
+Each run writes:
 
 **Lint** (`reports/linting/`):
 
 | File | Contents |
 | :--- | :--- |
-| `YYYY-MM-DD-trending-python.md` | Summary table, then up to 200 issues per repository |
-| `YYYY-MM-DD-trending-python.html` | Self-contained page, up to 500 issues per repository |
-| `YYYY-MM-DD-trending-python.json` | Summary and every issue |
-| `raw/YYYY-MM-DD/<owner>_<repo>.ruff.json` | Raw Ruff output |
-| `raw/YYYY-MM-DD/<owner>_<repo>.name` | The repository's `owner/name` |
+| `<date>-trending-python.md` | Summary table, then up to 200 issues per repository |
+| `<date>-trending-python.html` | Page with up to 500 issues per repository |
+| `<date>-trending-python.json` | Summary and every issue |
+| `raw/<date>/<owner>_<repo>.ruff.json` | Raw Ruff output |
 
 **Security** (`reports/security/`):
 
 | File | Contents |
 | :--- | :--- |
-| `YYYY-MM-DD-security-scan.md` | Totals by severity, top rules, and up to 300 findings per repository |
-| `YYYY-MM-DD-security-scan.html` | The same data, up to 500 findings per repository |
-| `YYYY-MM-DD-security-scan.json` | Every normalized finding from both tools, with severity, rule, file, line, CWE and OWASP label |
-| `security-raw/YYYY-MM-DD/<owner>_<repo>.bandit.json` | Raw Bandit output |
-| `security-raw/YYYY-MM-DD/<owner>_<repo>.semgrep.json` | Raw Semgrep output |
+| `<date>-security-scan.md` | Totals by severity, top rules, and up to 300 findings per repository |
+| `<date>-security-scan.html` | Same data, up to 500 findings per repository |
+| `<date>-security-scan.json` | Every normalized finding, with severity, rule, file, line, CWE and OWASP label |
+| `security-raw/<date>/<owner>_<repo>.bandit.json` and `.semgrep.json` | Raw scanner output |
 
-Representative paths from the repository: `reports/linting/2026-12-14-trending-python.md` and `reports/security/2026-12-14-security-scan.html`.
+Example: `reports/security/2026-12-14-security-scan.html`.
 
-**Maintenance:** `reports/daily-maintenance.md` holds the validation, secret-scan, dependency and test results for this repository, with an audit history of past runs.
+Scan reports dated **2026-12-14 and earlier** were selected by GitHub Search, not GitHub Trending. The dashboard says so.
 
-The **severity breakdown** is in each security report's summary, and **repository-level findings** are in each repository's section. The JSON files are the complete record. Markdown and HTML truncate long lists.
+**Discovery:** see [Discovery output](#discovery-output).
 
-Raw scanner output is committed to the repository but not shown on the dashboard. See [What the reports can expose](#what-the-reports-can-expose).
+**Maintenance:** `reports/daily-maintenance.md`.
+
+### Sensitive content in reports
+Scanner output can include text from the scanned code. The Bandit and Semgrep files contain matched source lines (see [Security and safety](#security-and-safety)).
+
+---
+
+## Trending history
+
+`history/<language>-<period>.json` keeps one entry per successful trending day:
+
+- the repositories listed that day, with rank, stars and stars gained
+- a diff against the previous recorded day: `new`, `remaining`, `disappeared`, and `rank_changes` (positive means the repository moved up)
+
+Rules:
+- Only trending snapshots with at least one repository are recorded. Search, failed, disabled and empty snapshots are not.
+- Running the same date twice replaces that day's entry.
+- The history is kept separate from scan findings.
 
 ---
 
 ## Live dashboard
 
-**https://ravimahey.github.io/engineering-automation/**
+https://ravimahey.github.io/engineering-automation/
 
-`scripts/build_site.py` builds `docs/index.html` and copies the reports into `docs/reports/`. It does this in both trending workflows, right before they commit. The dashboard shows:
+`scripts/build_site.py` writes `docs/index.html` and copies the reports and discovery files into `docs/reports/`. The dashboard shows:
 
-- the latest lint summary: issues and top rules per repository
-- the latest security summary: totals by severity and top rules per repository
-- a list of every day's reports, as HTML, Markdown and JSON
-- a link to the maintenance report
+- **Today's GitHub Trending repositories.** Each snapshot is labelled **Actual GitHub Trending** or **GitHub Search: NOT trending**. Non-ok statuses are shown with their reason. A table shows rank, repository, language, stars, forks, stars gained, lint issues and security findings for the same day. Repositories new since the previous day are marked NEW.
+- **Trending history.** The last 14 days: listed, new, remaining and disappeared counts.
+- **Lint and security** latest summaries, with links to every day's reports.
+- **Daily maintenance** link.
 
 Raw scanner output is not copied to the dashboard. GitHub Pages serves `docs/` from `main`.
-
-The dashboard lists days. It does not chart trends, compare days, or score repository health.
 
 ---
 
 ## GitHub Actions automation
 
-| Workflow | File | Schedule (UTC) | Schedule (UTC+5) | Manual inputs | Commits |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| Trending Python Lint Scan | [`trending-lint.yml`](.github/workflows/trending-lint.yml) | 05:00 daily | 10:00 daily | `repo_count` (default 5) | `reports/linting/`, `docs/` |
-| Trending Python Security Scan | [`security-scan.yml`](.github/workflows/security-scan.yml) | 06:00 daily | 11:00 daily | `repo_count` (default 5) | `reports/security/`, `docs/` |
-| Daily Engineering Maintenance | [`daily-maintenance.yml`](.github/workflows/daily-maintenance.yml) | 04:00 daily | 09:00 daily | `dry_run` | `reports/daily-maintenance.md` |
+| Workflow | File | Schedule | Manual inputs | Commits |
+| :--- | :--- | :--- | :--- | :--- |
+| Trending Discovery and Scans | [`trending.yml`](.github/workflows/trending.yml) | 06:00 UTC daily | `source`, `language`, `period`, `repo_count` | `reports/discovery/`, `reports/linting/`, `reports/security/`, `docs/` |
+| Daily Engineering Maintenance | [`daily-maintenance.yml`](.github/workflows/daily-maintenance.yml) | 04:00 UTC daily | `dry_run` | `reports/daily-maintenance.md` |
 
-Every workflow can also be started from the Actions tab (`workflow_dispatch`).
+Schedule in UTC+5: trending 11:00, maintenance 09:00.
 
-**Scheduled runs:** the maintenance workflow has scheduled runs on record (2026-12-11, 12 and 13). The lint and security schedules had not fired when this README was written, so only manual runs are confirmed for those two.
+### Jobs in `trending.yml`
+
+1. **discover.** Runs discovery once and uploads the snapshot, history and repository list as an artifact.
+2. **lint** and **security.** Download the same artifact and scan the same repositories. They run only if discovery found repositories and the language is Python.
+3. **publish.** Runs after discovery and the scans. It builds the dashboard and makes one commit with `[skip ci]`, then rebases and pushes.
+
+Lint and security no longer commit on their own, so there are no racing commits. The workflow has one concurrency group, `trending-reports-main`, and `cancel-in-progress: false`.
 
 ### Permissions and secrets
-- Each workflow requests `contents: write` and nothing else.
-- The only secret used is the automatic `GITHUB_TOKEN`. No other secrets are configured.
-- Third-party actions are pinned to full commit SHAs: `actions/checkout` at `v4.2.2` and `actions/setup-python` at `v5.4.0`.
+- Workflow-level permissions are empty. Each job sets only what it needs. Only `publish` has `contents: write`.
+- The only secret is the automatic `GITHUB_TOKEN`.
+- Actions are pinned to full commit SHAs. The artifact actions are `upload-artifact` v7.0.2 and `download-artifact` v8.0.2.
 
-### Commit and push
-- The lint and security workflows commit their reports and `docs/`, run `git pull --rebase origin main`, then push to `main`.
-- Their commit messages end with `[skip ci]`, so the push does not start another run.
-- The maintenance workflow commits `reports/daily-maintenance.md` only when the file changed.
+### Timeouts and artifacts
+- discover 15 min, lint 20 min, security 30 min, publish 10 min.
+- Artifacts are kept for 14 days.
 
-### Concurrency and timeouts
-- Lint and security share the concurrency group `trending-reports-main`, so they never push at the same time.
-- Maintenance uses `daily-maintenance-<ref>`.
-- Timeouts: maintenance 15 minutes, lint 20 minutes, security 30 minutes.
+### Manual runs
+Use the Actions tab, or:
 
-### Known workflow warning
-The runs log a GitHub warning that `actions/checkout` and `actions/setup-python` target Node.js 20, which is deprecated and is forced to run on Node.js 24. The pins need updating. See [Known limitations](#known-limitations-and-roadmap).
+```bash
+gh workflow run trending.yml -f source=search -f language=python -f period=daily -f repo_count=5
+```
+
+`source=search` gives a discovery run that is labelled NOT trending.
+
+> **Not yet run in Actions.** `trending.yml` has been checked for YAML and passes `validate.py`. It has not run in GitHub Actions. A workflow file must be on the default branch before manual runs work.
+
+### Node.js warning
+Runs show a GitHub warning that `actions/checkout` and `actions/setup-python` target Node.js 20. They run on Node.js 24. The pins need updating.
 
 ---
 
@@ -238,33 +307,37 @@ The runs log a GitHub warning that `actions/checkout` and `actions/setup-python`
 ```
 engineering-automation/
 ├── .github/workflows/
-│   ├── daily-maintenance.yml       repo checks, 04:00 UTC
-│   ├── trending-lint.yml           Ruff scan of trending repos, 05:00 UTC
-│   └── security-scan.yml           Bandit and Semgrep scan of trending repos, 06:00 UTC
+│   ├── trending.yml                 discover, lint, security, publish (06:00 UTC)
+│   └── daily-maintenance.yml        repo checks (04:00 UTC)
+├── config/
+│   └── discovery.json               trending switch, User-Agent, timeouts, retries
 ├── scripts/
-│   ├── select_trending_python.sh   discovery and selection (gh search)
-│   ├── lint_exclude.txt            repositories skipped by both scans
-│   ├── lint_repo.sh                clone and Ruff scan of one repository
-│   ├── scan_trending_python.sh     lint pipeline for the selected repositories
-│   ├── lint_trending_report.py     builds lint Markdown, HTML and JSON
-│   ├── security_repo.sh            clone and Bandit and Semgrep scan of one repository
-│   ├── scan_security_trending.sh   security pipeline for the selected repositories
-│   ├── lint_security_report.py     builds security Markdown, HTML and JSON
-│   ├── build_site.py               builds the dashboard in docs/
-│   ├── validate.py                 repository and workflow checks
-│   ├── security_check.py           secret-pattern scan, .gitignore policy, PyPI check
-│   └── generate_report.py          builds reports/daily-maintenance.md
+│   ├── trending_discovery.py        discovery: trending and search sources, history
+│   ├── scan_trending_python.sh      Ruff scan of the discovered repositories
+│   ├── lint_repo.sh                 clone and Ruff scan of one repository
+│   ├── lint_trending_report.py      lint Markdown, HTML and JSON
+│   ├── scan_security_trending.sh    Bandit and Semgrep scan of the discovered repositories
+│   ├── security_repo.sh             clone and Bandit and Semgrep scan of one repository
+│   ├── lint_security_report.py      security Markdown, HTML and JSON
+│   ├── build_site.py                dashboard in docs/
+│   ├── lint_exclude.txt             repositories skipped by discovery
+│   ├── validate.py                  repository and workflow checks
+│   ├── security_check.py            secret-pattern scan, .gitignore policy, PyPI check
+│   └── generate_report.py           reports/daily-maintenance.md
 ├── tests/
+│   ├── fixtures/github_trending_python_daily.html   synthetic trending page for parser tests
+│   ├── test_trending_discovery.py
 │   ├── test_validate.py
 │   ├── test_security_check.py
 │   └── test_generate_report.py
 ├── reports/
-│   ├── daily-maintenance.md
-│   ├── linting/                    lint reports and raw/ output
-│   └── security/                   security reports and security-raw/ output
-├── docs/                           GitHub Pages dashboard (generated)
-├── requirements.txt                PyYAML and pytest for the maintenance workflow
-├── .gitattributes                  keeps shell, YAML and Python files LF
+│   ├── discovery/                   snapshots, today.repos, history/
+│   ├── linting/                     lint reports and raw/
+│   ├── security/                    security reports and security-raw/
+│   └── daily-maintenance.md
+├── docs/                            GitHub Pages dashboard (generated)
+├── requirements.txt
+├── .gitattributes                   keeps shell, YAML and Python files LF
 └── .gitignore
 ```
 
@@ -273,29 +346,33 @@ engineering-automation/
 ## Local setup
 
 ### Prerequisites
-- Git and Python 3.12
+- Git, Python 3.12, bash
 - [GitHub CLI](https://cli.github.com/) (`gh`), logged in
-- A bash shell. The scan scripts are bash. On Windows, use Git Bash or WSL.
-- Semgrep does not run on Windows in this project, so run the security scan on Linux, macOS or WSL.
-
-### Clone and install
+- Ruff 0.17.7, Bandit 1.9.4 and Semgrep 1.189.0 for the scans. Semgrep is not run on Windows here, so use Linux, macOS or WSL.
 
 ```bash
 git clone https://github.com/ravimahey/engineering-automation.git
 cd engineering-automation
 python -m pip install -r requirements.txt
 python -m pip install ruff==0.17.7 bandit==1.9.4 semgrep==1.189.0
-```
-
-### Log in to the GitHub CLI
-
-```bash
 gh auth login
 ```
 
-Discovery calls the GitHub search API through `gh`, so it needs a logged-in session. Without one, the selection step fails.
+### Run discovery
 
-### Run the maintenance checks
+```bash
+python scripts/trending_discovery.py --source search --count 5 --date 2026-12-14
+python scripts/trending_discovery.py --source trending --count 5   # only if enabled in config
+```
+
+### Run the scans on a discovery result
+
+```bash
+bash scripts/scan_trending_python.sh 5 reports/linting reports/discovery/today.repos
+bash scripts/scan_security_trending.sh 5 reports/security reports/discovery/today.repos
+```
+
+### Run the maintenance checks and tests
 
 ```bash
 python scripts/validate.py --json-out reports/validation_results.json
@@ -305,131 +382,106 @@ pytest tests/ -v
 
 `test_no_secrets_in_repository` currently fails. See [Known limitations](#known-limitations-and-roadmap).
 
-### Run the lint scan
-
-```bash
-bash scripts/scan_trending_python.sh 5 reports/linting
-```
-
-The first argument is the number of repositories. The second is the output folder.
-
-### Run the security scan
-
-```bash
-bash scripts/scan_security_trending.sh 5 reports/security
-```
-
-Same arguments as the lint scan. Needs Semgrep, so use Linux, macOS or WSL.
-
 ### Rebuild the dashboard
 
 ```bash
 python scripts/build_site.py
 ```
 
-This reads `reports/` and writes `docs/`. The workflows run it as `python3`.
-
 ---
 
 ## Configuration
 
-These are the settings that exist in the repository.
-
-| Setting | Where | Default | How to change it |
+| Setting | Where | Default | Notes |
 | :--- | :--- | :--- | :--- |
-| Repository count | `repo_count` input in the lint and security workflows; first argument of the scan scripts | 5 | Pass a value when starting the workflow |
-| Excluded repositories | `scripts/lint_exclude.txt` | `Hut-hzf/ung220z-tool` | One `owner/name` per line; `#` starts a comment |
-| Discovery window | second argument of `select_trending_python.sh` | 30 days | The workflows do not pass it; change the script default |
-| Star threshold | `stars:>100` in `select_trending_python.sh` | 100 | Edit the script |
-| Ruff version | `trending-lint.yml` | 0.17.7 | Edit the pin |
-| Bandit and Semgrep versions | `security-scan.yml` | 1.9.4 and 1.189.0 | Edit the pins |
-| Semgrep rule pack | `security_repo.sh` | `p/owasp-top-ten` | Edit the script |
-| Schedules | `cron` in each workflow | 04:00, 05:00, 06:00 UTC | Edit the workflow |
-| Maintenance dry run | `dry_run` input of `daily-maintenance.yml` | off | Set `true` to run the checks without committing or pushing the report |
-| Secrets | none | `GITHUB_TOKEN` only | No other secrets are used |
+| Trending source on or off | `trending_html.enabled` in `config/discovery.json` | `false` | Off until decided. See [Trending source and GitHub's terms](#trending-source-and-githubs-terms). |
+| User-Agent | `user_agent` in `config/discovery.json` | `TrendSentry/1.0 (+repo URL)` | Sent with every trending request |
+| Timeout and retries | `timeout_seconds`, `max_retries` in `config/discovery.json` | 20 s, 3 | Applies to trending requests |
+| Source | `source` workflow input | `trending` | `search` is labelled NOT trending |
+| Language | `language` workflow input | `python` | Scanners run only for Python |
+| Period | `period` workflow input | `daily` | `weekly` and `monthly` apply to trending only |
+| Repository count | `repo_count` workflow input (1 to 25) | 5 | |
+| Exclusions | `scripts/lint_exclude.txt` | `Hut-hzf/ung220z-tool` | One `owner/name` per line; `#` starts a comment |
+| Search window | `SEARCH_WINDOW_DAYS` in `trending_discovery.py` | 30 days | Search source only |
+| Star threshold for search | `stars:>100` in `trending_discovery.py` | 100 | Search source only |
+| Ruff, Bandit, Semgrep versions | `trending.yml` | 0.17.7, 1.9.4, 1.189.0 | Pinned |
+| Semgrep rule pack | `security_repo.sh` | `p/owasp-top-ten` | |
+| Schedules | `cron` in each workflow | 04:00 and 06:00 UTC | |
+| Secrets | none | `GITHUB_TOKEN` only | |
 
 ---
 
 ## Security and safety
 
-- **Public repositories only.** Discovery uses GitHub's public repository search.
-- **Read-only, shallow clones.** Each repository is cloned with `--depth 1` into a temporary folder and only read.
+- **Public repositories only.** Discovery reads public data.
+- **Read-only, shallow clones.** Each repository is cloned with `--depth 1` and only read.
 - **Nothing is executed.** Scanned repositories are not installed, built or run.
-- **Scanner settings are fixed by TrendSentry.** Ruff runs with `--isolated`, so the repository's Ruff settings are ignored. Semgrep runs one named rule pack with `--metrics=off` and does not load config from the scanned repository. Bandit runs without a config file. Semgrep still honors a `.semgrepignore` file in the scanned repository, which can hide findings.
-- **Nothing is posted back.** The scans do not comment on, open issues in, or otherwise write to scanned repositories.
-- **Restricted permissions.** Each workflow requests `contents: write` only.
+- **Scanner settings are fixed by TrendSentry.** Ruff runs with `--isolated`. Semgrep runs one named rule pack with metrics off and does not load the scanned repository's config. Bandit runs without a config file. Semgrep honours a `.semgrepignore` in the scanned repository, which can hide findings.
+- **No writes to scanned repositories.** Nothing is posted, commented on or opened there.
+- **Restricted permissions.** Read-only by default. Only the publish job can write.
+- **Trending source is off.** It makes no requests until enabled.
 
 ### What the reports can expose
+- **Scanner messages.** Bandit's hardcoded-password message quotes the matched text, for example `Possible hardcoded password: 'app-password-for-test'`. The reports copy these messages.
+- **Source lines in raw output.** Bandit's raw JSON has a `code` field, and Semgrep's raw JSON has a `lines` field. Both hold source code from the scanned repository.
+- **Visibility.** The repository is public, so committed raw files are readable on GitHub. The dashboard does not copy them.
 
-Scanner output can contain text from the scanned code:
+**Current mitigation:** the dashboard does not show raw output, and Ruff's output has no source lines.
 
-- **Scanner messages.** Bandit's hardcoded-password message quotes the matched string, for example `Possible hardcoded password: 'app-password-for-test'`. The Markdown, HTML and JSON reports copy these messages.
-- **Source snippets in raw output.** Bandit's raw JSON has a `code` field with the matched source lines. Semgrep's raw JSON has a `lines` field with the matched code.
-- **Where it is visible.** The raw files are committed to a public repository, so anyone can read them on GitHub. The dashboard does not copy them.
+**Remaining risk:** nothing is redacted. If a scanned repository has a real hardcoded credential, that value would be committed. Removing it later would need a history rewrite. The current findings are test placeholders only.
 
-**Current mitigation:** the dashboard does not copy raw output, and Ruff's output contains no source snippets.
-
-**Remaining risk:** TrendSentry does not redact scanner messages or snippets. If a scanned repository contains a real hardcoded credential, that value would be committed in the Bandit and Semgrep files, the Markdown and HTML reports, and the JSON. Removing it later would also need a git history rewrite. The current findings are test placeholders only.
-
-**Visible effect now:** running the secret-pattern scan on this repository today reports 36 findings, all in the generated security reports. The last scheduled maintenance runs passed because they ran before those reports were committed. The next scheduled maintenance run will read them.
+**Visible effect now:** the secret-pattern check reports 36 findings, all in the generated security reports. The next scheduled maintenance run reads them.
 
 ---
 
 ## Known limitations and roadmap
 
-### Currently implemented
-- Daily discovery of the top N Python repositories by star count, from repositories created in the last 30 days, with an exclusion list
-- Ruff lint scans with a pinned version and isolated settings
-- Bandit and Semgrep (OWASP rule pack) security scans with pinned versions
-- Markdown, HTML, JSON and raw output for each scan, committed to the repository
-- A GitHub Pages dashboard with the latest summaries and links to every day's reports
-- A daily maintenance check of this repository: validation, secret-pattern scan, `.gitignore` policy, PyPI version check, and tests
+### Implemented
+- Discovery module with trending (daily, weekly, monthly; off by default) and search sources
+- Language and exclusion filtering, true ranks, timeouts, retries, and status reporting for every failure mode
+- Metadata from the REST API: created and updated dates
+- Trending history with new, remaining, disappeared and rank-change tracking
+- Ruff, Bandit and Semgrep scans reading one shared discovery result
+- One publish job with one commit and one concurrency group
+- Dashboard sections for trending, history, lint and security, with source labels
+- Unit tests for URLs, parsing, fetch failures, filtering, ranking, history, search labelling and the disabled gate (36 tests)
 
 ### Known issues
-1. **Secret-pattern check reports the scan output.** The generated security reports match the secret patterns, so the check reports 36 findings. The test `test_no_secrets_in_repository` fails for this reason.
-2. **Scanner output is committed unredacted.** See [What the reports can expose](#what-the-reports-can-expose).
-3. **Lint and security schedules not yet observed.** Only manual runs of those two are confirmed.
-4. **Node.js 20 deprecation.** The pinned `actions/checkout` and `actions/setup-python` are flagged by GitHub and run on Node.js 24.
-5. **No repository history.** Repositories are not tracked across days, so the same repository can be scanned again.
-6. **Discovery is a proxy.** Star count among recent repositories is not GitHub's trending list. The scheduled window is fixed at 30 days.
-7. **Python only.** Other languages are not scanned.
-8. **Truncated Markdown and HTML.** Long lists are cut off. The JSON has every finding.
-9. **OWASP labels are sparse.** Many Semgrep results carry no OWASP label.
-10. **Maintenance JSON not kept.** Only `reports/daily-maintenance.md` is committed.
-11. **Semgrep is not run on Windows here.** Use Linux, macOS or WSL.
-12. **No license.** See [License](#license).
+1. **Trending is off.** Until it is enabled, the daily run scans nothing. This is a decision, not a bug.
+2. **Trending workflow not run in Actions yet.** It has been checked locally only. The dashboard was built locally from a synthetic fixture.
+3. **Secret-pattern check reports scan output.** 36 findings, all in the security reports. `test_no_secrets_in_repository` fails for this reason.
+4. **Scanner output is committed unredacted.** See [What the reports can expose](#what-the-reports-can-expose).
+5. **Fastest-growing discovery is not implemented.**
+6. **Daily growth is trending-only.** Search results have no star-growth figure.
+7. **Day boundary is assumed.** GitHub's daily cut-off is not documented.
+8. **Python only for scanning.** Other languages can be discovered, but the scanners skip them.
+9. **Truncated Markdown and HTML.** The JSON holds everything.
+10. **OWASP labels are sparse.**
+11. **Node.js 20 warning** for the pinned checkout and setup-python actions.
+12. **No license.**
+13. **Duplicate clones.** Lint and security each clone the repositories.
 
-### Planned improvements
-These are ideas only. None of them is implemented.
-- More programming languages
-- Better trending discovery
-- Daily star-growth tracking
+### Planned improvements (not implemented)
+- Fastest-growing repositories
 - Repository health scoring
-- Historical comparison between days
-- Additional security scanners
-- Better vulnerability prioritization
+- Redaction of scanner messages and source lines before commit
+- A measured alternative daily-growth source, such as GitHub Archive
+- More languages, once scanners support them
 - An interactive dashboard
-- Redaction of scanner messages and snippets before commit
 
 ---
 
 ## Contributing
 
-1. Fork the repository and clone your fork.
-2. Create a branch.
-3. Make your change. Keep shell, YAML and Python files LF, as `.gitattributes` requires.
-4. Run the checks:
-   ```bash
-   python scripts/validate.py --json-out reports/validation_results.json
-   pytest tests/ -v
-   ```
-   `test_no_secrets_in_repository` currently fails, so say so in your pull request.
-5. Open a pull request against `main`.
+1. Fork the repository and create a branch.
+2. Make the change. Keep shell, YAML and Python files LF.
+3. Run `python -m pytest tests -v` and `python scripts/validate.py`. The secret-pattern test currently fails.
+4. Open a pull request against `main`.
 
-Workflow changes must keep explicit `permissions`, full-SHA action pins and `timeout-minutes`. `validate.py` checks these. It also warns when a `concurrency` group is missing.
+Workflows need explicit permissions, full-SHA action pins and `timeout-minutes`. `validate.py` checks these.
 
 ---
 
 ## License
 
-This repository has no LICENSE file. The code is not licensed for reuse until a license is added.
+No license file is included. Do not reuse the code until a license is added.
