@@ -1,0 +1,37 @@
+[
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 50,
+      "row": 12
+    },
+    "filename": "/tmp/tmp.XZqqdhpL30/src/infer_hf.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import re\nimport sys\nfrom pathlib import Path\nfrom tempfile import TemporaryDirectory\nfrom xml.etree import ElementTree\n\nimport torch\nfrom huggingface_hub import snapshot_download\nfrom PIL import Image, ImageOps\nfrom safetensors import safe_open\nfrom safetensors.torch import load_file\nfrom transformers import AutoModel, AutoTokenizer\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 14
+          },
+          "location": {
+            "column": 1,
+            "row": 1
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 1
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "name": "unsorted-imports",
+    "noqa_row": 1,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  }
+]
