@@ -1,0 +1,242 @@
+name: Trending Discovery and Scans
+
+on:
+  schedule:
+    # 06:00 UTC: after the UTC day has rolled over, so "today" is the UTC date.
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+    inputs:
+      source:
+        description: 'trending = GitHub Trending (only if config/discovery.json enables it); search = GitHub Search, labelled NOT trending'
+        type: choice
+        options: [trending, search]
+        default: trending
+      language:
+        description: 'Language slug. Scanners run only for python.'
+        type: string
+        default: python
+      period:
+        description: 'Trending period'
+        type: choice
+        options: [daily, weekly, monthly]
+        default: daily
+      repo_count:
+        description: 'Repositories to select (1-25)'
+        type: string
+        default: '5'
+
+# Read-only by default. Only the publish job can write.
+permissions: {}
+
+# One run at a time, so report commits never race each other.
+concurrency:
+  group: trending-reports-main
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    name: Discover repositories
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    outputs:
+      run_scans: ${{ steps.discover.outputs.run_scans }}
+    env:
+      SOURCE: ${{ inputs.source || 'trending' }}
+      LANGUAGE: ${{ inputs.language || 'python' }}
+      PERIOD: ${{ inputs.period || 'daily' }}
+      REPO_COUNT: ${{ inputs.repo_count || '5' }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@42375524e23c412d93fb67b49958b491fce71c38 # v5.4.0
+        with:
+          python-version: '3.12'
+
+      - name: Discover repositories for today (UTC)
+        id: discover
+        run: |
+          set -euo pipefail
+          case "$REPO_COUNT" in
+            ''|*[!0-9]*) echo "repo_count must be a whole number" >&2; exit 1 ;;
+          esac
+          if [ "$REPO_COUNT" -lt 1 ] || [ "$REPO_COUNT" -gt 25 ]; then
+            echo "repo_count must be between 1 and 25" >&2; exit 1
+          fi
+          DATE="$(date -u +%F)"
+          python scripts/trending_discovery.py \
+            --source "$SOURCE" --language "$LANGUAGE" --period "$PERIOD" \
+            --count "$REPO_COUNT" --date "$DATE" --out reports/discovery
+          SRC_KEY=$([ "$SOURCE" = "search" ] && echo search || echo trending)
+          SNAP="reports/discovery/${DATE}-${LANGUAGE:-all}-${PERIOD}-${SRC_KEY}.json"
+          STATUS="$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["status"])' "$SNAP")"
+          COUNT="$(wc -l < reports/discovery/today.repos | tr -d ' ')"
+          RUN=false
+          if [ "$LANGUAGE" = "python" ] && [ "$COUNT" -gt 0 ]; then RUN=true; fi
+          echo "run_scans=$RUN" >> "$GITHUB_OUTPUT"
+          {
+            echo "### Discovery ${DATE} (UTC)"
+            echo "- source: \`${SOURCE}\`, language: \`${LANGUAGE}\`, period: \`${PERIOD}\`"
+            echo "- status: \`${STATUS}\`, repositories: ${COUNT}"
+            echo "- scanners run: ${RUN}"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload discovery snapshot and history
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: discovery
+          path: reports/discovery
+          if-no-files-found: error
+          retention-days: 14
+
+  lint:
+    name: Ruff lint scan
+    needs: discover
+    if: needs.discover.outputs.run_scans == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    env:
+      REPO_COUNT: ${{ inputs.repo_count || '5' }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@42375524e23c412d93fb67b49958b491fce71c38 # v5.4.0
+        with:
+          python-version: '3.12'
+
+      - name: Install Ruff
+        run: python -m pip install --quiet ruff==0.17.7
+
+      - name: Download discovery dataset
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: discovery
+          path: reports/discovery
+
+      - name: Scan discovered repositories with Ruff
+        run: bash scripts/scan_trending_python.sh "$REPO_COUNT" reports/linting reports/discovery/today.repos
+
+      - name: Upload lint reports
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: lint-reports
+          path: reports/linting
+          if-no-files-found: error
+          retention-days: 14
+
+  security:
+    name: Bandit and Semgrep scan
+    needs: discover
+    if: needs.discover.outputs.run_scans == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    env:
+      REPO_COUNT: ${{ inputs.repo_count || '5' }}
+      SEMGREP_SEND_METRICS: 'off'
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@42375524e23c412d93fb67b49958b491fce71c38 # v5.4.0
+        with:
+          python-version: '3.12'
+
+      - name: Install Bandit and Semgrep
+        run: python -m pip install --quiet bandit==1.9.4 semgrep==1.189.0
+
+      - name: Download discovery dataset
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: discovery
+          path: reports/discovery
+
+      - name: Scan discovered repositories with Bandit and Semgrep
+        run: bash scripts/scan_security_trending.sh "$REPO_COUNT" reports/security reports/discovery/today.repos
+
+      - name: Upload security reports
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: security-reports
+          path: reports/security
+          if-no-files-found: error
+          retention-days: 14
+
+  publish:
+    name: Publish reports and dashboard
+    needs: [discover, lint, security]
+    if: >-
+      always() && needs.discover.result == 'success' &&
+      (needs.lint.result == 'success' || needs.lint.result == 'skipped') &&
+      (needs.security.result == 'success' || needs.security.result == 'skipped')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Set up Python
+        uses: actions/setup-python@42375524e23c412d93fb67b49958b491fce71c38 # v5.4.0
+        with:
+          python-version: '3.12'
+
+      - name: Download discovery dataset
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: discovery
+          path: reports/discovery
+
+      - name: Download lint reports
+        if: needs.lint.result == 'success'
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: lint-reports
+          path: reports/linting
+
+      - name: Download security reports
+        if: needs.security.result == 'success'
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: security-reports
+          path: reports/security
+
+      - name: Build GitHub Pages dashboard
+        run: python3 scripts/build_site.py
+
+      - name: Commit and push once
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          git config user.name "Ravi Kumar"
+          git config user.email "ravi752696@gmail.com"
+          # Skip paths that do not exist (for example lint when it was skipped).
+          for path in reports/discovery/*.json reports/discovery/history reports/linting reports/security docs; do
+            if [ -e "$path" ]; then git add -A "$path"; fi
+          done
+          if git diff --cached --quiet; then
+            echo "No report changes to publish."
+            exit 0
+          fi
+          DATE="$(date -u +%F)"
+          git commit -m "docs(trending): discovery and scan reports ${DATE} [skip ci]"
+          git pull --rebase origin "$BRANCH"
+          git push origin "HEAD:${BRANCH}"
